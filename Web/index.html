@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#2346c8">
+<title>Vở Ngữ Pháp A1–C2</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: thầy giáo tận tâm, rõ ràng, khích lệ – không màu mè
+   IDEA: cuốn vở ô li của học trò: lề đỏ, dòng kẻ xanh, bút đỏ chấm bài
+   PICTURE: trang bài tập chính là hình ảnh trung tâm của app
+   COLOUR and TYPE: mực xanh #2346c8, giấy trắng, bút đỏ #d93a2b, xanh lá cho đúng; Be Vietnam Pro
+   LAYOUT: một cột tối đa 720px, thanh điều hướng dưới đáy, vùng chạm 44px */
+:root{--bg:#eef1f9;--paper:#fff;--ink:#141a2e;--mut:#5b6480;--blue:#2346c8;--blue2:#e4eafd;--red:#d93a2b;--red2:#fdecea;--ok:#0c7a4c;--ok2:#e3f5ec;--rule:#dde4f5;--line:#cfd7ee}
+:root[data-theme=dark]{--bg:#0d1120;--paper:#161c30;--ink:#e8ecf8;--mut:#9aa3bf;--blue:#86a0ff;--blue2:#1e2a50;--red:#ff7a6b;--red2:#3b1f22;--ok:#5fd6a0;--ok2:#14312a;--rule:#222a44;--line:#2d3654}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1120;--paper:#161c30;--ink:#e8ecf8;--mut:#9aa3bf;--blue:#86a0ff;--blue2:#1e2a50;--red:#ff7a6b;--red2:#3b1f22;--ok:#5fd6a0;--ok2:#14312a;--rule:#222a44;--line:#2d3654}}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff;padding:max(10px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left));display:flex;align-items:center;gap:10px}
+:root[data-theme=dark] header{background:#1a2550}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) header{background:#1a2550}}
+header h1{font-size:17px;margin:0;font-weight:800;flex:1;letter-spacing:-.01em}
+.pill{background:rgba(255,255,255,.16);border-radius:99px;padding:4px 11px;font-size:13px;font-weight:600;white-space:nowrap}
+main{max-width:720px;margin:0 auto;padding:16px max(14px,env(safe-area-inset-left)) calc(96px + env(safe-area-inset-bottom))}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--paper);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding-bottom:env(safe-area-inset-bottom)}
+nav button{background:none;border:0;padding:9px 2px 10px;font-size:12.5px;font-weight:600;color:var(--mut);display:flex;flex-direction:column;align-items:center;gap:3px;min-height:56px}
+nav button svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8}
+nav button.on{color:var(--blue)}
+nav .badge{position:absolute;margin-left:22px;margin-top:-4px;background:var(--red);color:#fff;border-radius:99px;font-size:10.5px;padding:0 5px;line-height:16px}
+h2{font-size:26px;line-height:1.1;margin:6px 0 4px;letter-spacing:-.02em;text-wrap:balance}
+h3{font-size:18px;margin:22px 0 8px}
+.sub{color:var(--mut);margin:0 0 14px}
+.paper{position:relative;background:var(--paper);border-radius:14px;padding:18px 18px 18px 34px;box-shadow:0 1px 0 var(--line),0 6px 20px -12px rgba(20,30,80,.35);background-image:repeating-linear-gradient(to bottom,transparent 0 33px,var(--rule) 33px 34px);background-position:0 12px}
+.paper::before{content:"";position:absolute;left:20px;top:0;bottom:0;width:2px;background:var(--red);opacity:.45}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1.5px solid var(--line);background:var(--paper);border-radius:99px;padding:8px 16px;font-weight:700;min-height:44px}
+.chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.tlist{display:grid;gap:10px}
+.trow{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px;width:100%}
+.trow b{font-weight:600;line-height:1.3}
+.trow small{color:var(--mut);font-size:13px}
+.bar{grid-column:1/-1;height:6px;border-radius:9px;background:var(--blue2);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--blue);border-radius:9px}
+.tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;white-space:nowrap;background:var(--blue2);color:var(--blue)}
+.tag.due{background:var(--red2);color:var(--red)}
+.tag.ok{background:var(--ok2);color:var(--ok)}
+.big{display:block;width:100%;border:0;border-radius:12px;background:var(--blue);color:#fff;font-weight:700;font-size:17px;padding:14px;min-height:52px;margin-top:14px}
+.big.alt{background:var(--paper);color:var(--blue);border:1.5px solid var(--blue)}
+.big.red{background:var(--red)}
+.big:disabled{opacity:.45}
+.hero{display:grid;gap:12px}
+.mode{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px;width:100%}
+.mode .ic{grid-row:span 2;width:44px;height:44px;border-radius:12px;background:var(--blue2);color:var(--blue);display:grid;place-items:center;font-weight:800;font-size:15px}
+.mode b{font-size:17px}.mode span{color:var(--mut);font-size:14px}
+.mode.main{background:var(--blue);color:#fff;border-color:var(--blue)}.mode.main span{color:rgba(255,255,255,.85)}.mode.main .ic{background:rgba(255,255,255,.18);color:#fff}
+.lvgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.lvbtn{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 8px;font-weight:800;font-size:20px;min-height:64px}
+.lvbtn small{display:block;font-weight:500;font-size:12px;color:var(--mut)}
+.qtop{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.qtop .ttl{flex:1;font-weight:700;font-size:15px;line-height:1.25}
+.ghost{background:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-height:44px;font-weight:600;color:var(--mut)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:var(--mut);margin-bottom:6px}
+.lvb{background:var(--red);color:#fff;font-weight:800;border-radius:6px;padding:1px 7px}
+.dots{letter-spacing:2px;color:var(--blue)}
+.inst{font-size:14px;color:var(--mut);margin:0 0 10px}
+.sent{font-size:20px;line-height:34px;margin:4px 0 16px;overflow-wrap:anywhere}
+.ctx{color:var(--mut)}
+.blank{display:inline-block;min-width:74px;border-bottom:2.5px solid var(--blue);text-align:center;font-weight:700;color:var(--blue);line-height:26px}
+.blank.r{color:var(--ok);border-color:var(--ok)}.blank.w{color:var(--red);border-color:var(--red);text-decoration:line-through}
+.hint{color:var(--mut);font-style:italic;font-size:16px}
+.fillin{font-size:18px;border:0;border-bottom:2.5px solid var(--blue);background:var(--blue2);border-radius:6px 6px 0 0;padding:2px 8px;width:min(220px,62vw);line-height:28px}
+.opts{display:grid;gap:9px}
+.opt{text-align:left;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:50px;font-size:17px;font-weight:600}
+.opt.r{border-color:var(--ok);background:var(--ok2);color:var(--ok)}
+.opt.w{border-color:var(--red);background:var(--red2);color:var(--red)}
+.toks{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}
+.tok{background:var(--paper);border:1.5px solid var(--line);border-radius:9px;padding:7px 11px;font-size:17px;min-height:44px}
+.tok.sel{border-color:var(--blue);background:var(--blue2)}
+.tok.r{border-color:var(--ok);background:var(--ok2)}.tok.w{border-color:var(--red);background:var(--red2)}
+.tok.used{opacity:.25}
+.built{min-height:58px;border:2px dashed var(--line);border-radius:12px;padding:6px;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;background:var(--paper)}
+.row2{display:grid;grid-template-columns:1fr 2fr;gap:10px}
+.fb{border-radius:12px;padding:14px 16px;margin-top:16px;border:1.5px solid}
+.fb.ok{border-color:var(--ok);background:var(--ok2)}.fb.bad{border-color:var(--red);background:var(--red2)}
+.verdict{font-weight:800;font-size:18px;margin:0 0 4px}.fb.ok .verdict{color:var(--ok)}.fb.bad .verdict{color:var(--red)}
+.fb p{margin:4px 0}.fb mark{background:none;color:var(--ok);font-weight:800;border-bottom:2px solid var(--ok)}
+.why{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:7px;font-size:15px}
+.why li{background:var(--paper);border-radius:9px;padding:8px 10px 8px 30px;position:relative}
+.why li::before{position:absolute;left:10px;top:8px;font-weight:800}
+.why li.y::before{content:"✓";color:var(--ok)}.why li.n::before{content:"✗";color:var(--red)}
+.why li.hit{outline:2px solid var(--red)}
+.why b{font-weight:700}
+details.theory{margin-top:14px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:4px 14px}
+details.theory summary{padding:10px 0;font-weight:700;color:var(--blue);min-height:44px;cursor:pointer}
+.ex .fm{background:var(--blue2);border-left:4px solid var(--blue);border-radius:8px;padding:10px 12px;font-size:16px;margin:6px 0 10px}
+.ex h4{margin:16px 0 4px;font-size:15px;color:var(--red)}
+.ex ul{margin:0;padding-left:20px}.ex li{margin:3px 0}
+.ex .eg{list-style:none;padding:0}.ex .eg li{padding:6px 0;border-bottom:1px dashed var(--line)}
+.ex .en{display:block;font-weight:600}.ex .vi{display:block;color:var(--mut);font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-size:clamp(24px,7vw,32px);line-height:1.1;font-weight:800;color:var(--blue);white-space:nowrap}
+.stat span{font-size:13px;color:var(--mut)}
+.chart{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px;align-items:end;height:130px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 10px 26px;position:relative}
+.chart div{position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end}
+.chart i{display:block;background:var(--blue2);border-radius:4px 4px 0 0;min-height:2px;position:relative}
+.chart i u{position:absolute;left:0;right:0;bottom:0;background:var(--blue);border-radius:4px 4px 0 0}
+.chart small{position:absolute;bottom:-20px;left:0;right:0;text-align:center;font-size:10.5px;color:var(--mut)}
+.lvrow{display:grid;grid-template-columns:36px 1fr 44px;gap:10px;align-items:center;margin:8px 0}
+.lvrow b{font-weight:800}.lvrow span{text-align:right;font-variant-numeric:tabular-nums;color:var(--mut);font-size:14px}
+textarea{width:100%;min-height:110px;border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:10px;font-size:13px}
+.note{font-size:14px;color:var(--mut)}
+.center{text-align:center}
+.score{font-size:52px;font-weight:800;color:var(--blue);line-height:1}
+.legend{display:flex;gap:14px;font-size:12.5px;color:var(--mut);margin-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+@media (prefers-reduced-motion:no-preference){.fb{animation:pop .25s ease-out}@keyframes pop{from{transform:translateY(6px);opacity:0}}}
+</style>
+</head>
+<body>
+<header><h1>Vở Ngữ Pháp</h1><span class="pill" id="hLv">A1</span><span class="pill" id="hSt">0 ngày</span></header>
+<main id="app"></main>
+<nav id="nav">
+<button data-go="path"><svg viewBox="0 0 24 24"><path d="M4 5h11a3 3 0 0 1 3 3v11H7a3 3 0 0 1-3-3z"/><path d="M8 9h6M8 13h6"/></svg>Lộ trình</button>
+<button data-go="practice"><svg viewBox="0 0 24 24"><path d="M5 19l4-1L19 8l-3-3L6 15z"/><path d="M14 7l3 3"/></svg>Luyện tập</button>
+<button data-go="review"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v4h4"/><path d="M12 8v4l3 2"/></svg>Ôn tập<span class="badge" id="bdg" hidden></span></button>
+<button data-go="progress"><svg viewBox="0 0 24 24"><path d="M5 20V10M11 20V5M17 20v-7"/></svg>Tiến độ</button>
+</nav>
+<script>
+{
+// ===ENGINE===
+const LV=['A1','A2','B1','B2','C1','C2'];
+const LVN={A1:'Sơ cấp',A2:'Sơ trung cấp',B1:'Trung cấp',B2:'Trung cao cấp',C1:'Cao cấp',C2:'Thành thạo'};
+const rng=seed=>{let a=seed>>>0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}};
+const P=(r,a)=>a[Math.floor(r()*a.length)];
+const sh=(r,a)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const cap=s=>s?s[0].toUpperCase()+s.slice(1):s;
+const NAMES=[['Lan','f'],['Minh','m'],['Tom','m'],['Anna','f'],['Hoa','f'],['Nam','m'],['Mai','f'],['Peter','m']];
+const NM=NAMES.map(n=>n[0]);
+const low=w=>w==='I'||NM.includes(w)?w:w[0].toLowerCase()+w.slice(1);
+const SB=[['I','1'],['You','p'],['We','p'],['They','p'],['He','3','m'],['She','3','f'],['My brother','3','m'],['Our teacher','3','f'],['My parents','p'],['The children','p']];
+const su=r=>{if(r()<.35){const n=P(r,NAMES);return{w:n[0],k:'3',g:n[1]}}const s=P(r,SB);return{w:s[0],k:s[1],g:s[2]}};
+const BE={1:'am',3:'is',p:'are'};
+const WAS=k=>k==='p'?'were':'was';
+const HV=k=>k==='3'?'has':'have';
+const who=s=>s.k==='3'?'ngôi thứ 3 số ít':s.k==='1'?'ngôi thứ nhất “I”':'số nhiều/“you”';
+const reg=b=>/e$/.test(b)?b+'d':/[^aeiou]y$/.test(b)?b.slice(0,-1)+'ied':b+'ed';
+const I=(b,a,f,d,ok,h)=>({b,a,f,d,ok,h:h||''});
+const V=[
+['play','plays','played','played','playing',['football','the guitar','computer games']],
+['watch','watches','watched','watched','watching',['TV','a film','the news']],
+['study','studies','studied','studied','studying',['English','maths','history']],
+['go','goes','went','gone','going',['to school','to the market','to the gym']],
+['eat','eats','ate','eaten','eating',['breakfast','sushi','pho']],
+['drink','drinks','drank','drunk','drinking',['coffee','green tea','milk']],
+['write','writes','wrote','written','writing',['an email','a letter','a report']],
+['read','reads','read','read','reading',['a book','the newspaper','comics']],
+['buy','buys','bought','bought','buying',['vegetables','a new phone','some bread']],
+['make','makes','made','made','making',['dinner','a cake','a plan']],
+['do','does','did','done','doing',['the homework','the shopping','yoga']],
+['take','takes','took','taken','taking',['photos','the bus','a taxi']],
+['see','sees','saw','seen','seeing',['my friends','a doctor','that film']],
+['speak','speaks','spoke','spoken','speaking',['English','Japanese','French']],
+['drive','drives','drove','driven','driving',['a car','to work','a truck']],
+['cook','cooks','cooked','cooked','cooking',['dinner','lunch','noodles']],
+['clean','cleans','cleaned','cleaned','cleaning',['the house','the kitchen','the windows']],
+['visit','visits','visited','visited','visiting',['my grandparents','the museum','Da Nang']],
+['fix','fixes','fixed','fixed','fixing',['the computer','the bike','the door']],
+['teach','teaches','taught','taught','teaching',['music','history','children']],
+['send','sends','sent','sent','sending',['a message','a parcel','emails']],
+['wash','washes','washed','washed','washing',['the dishes','the car','the clothes']],
+['carry','carries','carried','carried','carrying',['a heavy bag','the boxes','water']],
+['swim','swims','swam','swum','swimming',['in the sea','in the pool','across the river']],
+['run','runs','ran','run','running',['in the park','five kilometres','to the station']],
+['sing','sings','sang','sung','singing',['karaoke','a song','in a choir']]];
+const vs=(v,k)=>k==='3'?v[1]:v[0];
+
+// Ngân hàng câu: "độ khó[F]:câu ___ câu|đáp án(/đáp án khác)|phương án sai~lý do|...|giải thích đáp án đúng"
+function B(src){const L=src.trim().split('\n').map(l=>{l=l.trim();const m=l.match(/^(\d)(F?):(.*)$/);const p=m[3].split('|');const s=p[0].split('___');return{dl:+m[1],F:!!m[2],b:s[0],f:s[1],a:p[1],d:p.slice(2,-1).map(x=>{const q=x.split('~');return[q[0],q[1]||'Không phù hợp với ngữ cảnh.']}),ok:p[p.length-1]}});
+const fn=(r,d)=>{let pool=L.filter(x=>x.dl===d);if(!pool.length||r()<.35)pool=L.filter(x=>x.dl<=d);if(!pool.length)pool=L;const x=P(r,pool);return{b:x.b,a:x.a,f:x.f,d:x.d,ok:x.ok,F:x.F,h:''}};fn.n=L.length;return fn}
+
+const CD=[['it','rains','rain','rained','rained','','we','stay','stayed','at home'],
+['you','study','study','studied','studied','hard','you','pass','passed','the exam'],
+['she','misses','miss','missed','missed','the bus','she','be','been','late for work'],
+['I','have','have','had','had','more time','I','learn','learned','Japanese'],
+['they','leave','leave','left','left','early','they','catch','caught','the train'],
+['he','eats','eat','ate','eaten','too much','he','feel','felt','sick'],
+['we','take','take','took','taken','a taxi','we','arrive','arrived','on time'],
+['Lan','calls','call','called','called','me','I','help','helped','her'],
+['I','am','be','were','been','rich','I','travel','travelled','around the world']];
+const rs=e=>e[5]?' '+e[5]:'';
+
+const TOP=[];
+const T=(id,lv,t,x,g)=>TOP.push({id,lv,t,x,g});
+
+// ---------- A1 ----------
+T('a1-be','A1','Động từ to be (am/is/are)',[`I + <b>am</b> · He/She/It + <b>is</b> · You/We/They + <b>are</b>`,[`Diễn tả trạng thái, tính chất, nghề nghiệp, quê quán, vị trí.`,`Phủ định: thêm <b>not</b> sau be (is not = isn't, are not = aren't).`,`Câu hỏi: đảo be lên trước chủ ngữ: <i>Are you tired?</i>`],[`I am a student. — Tôi là sinh viên.`,`She isn't at home. — Cô ấy không ở nhà.`,`Are they from Vietnam? — Họ đến từ Việt Nam phải không?`],[`Không dùng do/does với be: ✗ <i>She doesn't be tired.</i>`,`Danh từ số ít (my brother, Lan) dùng <b>is</b>; số nhiều (my parents) dùng <b>are</b>.`]],
+(r,d)=>{const s=su(r);let c=P(r,['happy','tired','at home','from Vietnam','hungry','late','in the kitchen','very busy today','a student']);if(c==='a student'&&s.k==='p')c='students';
+const a=BE[s.k],fm=['am','is','are'].filter(x=>x!==a);
+const why=x=>`“${x}” dùng với ${x==='am'?'I':x==='is'?'he/she/it hoặc danh từ số ít':'you/we/they hoặc danh từ số nhiều'}; chủ ngữ “${s.w}” cần “${a}”.`;
+if(d>1&&r()<.5)return I(s.w+' ',a+' not',' '+c+'.',[[fm[0]+' not',why(fm[0])],['not '+a,'“not” phải đứng SAU động từ be.'],[(s.k==='3'?"doesn't":"don't")+' be','Không dùng do/does để phủ định động từ be.']],`Phủ định: ${s.w} ${a} not … (viết tắt: ${a==='am'?"I'm not":a+"n't"}).`,'be / not');
+return I(s.w+' ',a,' '+c+'.',[...fm.map(x=>[x,why(x)]),['be','Phải chia động từ be theo chủ ngữ, không để nguyên mẫu.']],`Chủ ngữ “${s.w}” (${who(s)}) → ${a}.`,'be')});
+
+T('a1-pron','A1','Đại từ & tính từ sở hữu',[`Chủ ngữ: I, you, he, she, it, we, they · Tân ngữ: me, you, him, her, it, us, them · Sở hữu + danh từ: my, your, his, her, its, our, their`,[`Đại từ chủ ngữ đứng trước động từ: <i>She works here.</i>`,`Đại từ tân ngữ đứng sau động từ/giới từ: <i>I know her.</i>`,`Tính từ sở hữu luôn đi kèm danh từ: <i>her bag</i>. Đại từ sở hữu (mine, hers, theirs) đứng một mình: <i>The bag is hers.</i>`],[`This is Lan. Her bag is red. — Đây là Lan. Cặp của cô ấy màu đỏ.`,`I see him every day. — Tôi gặp anh ấy mỗi ngày.`,`My parents? I visit them every month. — Bố mẹ tôi à? Tôi về thăm họ hằng tháng.`],[`his/her chọn theo NGƯỜI SỞ HỮU (nam/nữ), không theo đồ vật.`]],
+(r,d)=>{const n=P(r,NAMES),f=n[1]==='f';const th=P(r,['bag','phone','bike','house','cat']);const m=d===1?0:Math.floor(r()*3);
+if(m===0)return I(`This is ${n[0]}. `,f?'Her':'His',` ${th} is new.`,f?[['She','“She” là đại từ chủ ngữ, không đứng trước danh từ.'],['Hers','“Hers” là đại từ sở hữu, đứng một mình, không đi kèm danh từ.'],['His',`${n[0]} là nữ → dùng “Her”.`]]:[['He','“He” là đại từ chủ ngữ, không đứng trước danh từ.'],['Him','“Him” là đại từ tân ngữ.'],['Her',`${n[0]} là nam → dùng “His”.`]],`Trước danh từ “${th}” cần tính từ sở hữu; ${n[0]} là ${f?'nữ → her':'nam → his'}.`,'');
+if(m===1)return I(`I know ${n[0]}. I see `,f?'her':'him',' every day.',[[f?'she':'he','Đại từ chủ ngữ không đứng sau động từ; cần đại từ tân ngữ.'],[f?'hers':'his','Đây là dạng sở hữu, không phải tân ngữ.'],[f?'him':'her',`${n[0]} là ${f?'nữ':'nam'}.`]],`Sau động từ “see” cần đại từ tân ngữ: ${f?'her':'him'}.`,'');
+return I('My parents live in Hue. I visit ','them',' every month.',[['they','“they” là chủ ngữ; sau động từ cần tân ngữ “them”.'],['their','“their” là tính từ sở hữu, phải đi với danh từ.'],['theirs','“theirs” là đại từ sở hữu.']],'Sau động từ “visit” → đại từ tân ngữ “them”.','')});
+
+T('a1-art','A1','Mạo từ a / an / the',[`<b>a</b> + âm phụ âm · <b>an</b> + âm nguyên âm · <b>the</b> + vật đã xác định`,[`a/an: nói về một vật lần đầu, chung chung, nghề nghiệp: <i>She is a doctor.</i>`,`Chọn a/an theo ÂM đầu tiên, không theo chữ cái: <i>an hour, a university</i>.`,`the: vật đã nhắc tới, người nghe biết là vật nào, vật duy nhất (the sun), nhạc cụ (play the piano).`],[`I eat an apple every day. — Tôi ăn một quả táo mỗi ngày.`,`I bought a book. The book is great. — Tôi mua một cuốn sách. Cuốn sách đó rất hay.`,`We waited for an hour. — Chúng tôi đợi một tiếng.`],[`Không dùng a/an với danh từ số nhiều hoặc không đếm được.`]],
+B(`
+1:I eat ___ apple every day.|an|a~“a” dùng trước âm phụ âm; “apple” bắt đầu bằng âm nguyên âm /æ/.|the~Nhắc tới lần đầu, nói chung → không dùng “the”.|“apple” bắt đầu bằng âm nguyên âm → “an”.
+1:She is ___ teacher.|a|an~“teacher” bắt đầu bằng âm phụ âm /t/.|the~Nói về nghề nghiệp chung → dùng a/an.|Nghề nghiệp dùng a/an; “teacher” bắt đầu bằng phụ âm → “a”.
+1:There is ___ umbrella behind the door.|an|a~“umbrella” bắt đầu bằng âm nguyên âm /ʌ/.|the~“There is” giới thiệu vật lần đầu → a/an.|“umbrella” bắt đầu bằng nguyên âm → “an”.
+1:___ sun rises in the east.|The|A~Mặt trời là duy nhất → “the”.|An~Mặt trời là duy nhất; “sun” lại bắt đầu bằng phụ âm.|Vật duy nhất (the sun, the moon, the world) → “the”.
+2:We waited for ___ hour.|an|a~Chữ “h” trong “hour” câm, âm đầu là nguyên âm /aʊ/.|the~Không xác định giờ nào cụ thể.|“hour” có h câm → “an”.
+2:He studies at ___ university in Hanoi.|a|an~“university” đọc /juː/ – bắt đầu bằng âm phụ âm /j/.|the~Một trường bất kỳ, chưa xác định.|Quan trọng là ÂM chứ không phải chữ cái: /juː/ là phụ âm → “a”.
+2:I bought a book yesterday. ___ book is very interesting.|The|A~Cuốn sách đã được nhắc tới → đã xác định.|An~Đã xác định, và “book” bắt đầu bằng phụ âm.|Nhắc lại lần thứ hai → người nghe đã biết → “the”.
+2:My sister plays ___ piano very well.|the|a~Sau “play” + nhạc cụ dùng “the”.|an~Sai cả về âm lẫn quy tắc.|play + the + nhạc cụ.
+2:It was ___ honest answer.|an|a~“h” trong “honest” câm → âm đầu là nguyên âm.|the~Câu trả lời chưa xác định.|“honest” có h câm → “an”.
+2:Can you close ___ door, please?|the|a~Cả hai người đều biết cánh cửa nào → “the”.|an~Đã xác định trong ngữ cảnh.|Người nghe biết rõ vật nào → “the”.
+3:He wears ___ uniform to work.|a|an~“uniform” đọc /juː/ – âm phụ âm.|the~Không chỉ một bộ đồng phục đã biết.|/juː/ là âm phụ âm → “a uniform”.
+3:She bought ___ one-way ticket.|a|an~“one” đọc /wʌn/ – âm phụ âm /w/.|the~Vé chưa xác định.|“one-way” bắt đầu bằng âm /w/ → “a”.
+3:She is ___ engineer at a big company.|an|a~“engineer” bắt đầu bằng âm nguyên âm /e/.|the~Nghề nghiệp dùng a/an.|Nghề nghiệp + âm nguyên âm → “an”.
+3:He is ___ best student in our class.|the|a~So sánh nhất luôn dùng “the”.|an~So sánh nhất dùng “the”.|the + so sánh nhất.
+4:I've never seen ___ elephant in real life.|an|a~“elephant” bắt đầu bằng âm nguyên âm /e/.|the~Nói chung, không chỉ con voi cụ thể.|Âm nguyên âm → an.
+4:My uncle works as ___ MP in London.|an|a~“MP” đọc /em piː/ – bắt đầu bằng âm nguyên âm.|the~Một nghị sĩ bất kỳ, chưa xác định.|Viết tắt đọc theo chữ cái: M = /em/ → “an”.
+4:They live in ___ United States.|the|a~Tên nước có “States/Kingdom/Republic” dùng “the”.|an~Sai mạo từ.|the United States / the UK / the Philippines.
+4:___ rich should pay more tax.|The|A~the + tính từ = một nhóm người.|An~Sai.|the + adj = một tầng lớp người (the rich, the poor).
+`));
+
+const PL=[['box','boxes','es'],['bus','buses','es'],['watch','watches','es'],['dish','dishes','es'],['baby','babies','y'],['city','cities','y'],['party','parties','y'],['boy','boys','vy'],['day','days','vy'],['toy','toys','vy'],['knife','knives','f'],['leaf','leaves','f'],['wife','wives','f'],['tomato','tomatoes','o'],['potato','potatoes','o'],['photo','photos','o2'],['piano','pianos','o2'],['child','children','i'],['man','men','i'],['woman','women','i'],['foot','feet','i'],['tooth','teeth','i'],['mouse','mice','i'],['person','people','i'],['sheep','sheep','z'],['fish','fish','z'],['book','books','s'],['pen','pens','s']];
+const PR={es:'Tận cùng -s, -x, -ch, -sh → thêm -es.',y:'Phụ âm + y → đổi y thành -ies.',vy:'Nguyên âm + y → chỉ thêm -s.',f:'Tận cùng -f/-fe → đổi thành -ves.',o:'Một số danh từ tận cùng -o (tomato, potato, hero) → thêm -es.',o2:'Ngoại lệ: photo, piano, radio → chỉ thêm -s.',i:'Danh từ bất quy tắc – cần học thuộc.',z:'Số nhiều giống hệt số ít (sheep, fish, deer).',s:'Quy tắc chung: thêm -s.'};
+T('a1-plural','A1','Danh từ số nhiều',[`Thường: + <b>s</b> · -s/-x/-ch/-sh: + <b>es</b> · phụ âm + y → <b>ies</b> · -f/-fe → <b>ves</b>`,[`Dùng số nhiều sau số đếm từ 2 trở lên, sau some/many/these…`,`Một số danh từ bất quy tắc: child → children, man → men, foot → feet, tooth → teeth, mouse → mice, person → people.`,`sheep, fish giữ nguyên ở số nhiều.`],[`three boxes — ba cái hộp`,`two babies — hai em bé`,`five knives — năm con dao`],[`Nguyên âm + y chỉ thêm -s: boys, days.`,`photo → photos, piano → pianos (ngoại lệ của -o).`]],
+(r,d)=>{const pool=d===1?PL.filter(x=>['es','y','s','vy'].includes(x[2])):d===2?PL.filter(x=>x[2]!=='z'):PL;const [s,p,k]=P(r,pool);const n=P(r,['two','three','four','five','some','many']);
+const fr=P(r,[[`There are ${n} `,' in the picture.'],[`I can see ${n} `,' over there.']]);
+const c=[s+'s',s+'es',s.replace(/y$/,'ies'),s.replace(/fe?$/,'ves'),s];
+const ds=[...new Set(c)].filter(x=>x!==p).map(x=>[x,x===s?`Sau “${n}” cần danh từ số nhiều.`:'Sai quy tắc. '+PR[k]]);
+return I(fr[0],p,fr[1],sh(r,ds).slice(0,3),`${s} → ${p}. ${PR[k]}`,s)});
+
+T('a1-ps','A1','Hiện tại đơn (khẳng định)',[`I/You/We/They + <b>V</b> · He/She/It + <b>V-s/es</b>`,[`Thói quen, việc lặp lại: every day, usually, on Sundays…`,`Sự thật hiển nhiên, lịch trình cố định.`,`Thêm -es khi động từ tận cùng -s, -sh, -ch, -x, -o (watches, goes); phụ âm + y → -ies (studies).`],[`She plays the guitar every day. — Cô ấy chơi guitar mỗi ngày.`,`My parents drink green tea after dinner. — Bố mẹ tôi uống trà xanh sau bữa tối.`,`Water boils at 100°C. — Nước sôi ở 100°C.`],[`have → has với ngôi thứ 3 số ít.`,`Trạng từ tần suất (always, usually…) đứng trước động từ thường.`]],
+(r,d)=>{const s=su(r),v=P(r,V),o=P(r,v[5]),t=P(r,['every day','every weekend','on Sundays','twice a week','after school']);const a=vs(v,s.k);const adv=d>1&&r()<.4?P(r,['usually ','often ','sometimes ']):'';
+const ds=[[s.k==='3'?v[0]:v[1],s.k==='3'?`Chủ ngữ “${s.w}” là ngôi thứ 3 số ít → động từ phải thêm -s/-es.`:`Chỉ thêm -s/-es khi chủ ngữ là ngôi thứ 3 số ít; “${s.w}” thì không.`],[v[4],'V-ing cần am/is/are đi trước và diễn tả việc đang xảy ra, không phải thói quen.'],[v[2],`Có “${t}” → thói quen ở hiện tại, không dùng quá khứ.`]];
+if(d>2)ds.unshift([BE[s.k]+' '+v[0],'Không dùng be + động từ nguyên mẫu ở thì hiện tại đơn.']);
+return I(s.w+' '+adv,a,' '+o+' '+t+'.',ds,s.k==='3'?`Chủ ngữ ngôi 3 số ít “${s.w}” → ${v[0]} + s/es = ${a}.`:`Chủ ngữ “${s.w}” không phải ngôi 3 số ít → giữ nguyên mẫu “${a}”.`,v[0])});
+
+T('a1-psneg','A1','Hiện tại đơn: phủ định & câu hỏi',[`S + <b>don't/doesn't</b> + V · <b>Do/Does</b> + S + V?`,[`he/she/it và danh từ số ít dùng <b>does/doesn't</b>; các chủ ngữ khác dùng <b>do/don't</b>.`,`Sau do/does/don't/doesn't, động từ chính luôn ở dạng NGUYÊN MẪU (không -s).`,`Trả lời ngắn: Yes, she does. / No, they don't.`],[`He doesn't drink coffee. — Anh ấy không uống cà phê.`,`Do you speak Japanese? — Bạn có nói tiếng Nhật không?`,`Does Lan watch TV every evening? — Lan có xem TV mỗi tối không?`],[`✗ She doesn't likes → ✓ She doesn't like.`,`Không dùng is/are để phủ định động từ thường: ✗ He isn't play.`]],
+(r,d)=>{const s=su(r),v=P(r,V),o=P(r,v[5]),t3=s.k==='3';
+if(r()<.5)return I(s.w+' ',(t3?"doesn't ":"don't ")+v[0],' '+o+'.',[[(t3?"don't ":"doesn't ")+v[0],t3?`Chủ ngữ ngôi 3 số ít “${s.w}” dùng doesn't.`:`“${s.w}” không phải ngôi 3 số ít → don't.`],[(t3?"doesn't ":"don't ")+v[1],"Sau don't/doesn't, động từ trở về nguyên mẫu (không -s)."],[(t3?"isn't ":s.k==='1'?"am not ":"aren't ")+v[0],'Không dùng be để phủ định động từ thường; dùng do/does + not.']],`Phủ định hiện tại đơn: S + ${t3?'does':'do'} not + V nguyên mẫu.`,'not / '+v[0]);
+const a=t3?'Does':'Do';return I('',a,' '+low(s.w)+' '+v[0]+' '+o+'?',[[t3?'Do':'Does',t3?`“${s.w}” là ngôi 3 số ít → Does.`:`“${s.w}” → Do (Does chỉ dùng cho ngôi 3 số ít).`],[t3?'Is':s.k==='1'?'Am':'Are','Câu hỏi với động từ thường dùng Do/Does, không dùng be.'],['Did','Did dùng cho quá khứ; câu hỏi về thói quen hiện tại cần Do/Does.']],`Câu hỏi: ${a} + S + V nguyên mẫu?`,'do / does')});
+
+const TH=[['a cat under the table','s'],['a bank near my house','s'],['an old tree in the garden','s'],['two cats in the garden','p'],['some books on the desk','p'],['thirty students in my class','p'],['some milk in the fridge','u'],['a lot of water on the floor','u'],['some money in my wallet','u'],['many people at the party','p']];
+T('a1-there','A1','There is / There are',[`There <b>is</b> + danh từ số ít/không đếm được · There <b>are</b> + danh từ số nhiều`,[`Diễn tả “có” (sự tồn tại) ở đâu đó.`,`Phủ định: There isn't / There aren't (any…).`,`Câu hỏi: Is there…? / Are there…?`],[`There is a bank near my house. — Có một ngân hàng gần nhà tôi.`,`There are thirty students in my class. — Lớp tôi có 30 học sinh.`,`Is there any milk in the fridge? — Trong tủ lạnh có sữa không?`],[`Không dùng “have” để nói sự tồn tại: ✗ It has a bank near here.`,`Danh từ không đếm được (milk, water, money) luôn dùng “is”.`]],
+(r,d)=>{if(d>2&&r()<.4){const [q,k]=P(r,[['any eggs in the fridge','p'],['any milk left','u'],['a hospital near here','s'],['any good restaurants in this street','p']]);const a=k==='p'?'Are':'Is';return I('',a,' there '+q+'?',[[k==='p'?'Is':'Are',k==='p'?'Danh từ số nhiều → Are there…?':'Danh từ số ít/không đếm được → Is there…?'],['Do','Không dùng do với there is/are.'],['Have','“Have there…” sai; dùng Is/Are there…?']],`Câu hỏi: ${a} there + ${k==='p'?'danh từ số nhiều':'danh từ số ít/không đếm được'}?`,'')}
+const [n,k]=P(r,TH);const a=k==='p'?'are':'is';
+return I('There ',a,' '+n+'.',[[k==='p'?'is':'are',k==='p'?'Danh từ số nhiều → there are.':k==='u'?'Danh từ không đếm được (milk, water, money) luôn đi với “is”.':'Danh từ số ít → there is.'],['have','Diễn tả “có” (tồn tại) dùng there is/are, không dùng have.'],['be','Phải chia be: is/are.']],`${k==='p'?'Danh từ số nhiều':k==='u'?'Danh từ không đếm được':'Danh từ số ít'} → There ${a}.`,'is / are')});
+
+const TM=[["The class starts ___ 7 o'clock.",'at','giờ cụ thể'],['I usually go to bed ___ midnight.','at','thời điểm cố định (midnight)'],["I can't sleep well ___ night.",'at','cụm cố định “at night”'],['We have lunch ___ noon.','at','thời điểm (noon)'],['We have English ___ Monday.','on','thứ trong tuần'],['See you ___ Friday morning.','on','buổi của một thứ cụ thể'],['My birthday is ___ 15 May.','on','ngày cụ thể'],['We open presents ___ Christmas Day.','on','ngày lễ có chữ “Day”'],['School finishes ___ June.','in','tháng'],['She was born ___ 2010.','in','năm'],['I drink coffee ___ the morning.','in','buổi trong ngày'],["It's very hot here ___ summer.",'in','mùa'],['The Internet became popular ___ the 1990s.','in','thập niên']];
+const RU={in:'dùng cho tháng, năm, mùa, thập niên và buổi trong ngày (in the morning)',on:'dùng cho thứ, ngày cụ thể và ngày lễ có “Day”',at:'dùng cho giờ cụ thể và thời điểm (at noon, at night, at midnight)'};
+T('a1-time','A1','Giới từ thời gian in / on / at',[`<b>at</b> + giờ · <b>on</b> + thứ/ngày · <b>in</b> + tháng/năm/mùa/buổi`,[`at 7 o'clock, at noon, at night, at midnight.`,`on Monday, on 15 May, on my birthday, on Friday morning.`,`in June, in 2010, in summer, in the morning, in the 1990s.`],[`The class starts at 7 o'clock. — Lớp học bắt đầu lúc 7 giờ.`,`We have English on Monday. — Chúng tôi học tiếng Anh vào thứ Hai.`,`She was born in 2010. — Cô ấy sinh năm 2010.`],[`in the morning nhưng on Monday morning (có thứ cụ thể → on).`,`Không dùng giới từ trước this/next/last/every: next week, every day.`]],
+(r,d)=>{const [s,p,c]=P(r,TM);const [b,f]=s.split('___');return I(b,p,f,['in','on','at'].filter(x=>x!==p).map(x=>[x,`“${x}” ${RU[x]}; ở đây là ${c}.`]),`${cap(c)} → ${p}.`,'')});
+
+const ACT=[['swim','swims','swimming',''],['speak','speaks','speaking','three languages'],['play','plays','playing','the piano'],['ride','rides','riding','a bike'],['cook','cooks','cooking','pho'],['drive','drives','driving','a car'],['dance','dances','dancing',''],['read','reads','reading','Chinese']];
+T('a1-can','A1','Động từ khuyết thiếu can / can\'t',[`S + <b>can / can't</b> + V nguyên mẫu · <b>Can</b> + S + V?`,[`Diễn tả khả năng: <i>I can swim.</i>`,`Xin phép, đề nghị: <i>Can I open the window?</i>`,`can giống nhau với mọi chủ ngữ – không thêm -s.`],[`She can speak three languages. — Cô ấy nói được ba thứ tiếng.`,`I can't drive a car. — Tôi không biết lái ô tô.`,`Can you help me? — Bạn giúp tôi được không?`],[`Không có “to” sau can: ✗ can to swim.`,`Quá khứ của can là could.`]],
+(r,d)=>{const s=su(r),[v,v3,ing,o]=P(r,ACT),rest=o?' '+o:'';
+if(d===1||r()<.5)return I(s.w+' ','can',' '+v+rest+'.',[['cans','Động từ khuyết thiếu (can, must…) không thêm -s.'],['can to','Sau can không có “to”.'],[BE[s.k]+' can','Không dùng be trước can.']],'can + V nguyên mẫu, giống nhau với mọi chủ ngữ.','');
+const neg=r()<.4;return I(s.w+(neg?" can't ":' can '),v,rest+'.',[[v3,'Sau can/can’t dùng V nguyên mẫu, không thêm -s.'],['to '+v,'Không có “to” sau can.'],[ing,'Không dùng V-ing sau can.']],'can/can’t + V nguyên mẫu.','')});
+
+T('a1-pc','A1','Hiện tại tiếp diễn',[`S + <b>am/is/are</b> + <b>V-ing</b>`,[`Hành động đang diễn ra lúc nói: now, at the moment, Look!, Listen!`,`Chính tả: make → making (bỏ e), run → running, swim → swimming (gấp đôi phụ âm).`,`Phủ định: am/is/are + not + V-ing; câu hỏi: Is she working?`],[`Look! The children are playing football. — Nhìn kìa! Bọn trẻ đang đá bóng.`,`I am cooking dinner now. — Bây giờ tôi đang nấu bữa tối.`,`She isn't watching TV at the moment. — Lúc này cô ấy không xem TV.`],[`Động từ chỉ trạng thái (like, know, want) thường không dùng tiếp diễn.`]],
+(r,d)=>{const s=su(r),v=P(r,V),o=P(r,v[5]);const t=P(r,[['Look! ',''],['',' now'],['',' at the moment'],['Listen! ','']]);const a=BE[s.k]+' '+v[4];const ow=s.k==='p'?'is':'are';
+return I(t[0]+s.w+' ',a,' '+o+t[1]+'.',[[v[4],'Thiếu động từ be (am/is/are) trước V-ing.'],[vs(v,s.k),'Hành động đang diễn ra lúc nói → hiện tại tiếp diễn, không dùng hiện tại đơn.'],[BE[s.k]+' '+v[0],'Sau am/is/are phải là V-ing, không phải nguyên mẫu.'],[ow+' '+v[4],`Chia be sai: “${s.w}” cần “${BE[s.k]}”.`]],`Đang diễn ra (${(t[0]+t[1]).trim()}) → S + ${BE[s.k]} + V-ing (${v[0]} → ${v[4]}).`,v[0])});
+
+// ---------- A2 ----------
+T('a2-was','A2','Quá khứ của be: was / were',[`I/He/She/It + <b>was</b> · You/We/They + <b>were</b>`,[`Trạng thái, vị trí trong quá khứ: yesterday, last night, … ago.`,`Phủ định: wasn't / weren't. Câu hỏi: Was he…? Were you…?`],[`I was very tired yesterday. — Hôm qua tôi rất mệt.`,`They were at the cinema on Saturday. — Thứ Bảy họ ở rạp chiếu phim.`,`Was she late? — Cô ấy có trễ không?`],[`Không dùng did với be: ✗ Did you be…?`]],
+(r,d)=>{const s=su(r),c=P(r,['at home last night','very tired yesterday','in Hanoi last week','late for class this morning','at the cinema on Saturday','ill two days ago']);const neg=d>1&&r()<.4;const a=WAS(s.k)+(neg?"n't":''),o=(s.k==='p'?'was':'were')+(neg?"n't":'');
+return I(s.w+' ',a,' '+c+'.',[[o,`“${s.w}” → ${WAS(s.k)}.`],[BE[s.k]+(neg?' not':''),'Có mốc thời gian quá khứ → dùng was/were, không dùng hiện tại.'],[neg?"didn't be":'did be','Không dùng did với động từ be.']],`Quá khứ của be: I/he/she/it → was; you/we/they → were. “${s.w}” → ${a}.`,neg?'be / not':'be')});
+
+T('a2-past','A2','Quá khứ đơn (khẳng định)',[`S + <b>V-ed</b> (có quy tắc) / <b>V2</b> (bất quy tắc)`,[`Hành động đã xảy ra và kết thúc trong quá khứ: yesterday, last week, two days ago, in 2019.`,`Có quy tắc: thêm -ed (work → worked), tận cùng -e thêm -d, phụ âm + y → -ied (study → studied).`,`Bất quy tắc cần học thuộc: go → went, eat → ate, see → saw, buy → bought…`],[`I went to the market yesterday. — Hôm qua tôi đi chợ.`,`She studied English last night. — Tối qua cô ấy học tiếng Anh.`,`We saw that film two days ago. — Hai hôm trước chúng tôi xem bộ phim đó.`],[`Quá khứ đơn giống nhau với mọi chủ ngữ (không thêm -s).`,`Phân biệt V2 (went) và V3 (gone).`]],
+(r,d)=>{const s=su(r);const pool=d===1?V.filter(v=>v[2]===reg(v[0])):d===2?V:V.filter(v=>v[2]!==reg(v[0]));const v=P(r,pool),o=P(r,v[5]),t=P(r,['yesterday','last week','two days ago','last night','in 2019','last summer']);const irr=v[2]!==reg(v[0]);
+const ds=[[vs(v,s.k),`Có “${t}” → hành động đã kết thúc trong quá khứ → quá khứ đơn.`]];if(irr)ds.push([reg(v[0]),`“${v[0]}” là động từ bất quy tắc: quá khứ là “${v[2]}”, không thêm -ed.`]);if(v[3]!==v[2])ds.push([v[3],'Đây là V3 (quá khứ phân từ), chỉ dùng sau have/has/had hoặc trong câu bị động.']);ds.push(['did '+v[0],'Câu khẳng định quá khứ đơn không cần “did”.']);
+return I(s.w+' ',v[2],' '+o+' '+t+'.',ds,irr?`“${v[0]}” bất quy tắc: ${v[0]} → ${v[2]} → ${v[3]}.`:`Động từ có quy tắc: ${v[0]} → ${v[2]}.`,v[0])});
+
+T('a2-pastneg','A2','Quá khứ đơn: phủ định & câu hỏi',[`S + <b>didn't</b> + V · <b>Did</b> + S + V?`,[`did dùng cho MỌI chủ ngữ.`,`Sau did/didn't, động từ chính trở về nguyên mẫu (did đã mang thì quá khứ).`],[`I didn't see him yesterday. — Hôm qua tôi không gặp anh ấy.`,`Did you buy some bread? — Bạn có mua bánh mì không?`,`She didn't go to school last week. — Tuần trước cô ấy không đi học.`],[`✗ Did you went? → ✓ Did you go?`,`✗ He didn't saw → ✓ He didn't see.`]],
+(r,d)=>{const s=su(r),v=P(r,V),o=P(r,v[5]),t=P(r,['yesterday','last week','last night','two days ago']);const m=Math.floor(r()*3);
+if(m===0)return I(s.w+' ',"didn't "+v[0],' '+o+' '+t+'.',[["didn't "+v[2],"Sau didn't dùng V nguyên mẫu."],[(s.k==='3'?"doesn't ":"don't ")+v[0],`Có “${t}” → quá khứ → didn't.`],[WAS(s.k)+"n't "+v[0],'Không dùng was/were để phủ định động từ thường.'],['not '+v[2],'Thiếu trợ động từ did.']],"Phủ định quá khứ: S + didn't + V nguyên mẫu.",'not / '+v[0]);
+if(m===1)return I('','Did',' '+low(s.w)+' '+v[0]+' '+o+' '+t+'?',[[s.k==='3'?'Does':'Do',`Có “${t}” → quá khứ → Did.`],[cap(WAS(s.k)),'Không dùng was/were để hỏi với động từ thường.'],['Have','Không dùng “Have” với mốc thời gian quá khứ cụ thể.']],'Câu hỏi quá khứ: Did + S + V nguyên mẫu?','');
+return I('Did '+low(s.w)+' ',v[0],' '+o+' '+t+'?',[[v[2],'Sau Did dùng V nguyên mẫu (did đã mang thì quá khứ).'],[v[4],'Không dùng V-ing sau Did.'],[v[1],'Không thêm -s sau Did.']],'Did + S + V nguyên mẫu.','')});
+
+const ADJ=[['tall','taller','tallest','s','Minh is','his brother','Minh is the','boy in our class'],['big','bigger','biggest','d','Ho Chi Minh City is','Da Nang','Ho Chi Minh City is the','city in Vietnam'],['hot','hotter','hottest','d','Today is','yesterday','July is the','month of the year'],['happy','happier','happiest','y','She looks','before','It was the','day of my life'],['easy','easier','easiest','y','This exercise is','the last one','This is the','question in the test'],['busy','busier','busiest','y','This street is','that one','Monday is the','day of the week'],['cheap','cheaper','cheapest','s','The bus is','the train','This is the','hotel in town'],['old','older','oldest','s','My grandfather is','my grandmother','He is the','person in the village'],['expensive','more expensive','most expensive','l','A car is','a motorbike','This is the','restaurant in the city'],['interesting','more interesting','most interesting','l','This book is','the film',"It's the",'book I have ever read'],['comfortable','more comfortable','most comfortable','l','This chair is','that sofa','This is the','bed in the house'],['good','better','best','i','Your English is','mine','She is the','student in the class'],['bad','worse','worst','i','The traffic today is','yesterday','That was the','film I have ever seen']];
+const KN={s:'Tính từ ngắn (1 âm tiết) → thêm -er/-est.',d:'Tính từ 1 âm tiết tận cùng nguyên âm + phụ âm → gấp đôi phụ âm cuối rồi thêm -er/-est.',y:'Tính từ tận cùng -y → đổi y thành i rồi thêm -er/-est.',l:'Tính từ dài (từ 2 âm tiết, không tận cùng -y) → more/most + tính từ.',i:'Tính từ bất quy tắc – cần học thuộc.'};
+T('a2-comp','A2','So sánh hơn & so sánh nhất',[`Ngắn: adj<b>-er</b> than / the adj<b>-est</b> · Dài: <b>more</b> adj than / the <b>most</b> adj`,[`So sánh hơn: hai đối tượng, có “than”.`,`So sánh nhất: từ ba đối tượng trở lên, có “the” và thường “in/of…”.`,`Bất quy tắc: good → better → best; bad → worse → worst; far → farther/further → farthest/furthest.`],[`Minh is taller than his brother. — Minh cao hơn anh trai.`,`A car is more expensive than a motorbike. — Ô tô đắt hơn xe máy.`,`It was the happiest day of my life. — Đó là ngày hạnh phúc nhất đời tôi.`],[`big → bigger (gấp đôi g), happy → happier (y → i).`,`Không dùng “more” cùng “-er”: ✗ more taller.`]],
+(r,d)=>{const e=P(r,ADJ),[adj,c,s,k]=e;const sup=d>1&&r()<.5;
+const wr={s:[['more '+adj,'Tính từ ngắn → thêm -er, không dùng more.'],['more '+c,'Thừa: không dùng more cùng -er.']],d:[[adj+'er','Thiếu gấp đôi phụ âm cuối: '+c+'.'],['more '+adj,'Tính từ ngắn → -er, không dùng more.']],y:[[adj+'er','Tính từ tận cùng -y → đổi y thành i: '+c+'.'],['more '+adj,'Tính từ tận cùng -y → -ier, không dùng more.']],l:[[adj+'er','Tính từ dài → dùng more + tính từ.'],[adj,'Có “than” → cần dạng so sánh hơn.']],i:[[adj+'er','Bất quy tắc: '+adj+' → '+c+'.'],['more '+adj,'Bất quy tắc: '+adj+' → '+c+'.']]};
+if(!sup)return I(e[4]+' ',c,' than '+e[5]+'.',[...wr[k],[s,'Có “than” → so sánh hơn, không phải so sánh nhất.']],`So sánh hơn: ${adj} → ${c}. ${KN[k]}`,adj);
+const ws={s:[['most '+adj,'Tính từ ngắn → thêm -est.']],d:[[adj+'est','Thiếu gấp đôi phụ âm cuối: '+s+'.']],y:[[adj+'est','Đổi y thành i: '+s+'.']],l:[[adj+'est','Tính từ dài → most + tính từ.']],i:[[adj+'est','Bất quy tắc: '+adj+' → '+s+'.']]};
+return I(e[6]+' ',s,' '+e[7]+'.',[[c,'Có “the … in/of …” → so sánh nhất, không phải so sánh hơn.'],...ws[k],['more '+s.replace(/^most /,''),'Sai dạng so sánh nhất.']],`So sánh nhất: the + ${s}. ${KN[k]}`,adj)});
+
+T('a2-fut','A2','Tương lai: will vs be going to',[`<b>will</b> + V · <b>am/is/are going to</b> + V`,[`will: quyết định ngay lúc nói, lời hứa, lời đề nghị, dự đoán theo ý kiến (I think…, probably).`,`be going to: kế hoạch/ý định đã có từ trước; dự đoán có bằng chứng ở hiện tại.`],[`The phone is ringing. – I'll answer it. — Điện thoại reo kìa. – Để tôi nghe.`,`We are going to visit Hue next month. — Tháng sau chúng tôi sẽ đi Huế (đã lên kế hoạch).`,`Look at those clouds! It's going to rain. — Nhìn mây kìa! Trời sắp mưa.`],[`Sau will không có “to”: ✗ will to go.`,`Cấu trúc đầy đủ: be + going to + V.`]],
+B(`
+1:The phone is ringing. – OK, I ___ answer it.|will|am going to~Quyết định ngay lúc nói → “will”, không phải kế hoạch có trước.|answer to~Sai cấu trúc; cần “will” để nói quyết định tức thì.|Quyết định tức thời → will/’ll.
+1:– I'm hungry. – Wait, I ___ make you a sandwich.|will|am~“am make” sai: be không đi với động từ nguyên mẫu.|going to~Thiếu “am”; và đây là lời đề nghị tức thời → will.|Lời đề nghị ngay lúc nói → will.
+2:Look at those dark clouds! It ___ rain.|is going to|will to~Sau will không có “to”.|goes to~Thiếu “be”: phải là “is going to”.|is going~Thiếu “to”: be going to + V.|Dự đoán dựa trên dấu hiệu nhìn thấy → be going to.
+2:We ___ visit our grandparents next weekend. We bought the tickets last week.|are going to|will~Kế hoạch đã quyết định từ trước (đã mua vé) → be going to.|go to~Thiếu “are going”.|Kế hoạch/ý định có từ trước → be going to.
+2:I think robots ___ do most jobs in the future.|will|are~“are do” sai: be không đi với nguyên mẫu.|will to~Sau will không có “to”.|Dự đoán theo ý kiến cá nhân (I think) → will.
+2:She has decided. She ___ study medicine at university.|is going to|will to~Sai cấu trúc.|is study~Thiếu “going to”.|Ý định đã quyết → be going to.
+3:Don't worry, I promise I ___ tell anyone.|won't|am not going~Thiếu “to”, và lời hứa thường dùng will/won't.|don't~Lời hứa về tương lai → won’t, không dùng hiện tại đơn.|Lời hứa → will/won’t.
+3:Be careful! You ___ fall!|are going to|will to~Sau will không có “to”.|are falling to~Sai cấu trúc.|Sắp xảy ra, có dấu hiệu rõ → be going to.
+3:The train ___ at 7:45 tomorrow morning, so don't be late.|leaves|leave~Chủ ngữ số ít → leaves.|will to leave~Sau will không có “to”.|Lịch trình/thời gian biểu cố định → hiện tại đơn.
+3:I ___ my grandparents this Sunday. I've already booked the bus.|am visiting/am going to visit|visit~Kế hoạch đã sắp xếp cho tương lai gần → hiện tại tiếp diễn.|will to visit~Sau will không có “to”.|Kế hoạch đã sắp xếp → hiện tại tiếp diễn / be going to.
+4:I'll call you as soon as I ___ home.|get|will get~Sau as soon as/when/until (mệnh đề thời gian) không dùng will.|got~Nói về tương lai, không dùng quá khứ.|Mệnh đề thời gian chỉ tương lai → hiện tại đơn.
+4:Don't leave until the rain ___.|stops|will stop~Sau until dùng hiện tại đơn khi nói về tương lai.|stop~Chủ ngữ “the rain” số ít → stops.|until + hiện tại đơn (nghĩa tương lai).
+4:We'll start the meeting when everyone ___.|has arrived/arrives|will arrive~Mệnh đề thời gian không dùng will.|arrived~Không dùng quá khứ.|when + hiện tại hoàn thành/hiện tại đơn (nghĩa tương lai).
+`));
+
+const CN=['apples','books','eggs','chairs','bottles of water','tomatoes'];
+const UN=['water','money','time','sugar','information','homework','furniture','advice'];
+T('a2-quant','A2','Danh từ đếm được/không đếm được: some, any, much, many',[`<b>many / a few</b> + danh từ đếm được số nhiều · <b>much / a little</b> + danh từ không đếm được · <b>some / any / a lot of</b> + cả hai`,[`some: câu khẳng định, lời mời/đề nghị.`,`any: câu phủ định và câu hỏi.`,`How many…? (đếm được) / How much…? (không đếm được).`],[`How much money do you need? — Bạn cần bao nhiêu tiền?`,`We don't have any eggs left. — Nhà mình hết trứng rồi.`,`I have a little time. — Tôi có một chút thời gian.`],[`information, advice, homework, furniture là danh từ KHÔNG đếm được.`,`a lot of cần “of”: ✗ a lot water.`]],
+(r,d)=>{const m=Math.floor(r()*3),c=r()<.5,n=c?P(r,CN):P(r,UN);const ty=c?'đếm được số nhiều':'không đếm được';
+if(m===0){const a=c?'many':'much';return I('How ',a,` ${n} do you need?`,[[c?'much':'many',`“${n}” là danh từ ${ty} → ${a}.`],['a lot','Không có “How a lot”; câu hỏi số lượng dùng How much/many.'],['few','“How few” không dùng để hỏi số lượng.']],`How many + danh từ đếm được; How much + danh từ không đếm được (“${n}” ${ty}).`,'much / many')}
+if(m===1){const [b,f,a,w]=P(r,[["We don't have ",' left.','any','Câu phủ định → any.'],['Do you have ','?','any','Câu hỏi → any.'],["I'd like ",', please.','some','Lời đề nghị/khẳng định → some.'],[c?'There are ':'There is ',' on the table.','some','Câu khẳng định → some.']]);
+return I(b,a,' '+n+f,[[a==='any'?'some':'any',a==='any'?'“some” thường dùng trong câu khẳng định.':'“any” dùng trong câu phủ định/câu hỏi.'],['a','“a” chỉ dùng với danh từ đếm được số ít.'],[c?'much':'many',c?'much dùng với danh từ không đếm được.':'many dùng với danh từ đếm được số nhiều.']],w,'some / any')}
+const a=c?'a few':'a little';return I('I have ',a,' '+n+'.',[[c?'a little':'a few',`“${n}” là danh từ ${ty} → ${a}.`],['a lot',"Thiếu “of”: a lot of."],[c?'much':'many',c?'much + danh từ không đếm được.':'many + danh từ đếm được.']],`a few + đếm được số nhiều; a little + không đếm được (“${n}” ${ty}).`,'a few / a little')});
+
+T('a2-freq','A2','Trạng từ tần suất & vị trí',[`always > usually > often > sometimes > rarely > never · Vị trí: <b>trước động từ thường</b>, <b>sau be</b>`,[`S + always/usually… + V: <i>She usually walks to school.</i>`,`S + be + always/usually…: <i>He is often late.</i>`,`Với trợ động từ: đứng sau trợ động từ: <i>I don't usually…, I have never…</i>`],[`My father always drinks coffee in the morning. — Bố tôi luôn uống cà phê buổi sáng.`,`They are never at home on Sundays. — Chủ nhật họ không bao giờ ở nhà.`],[`sometimes có thể đứng đầu câu: Sometimes I…`]],
+(r,d)=>{const s=su(r),adv=P(r,['always','usually','often','sometimes','never']);
+if(r()<.5){const c=P(r,['late for school','tired after work','at home on Sundays','happy to help']);const b=BE[s.k],ob=s.k==='p'?'is':'are';return I(s.w+' ',b+' '+adv,' '+c+'.',[[adv+' '+b,'Trạng từ tần suất đứng SAU động từ be.'],[ob+' '+adv,`Chia be sai: “${s.w}” cần “${b}”.`],[adv+' '+ob,'Sai vị trí và sai chia be.']],`Với be: S + ${b} + ${adv}.`,adv+' / be')}
+const v=P(r,V),o=P(r,v[5]),f=vs(v,s.k),wf=s.k==='3'?v[0]:v[1];return I(s.w+' ',adv+' '+f,' '+o+'.',[[f+' '+adv,'Trạng từ tần suất đứng TRƯỚC động từ thường.'],[adv+' '+wf,s.k==='3'?`“${s.w}” ngôi 3 số ít → ${f}.`:`“${s.w}” không phải ngôi 3 số ít → ${f}.`],[BE[s.k]+' '+adv+' '+v[0],'Không thêm be trước động từ thường.']],`Động từ thường: S + ${adv} + ${f}.`,adv+' / '+v[0])});
+
+T('a2-modal','A2','must / have to / should',[`<b>must / have to / should</b> + V nguyên mẫu`,[`must: bắt buộc (thường do người nói/luật). have to: bắt buộc do hoàn cảnh/quy định.`,`mustn't: CẤM. don't have to: KHÔNG CẦN.`,`should/shouldn't: lời khuyên.`,`Quá khứ của must/have to là <b>had to</b>.`],[`You must wear a seatbelt. — Bạn phải thắt dây an toàn.`,`You mustn't smoke here. — Không được hút thuốc ở đây.`,`Tomorrow is Sunday, so I don't have to get up early. — Mai là Chủ nhật nên tôi không cần dậy sớm.`],[`have to chia theo chủ ngữ: she has to.`,`Không có “to” sau must/should.`]],
+B(`
+1:You ___ wear a seatbelt in the car. It's the law.|must/have to|mustn't~Nghĩa ngược: mustn’t = cấm.|should to~Sau should không có “to”.|Nghĩa vụ bắt buộc (luật) → must / have to.
+1:You look tired. You ___ go to bed early.|should|must to~Sau must không có “to”.|have~“have go” sai: phải là “have to go”, và đây là lời khuyên → should.|Lời khuyên → should.
+1:You ___ eat so much sugar. It's bad for you.|shouldn't|should~Nghĩa ngược với ngữ cảnh.|don't should~Không dùng do với động từ khuyết thiếu.|Khuyên không nên → shouldn’t.
+2:You ___ smoke here. It's a hospital.|mustn't|don't have to~“don’t have to” = không cần, không phải “cấm”.|must~Nghĩa ngược.|mustn’t = cấm.
+2:Tomorrow is Sunday, so I ___ get up early.|don't have to|mustn't~mustn’t = cấm dậy sớm – vô lý.|have to~Chủ nhật → không bắt buộc.|don’t have to = không cần thiết.
+2:She ___ wear a uniform at her new job.|has to/must|have to~Chủ ngữ “She” → has to.|must to~Không có “must to”.|Nghĩa vụ do quy định → has to (ngôi 3 số ít).
+3:Did you ___ work late yesterday?|have to|must~“must” không có dạng quá khứ.|had to~Sau “Did” dùng nguyên mẫu “have to”.|Câu hỏi quá khứ: Did + S + have to + V?
+3:When I was at school, we ___ wear a uniform.|had to|must~“must” không dùng cho quá khứ.|have to~Có mốc quá khứ → had to.|Bắt buộc trong quá khứ → had to.
+3:You ___ bring food. There's plenty here.|needn't/don't need to/don't have to|mustn't~mustn’t = cấm, không phải “không cần”.|must~Nghĩa ngược.|needn’t / don’t need to = không cần.
+4:You ___ have told me! I would have helped you.|should|must~must have V3 = chắc hẳn đã; ở đây là trách móc → should have.|had to~“had to have told” sai cấu trúc.|should have V3 = lẽ ra nên (trách móc).
+4:Students ___ use their phones during the exam. It's against the rules.|aren't allowed to/mustn't|don't have to~Nghĩa: không cần – sai.|aren't allow to~Thiếu -ed: be allowed to.|Cấm → mustn’t / aren’t allowed to.
+4:I ___ finish this report by tomorrow, so I can't go out tonight.|have to/must|should~should = lời khuyên, không diễn tả bắt buộc.|had to~Đây là việc hiện tại/tương lai gần.|Bắt buộc → have to / must.
+`));
+
+const INT2=[['She was having a shower when the doorbell ','rang','.','ring','ringing','rings','ringed'],['We were watching a film when the lights ','went',' out.','go','going','goes','goed'],['I was walking to school when I ','saw',' an accident.','see','seeing','see','seed'],['They were playing football when it ','started',' to rain.','start','starting','starts',''],['He was driving home when his phone ','rang','.','ring','ringing','rings','ringed']];
+T('a2-pcont','A2','Quá khứ tiếp diễn (when / while)',[`S + <b>was/were</b> + <b>V-ing</b>`,[`Hành động đang diễn ra tại một thời điểm trong quá khứ.`,`Hành động dài (QKTD) bị một hành động ngắn (QKĐ) xen vào: <i>I was cooking when the phone rang.</i>`,`while + QKTD: hai hành động cùng diễn ra.`],[`I was watching TV when my mother came home. — Tôi đang xem TV thì mẹ về.`,`While she was cooking, he was cleaning. — Trong khi cô ấy nấu ăn thì anh ấy dọn dẹp.`],[`Hành động ngắn xen vào dùng quá khứ đơn, không dùng tiếp diễn.`]],
+(r,d)=>{if(r()<.6){const s=su(r),v=P(r,V),o=P(r,v[5]),t=P(r,['when the phone rang','when my mother came home','when it started to rain','when the lights went out']);const a=WAS(s.k)+' '+v[4];
+return I(s.w+' ',a,' '+o+' '+t+'.',[[v[2],'Hành động đang diễn ra thì bị xen ngang → quá khứ tiếp diễn.'],[BE[s.k]+' '+v[4],'Câu nói về quá khứ → was/were, không dùng am/is/are.'],[(s.k==='p'?'was':'were')+' '+v[4],`Chia sai: “${s.w}” → ${WAS(s.k)}.`],[WAS(s.k)+' '+v[0],'Sau was/were cần V-ing.']],`Hành động dài đang diễn ra (${t}) → ${WAS(s.k)} + V-ing.`,v[0])}
+const e=P(r,INT2),ds=[['was '+e[4],'Hành động ngắn xen vào → quá khứ đơn, không dùng tiếp diễn.'],[e[5],'Câu kể chuyện quá khứ → cần quá khứ đơn.']];if(e[6])ds.push([e[6],`“${e[3]}” là động từ bất quy tắc → ${e[1]}.`]);return I(e[0],e[1],e[2],ds,`Hành động ngắn xen vào → quá khứ đơn: ${e[3]} → ${e[1]}.`,e[3])});
+
+T('a2-place','A2','Giới từ nơi chốn in / on / at',[`<b>in</b> bên trong · <b>on</b> trên bề mặt · <b>at</b> tại một điểm`,[`in: in the box, in the kitchen, in Hanoi, in Vietnam, in the newspaper.`,`on: on the table, on the wall, on the third floor, on TV, on the internet.`,`at: at the bus stop, at the door, at home, at work, at school.`],[`The cat is sleeping on the sofa. — Con mèo đang ngủ trên ghế sofa.`,`They live in Da Nang. — Họ sống ở Đà Nẵng.`,`I'll meet you at the bus stop. — Mình gặp bạn ở trạm xe buýt.`],[`Cụm cố định cần học: at home, at work, on the bus, in the car.`]],
+B(`
+1:The cat is sleeping ___ the sofa.|on|in~“in” = bên trong không gian kín; sofa là bề mặt.|at~“at” dùng cho một điểm, không phải bề mặt.|Trên bề mặt → on.
+1:My keys are ___ my bag.|in|on~Chìa khoá ở bên trong túi.|at~“at” chỉ điểm, không chỉ bên trong.|Bên trong → in.
+1:I'll meet you ___ the bus stop.|at|in~Trạm xe buýt là một điểm hẹn → at.|on~Không phải bề mặt.|Điểm/vị trí cụ thể → at.
+2:They live ___ Da Nang.|in|at~Thành phố, quốc gia → in.|on~Không dùng “on” với thành phố.|Thành phố/quốc gia → in.
+2:Our office is ___ the third floor.|on|in~Tầng nhà → on.|at~Tầng nhà dùng on.|on + tầng.
+2:There's a picture ___ the wall.|on|in~Bức tranh treo trên bề mặt tường.|at~at the wall = ở chỗ bức tường, không diễn tả treo trên.|Trên bề mặt (tường, trần) → on.
+2:She is ___ work now.|at|in~Cụm cố định: at work, at school, at home.|on~Không có “on work”.|Cụm cố định: at work.
+3:I read about it ___ the newspaper.|in|on~Báo in → in the newspaper (nhưng on the internet).|at~Không dùng at.|in the newspaper / in a book.
+3:We watched the match ___ TV.|on|in~on TV, on the radio.|at~Không dùng at.|on TV / on the radio / on the internet.
+3:She's sitting ___ the back of the classroom.|at|in~“at the back/front of” chỉ vị trí.|on~Không dùng on.|at the back / at the front / at the top.
+3:There's a lot of traffic ___ the road today.|on|at~Không dùng at.|into~into chỉ chuyển động vào trong.|on the road.
+4:We got ___ the bus at the last stop.|off|out of~get out of dùng cho ô tô, taxi; xe buýt/tàu dùng get off.|down~“get down” không dùng cho xe.|get on/off the bus; get in/out of the car.
+4:He's ___ hospital with a broken leg.|in|at~“in hospital” = đang nằm viện.|on~Không dùng on.|in hospital / in prison / in bed.
+4:The answer is ___ page 25.|on|in~Trang sách → on page …|at~Không dùng at.|on page / on the map / on the screen.
+`));
+
+// ---------- B1 ----------
+T('b1-pp','B1','Hiện tại hoàn thành',[`S + <b>have/has</b> + <b>V3</b>`,[`Kinh nghiệm (không nói rõ khi nào): ever, never, … times.`,`Hành động vừa xảy ra / đã xong có kết quả ở hiện tại: just, already, yet.`,`Hành động bắt đầu trong quá khứ kéo dài đến nay: for, since.`],[`She has visited Paris three times. — Cô ấy đã đến Paris ba lần.`,`I have just eaten breakfast. — Tôi vừa ăn sáng xong.`,`Have you ever seen snow? — Bạn đã bao giờ thấy tuyết chưa?`],[`just/already/never đứng giữa have và V3.`,`yet dùng ở cuối câu phủ định/câu hỏi.`]],
+(r,d)=>{const s=su(r),v=P(r,V),o=P(r,v[5]),h=HV(s.k),oh=h==='has'?'have':'has';const mid=d>1&&r()<.5?P(r,['already','just','never']):'';const m=mid?mid+' ':'';
+const f=mid?' '+o+'.':' '+o+' '+P(r,['three times','twice','many times','before'])+'.';const a=h+' '+m+v[3];
+const ds=[[oh+' '+m+v[3],`Chủ ngữ “${s.w}” cần “${h}”.`],[m+v[2],'Không có mốc thời gian quá khứ cụ thể; nói về kinh nghiệm/kết quả đến hiện tại → hiện tại hoàn thành.']];if(v[2]!==v[3])ds.push([h+' '+m+v[2],`Sau have/has dùng V3 (${v[3]}), không dùng V2 (${v[2]}).`]);ds.push([h+' '+m+v[0],'Sau have/has dùng V3, không dùng nguyên mẫu.']);
+return I(s.w+' ',a,f,ds,`Hiện tại hoàn thành: S + ${h} + ${mid?mid+' + ':''}V3 (${v[0]} → ${v[3]}).`,(mid?mid+' / ':'')+v[0])});
+
+T('b1-ppvps','B1','Hiện tại hoàn thành vs Quá khứ đơn',[`Mốc quá khứ xác định → <b>quá khứ đơn</b> · Không có mốc / tính đến nay → <b>hiện tại hoàn thành</b>`,[`Quá khứ đơn: yesterday, last week, in 2020, … ago, When…?`,`Hiện tại hoàn thành: ever, never, just, already, yet, so far, since, for.`],[`I saw that film last week. — Tuần trước tôi đã xem phim đó.`,`I have seen that film twice so far. — Đến giờ tôi đã xem phim đó hai lần.`],[`✗ I have seen it yesterday. → ✓ I saw it yesterday.`]],
+(r,d)=>{const s=su(r),v=P(r,V),o=P(r,v[5]),h=HV(s.k);
+if(r()<.5){const t=P(r,['yesterday','last week','two days ago','in 2020','last night']);const ds=[[h+' '+v[3],`“${t}” là mốc thời gian quá khứ xác định → quá khứ đơn, không dùng hiện tại hoàn thành.`],[vs(v,s.k),'Cần thì quá khứ.']];if(v[3]!==v[2])ds.push([v[3],'V3 không đứng một mình làm động từ chính.']);return I(s.w+' ',v[2],' '+o+' '+t+'.',ds,`Mốc thời gian “${t}” → quá khứ đơn: ${v[2]}.`,v[0])}
+const t=P(r,['three times so far','twice so far','many times so far']);const ds=[[v[2],`“${t}” → tính đến hiện tại → hiện tại hoàn thành.`],[(h==='has'?'have':'has')+' '+v[3],`Chủ ngữ “${s.w}” cần “${h}”.`]];if(v[2]!==v[3])ds.push([h+' '+v[2],'Sau have/has dùng V3.']);return I(s.w+' ',h+' '+v[3],' '+o+' '+t+'.',ds,`“so far” (tính đến nay) → ${h} + V3.`,v[0])});
+
+T('b1-forsince','B1','for và since',[`<b>for</b> + khoảng thời gian · <b>since</b> + mốc thời gian`,[`for three years, for a long time, for ages, for ten minutes.`,`since 2015, since Monday, since last summer, since I was a child.`,`Thường dùng với hiện tại hoàn thành (tiếp diễn).`],[`I have lived in Hanoi for three years. — Tôi đã sống ở Hà Nội được ba năm.`,`She has worked here since 2015. — Cô ấy làm ở đây từ năm 2015.`],[`ago dùng với quá khứ đơn: three years ago.`]],
+(r,d)=>{const S1=r()<.5,x=S1?P(r,['2015','last summer','I was a child','Monday','last Christmas','we met']):P(r,['three years','a long time','two weeks','ages','a few months','six months']);const fr=P(r,['I have lived in Hanoi ','She has worked here ',"We haven't seen each other ",'He has been ill ']);const a=S1?'since':'for';
+return I(fr,a,' '+x+'.',[[S1?'for':'since',S1?`“${x}” là MỐC thời gian (điểm bắt đầu) → since.`:`“${x}” là KHOẢNG thời gian → for.`],['from','“from” thường đi với “to/until”; với HTHT dùng for/since.'],['ago','“ago” đứng SAU khoảng thời gian và dùng với quá khứ đơn.']],S1?`since + mốc thời gian (${x}).`:`for + khoảng thời gian (${x}).`,'')});
+
+T('b1-cond1','B1','Câu điều kiện loại 1',[`If + S + <b>hiện tại đơn</b>, S + <b>will</b> + V`,[`Điều kiện có thể xảy ra ở hiện tại/tương lai và kết quả của nó.`,`Mệnh đề if có thể đứng sau: <i>We will stay at home if it rains.</i>`,`unless = if … not.`],[`If it rains, we will stay at home. — Nếu trời mưa, chúng tôi sẽ ở nhà.`,`If you study hard, you will pass the exam. — Nếu bạn học chăm, bạn sẽ đỗ.`],[`KHÔNG dùng will trong mệnh đề if: ✗ If it will rain.`]],
+(r,d)=>{const e=P(r,CD);if(r()<.5){const ds=[['will '+e[2],'Không dùng will trong mệnh đề if của câu điều kiện loại 1.'],[e[3],'Quá khứ trong mệnh đề if dùng cho loại 2 (giả định không có thật).']];if(e[1]!==e[2])ds.push([e[2],`Chủ ngữ “${e[0]}” ${e[0]==='I'?'dùng “am”':'ngôi 3 số ít → '+e[1]}.`]);return I(`If ${e[0]} `,e[1],`${rs(e)}, ${e[6]} will ${e[7]} ${e[9]}.`,ds,'Loại 1: mệnh đề if dùng hiện tại đơn.',e[2])}
+const ds=[['would '+e[7],'would + V dùng cho loại 2 (giả định).'],['will to '+e[7],'Sau will không có “to”.']];if(e[8]!==e[7])ds.push(['will '+e[8],'Sau will dùng V nguyên mẫu.']);return I(`If ${e[0]} ${e[1]}${rs(e)}, ${e[6]} `,'will '+e[7],' '+e[9]+'.',ds,'Loại 1: mệnh đề chính dùng will + V.',e[7])});
+
+T('b1-cond2','B1','Câu điều kiện loại 2',[`If + S + <b>quá khứ đơn</b>, S + <b>would</b> + V`,[`Giả định không có thật hoặc khó xảy ra ở hiện tại/tương lai.`,`Với be, dùng <b>were</b> cho mọi chủ ngữ (văn nói chấp nhận was).`,`Lời khuyên: If I were you, I would…`],[`If I had more time, I would learn Japanese. — Nếu tôi có nhiều thời gian hơn, tôi sẽ học tiếng Nhật.`,`If I were rich, I would travel around the world. — Nếu tôi giàu, tôi sẽ đi du lịch vòng quanh thế giới.`],[`Quá khứ ở đây không mang nghĩa quá khứ mà là “không có thật”.`]],
+(r,d)=>{const e=P(r,CD),ip=e[2]==='be'?'were':e[3];if(r()<.5)return I(`If ${e[0]} `,e[2]==='be'?'were/was':e[3],`${rs(e)}, ${e[6]} would ${e[7]} ${e[9]}.`,[[e[1],'Giả định không có thật ở hiện tại → mệnh đề if dùng quá khứ, không dùng hiện tại.'],['would '+e[2],'Không dùng would trong mệnh đề if.'],['had '+e[4],'had + V3 dùng cho loại 3 (quá khứ).']],'Loại 2: mệnh đề if dùng quá khứ đơn (be → were).',e[2]);
+const ds=[['will '+e[7],'Giả định (loại 2) → would, không dùng will.'],['would have '+e[8],'would have + V3 dùng cho loại 3.']];if(e[8]!==e[7])ds.push(['would '+e[8],'Sau would dùng V nguyên mẫu.']);return I(`If ${e[0]} ${ip}${rs(e)}, ${e[6]} `,'would '+e[7],' '+e[9]+'.',ds,'Loại 2: mệnh đề chính dùng would + V.',e[7])});
+
+const PS=[['English','speak','spoke','spoken','in many countries',0,0],['This bridge','build','built','built','in 1995',1,0],['These cars','make','made','made','in Japan',0,1],['The letters','deliver','delivered','delivered','every morning',0,1],['The Mona Lisa','paint','painted','painted','by Leonardo da Vinci',1,0],['Rice','grow','grew','grown','in the Mekong Delta',0,0],['The windows','clean','cleaned','cleaned','yesterday',1,1],['The thief','arrest','arrested','arrested','last night',1,0],['Coffee','produce','produced','produced','in the Central Highlands',0,0],['The emails','send','sent','sent','an hour ago',1,1]];
+T('b1-pass','B1','Câu bị động (hiện tại & quá khứ đơn)',[`S + <b>am/is/are</b> + V3 · S + <b>was/were</b> + V3 (+ by …)`,[`Dùng khi đối tượng chịu tác động quan trọng hơn người làm, hoặc không biết ai làm.`,`be chia theo chủ ngữ mới và theo thì của câu.`,`“by + người làm” chỉ thêm khi cần thiết.`],[`English is spoken in many countries. — Tiếng Anh được nói ở nhiều nước.`,`This bridge was built in 1995. — Cây cầu này được xây năm 1995.`],[`Bị động luôn có be + V3: ✗ The bridge built in 1995.`]],
+(r,d)=>{const [sj,b,v2,pp,rest,past,pl]=P(r,PS);const be=past?(pl?'were':'was'):(pl?'are':'is');const wn=past?(pl?'was':'were'):(pl?'is':'are');const wt=past?(pl?'are':'is'):(pl?'were':'was');const act=past?v2:(pl?b:b+'s');
+const ds=[[act,`“${sj}” chịu tác động (không tự ${b}) → phải dùng bị động: be + V3.`],[wn+' '+pp,`“${sj}” là ${pl?'số nhiều':'số ít'} → ${be}.`],[wt+' '+pp,past?'Sự việc đã xảy ra trong quá khứ → was/were.':'Sự thật/thói quen hiện tại → is/are.']];if(v2!==pp)ds.push([be+' '+v2,'Bị động cần V3, không phải V2.']);else ds.push([be+' '+b,'Bị động cần V3, không phải nguyên mẫu.']);
+return I(sj+' ',be+' '+pp,' '+rest+'.',ds,`Bị động ${past?'quá khứ đơn':'hiện tại đơn'}: ${be} + V3 (${b} → ${pp}).`,b)});
+
+T('b1-rel','B1','Mệnh đề quan hệ xác định',[`<b>who</b> (người) · <b>which</b> (vật) · <b>that</b> (người/vật) · <b>where</b> (nơi chốn) · <b>whose</b> (sở hữu) · <b>when</b> (thời gian)`,[`Mệnh đề xác định giúp xác định rõ người/vật đang nói tới, không có dấu phẩy.`,`Khi đại từ quan hệ làm tân ngữ, có thể lược bỏ: <i>the book (that) you gave me</i>.`,`where = in/at which; whose + danh từ.`],[`The woman who lives next door is a doctor. — Người phụ nữ sống cạnh nhà là bác sĩ.`,`That's the restaurant where we had our first date. — Đó là nhà hàng nơi chúng tôi hẹn hò lần đầu.`,`I have a friend whose father is a pilot. — Tôi có một người bạn có bố là phi công.`],[`who’s = who is, khác whose.`]],
+B(`
+1:The woman ___ lives next door is a doctor.|who/that|which~“which” dùng cho vật, không dùng cho người.|where~“where” thay cho nơi chốn.|Thay cho người → who/that.
+1:This is the phone ___ I bought last week.|which/that|who~“who” chỉ dùng cho người.|where~Không phải nơi chốn; “phone” là vật làm tân ngữ.|Thay cho vật → which/that.
+2:That's the restaurant ___ we had our first date.|where|which~“which” cần giới từ: “in which”.|who~Không phải người.|Nơi chốn + mệnh đề đầy đủ → where.
+2:I have a friend ___ father is a pilot.|whose|who~“who father” sai; cần sở hữu “whose”.|which~Chỉ sở hữu của người → whose.|Sở hữu (cha CỦA bạn ấy) → whose + danh từ.
+2:The students ___ passed the exam got a certificate.|who/that|which~Không dùng which cho người.|whose~whose + danh từ; ở đây không có danh từ sở hữu.|Người → who/that.
+2:He's the man ___ car was stolen.|whose|who's~who’s = who is → sai nghĩa.|that~“that car” không diễn tả sở hữu.|Sở hữu → whose.
+3:Do you remember the day ___ we first met?|when/that|where~Đây là thời gian, không phải nơi chốn.|who~Không phải người.|Thời gian → when.
+3:The book ___ you gave me is excellent.|that/which|what~“what” không đứng sau danh từ làm đại từ quan hệ.|who~Sách là vật.|Vật → which/that (có thể lược bỏ vì là tân ngữ).
+3:The village ___ my mother grew up is very small.|where/in which|which~Thiếu giới từ: “in which” hoặc “where”.|that~“that” không thay được nơi chốn khi mệnh đề đã đầy đủ.|Nơi chốn + mệnh đề đầy đủ → where = in which.
+4:The man ___ I spoke to on the phone was very helpful.|who/that/whom|whose~whose cần danh từ theo sau.|which~Người → who/that/whom.|Người làm tân ngữ → who/whom/that (có thể lược bỏ).
+4:This is the reason ___ I can't come.|why/that|which~Sau “the reason” dùng why/that.|because~“the reason because” sai.|the reason why/that …
+4:Everything ___ he said was true.|that|what~Sau everything/all/nothing dùng that, không dùng what.|who~Không chỉ người.|everything/anything/nothing + that.
+4:She's the most intelligent person ___ I have ever met.|that/who|what~Không dùng what.|which~Người → who/that.|Sau so sánh nhất thường dùng “that”.
+`));
+
+const MV=[['enjoy','enjoys','i'],['avoid','avoids','i'],["don't mind","doesn't mind",'i'],['keep','keeps','i'],["can't stand","can't stand",'i'],['want','wants','t'],['decide','decides','t'],['hope','hopes','t'],['plan','plans','t'],['refuse','refuses','t'],['need','needs','t'],['would like','would like','t'],['promise','promises','t']];
+const CV=[['swim','swimming','in the sea'],['learn','learning','Korean'],['travel','travelling','alone'],['cook','cooking','for my family'],['watch','watching','horror films'],['work','working','at night'],['buy','buying','a new car'],['move','moving','to another city'],['read','reading','before bed']];
+T('b1-gerinf','B1','Danh động từ (V-ing) & to V',[`enjoy / avoid / don't mind / keep / can't stand + <b>V-ing</b> · want / decide / hope / plan / refuse / need / would like / promise + <b>to V</b>`,[`Một số động từ chỉ đi với V-ing, một số chỉ đi với to V – cần học theo nhóm.`,`Sau giới từ luôn dùng V-ing: <i>interested in learning</i>.`,`V-ing có thể làm chủ ngữ: <i>Swimming is good for you.</i>`],[`She enjoys travelling alone. — Cô ấy thích đi du lịch một mình.`,`They decided to move to another city. — Họ quyết định chuyển sang thành phố khác.`],[`Một số động từ đổi nghĩa khi dùng V-ing/to V (remember, stop, try) – xem bài C1.`]],
+(r,d)=>{const s=su(r),m=P(r,MV),c=P(r,CV);const mv=s.k==='3'?m[1]:m[0];const ing=m[2]==='i';const a=ing?c[1]:'to '+c[0];
+const ds=ing?[['to '+c[0],`Sau “${m[0]}” dùng V-ing, không dùng to V.`],[c[0],`Sau “${m[0]}” cần V-ing.`],['to '+c[1],'Không có dạng “to + V-ing” ở đây.']]:[[c[1],`Sau “${m[0]}” dùng to V, không dùng V-ing.`],[c[0],'Thiếu “to”.'],['to '+c[1],'Sau “to” dùng V nguyên mẫu.']];
+return I(s.w+' '+mv+' ',a,' '+c[2]+'.',ds,`“${m[0]}” + ${ing?'V-ing':'to V'}.`,c[0])});
+
+const UT=[['play','playing','in the river'],['live','living','in the countryside'],['walk','walking','to school'],['have','having','long hair'],['eat','eating','a lot of sweets'],['watch','watching','cartoons every day']];
+T('b1-usedto','B1','used to',[`S + <b>used to</b> + V · S + <b>didn't use to</b> + V · <b>Did</b> + S + <b>use to</b> + V?`,[`Thói quen hoặc trạng thái trong quá khứ nay không còn.`,`Sau did/didn't dùng “use to” (không có -d).`,`Khác: be used to + V-ing = quen với việc gì.`],[`I used to play in the river when I was a child. — Hồi nhỏ tôi hay chơi ở sông.`,`She didn't use to like coffee. — Trước đây cô ấy không thích cà phê.`,`Did you use to live in the countryside? — Trước đây bạn có sống ở quê không?`],[`✗ I use to play (khẳng định quá khứ) → ✓ I used to play.`]],
+(r,d)=>{const s=su(r),[v,ing,o]=P(r,UT),m=d===1?0:Math.floor(r()*3);
+if(m===0)return I('When I was a child, I ','used to '+v,' '+o+'.',[['use to '+v,'Câu khẳng định dùng “used to”.'],['used to '+ing,'used to + V nguyên mẫu (be used to + V-ing mang nghĩa khác: quen với).'],['was used to '+v,'“was used to” = đã quen với, theo sau là V-ing/N.']],'Thói quen trong quá khứ → used to + V.','used to / '+v);
+if(m===1)return I(s.w+" didn't ",'use to '+v,' '+o+' as a child.',[['used to '+v,'Sau didn’t dùng “use to” (không có -d).'],['use '+v,'Thiếu “to”.'],['using to '+v,'Sai dạng.']],"Phủ định: didn't use to + V.",'used to / '+v);
+return I('Did you ','use to '+v,' '+o+'?',[['used to '+v,'Sau Did dùng “use to”.'],['use '+v,'Thiếu “to”.'],['use to '+ing,'Sau “to” dùng V nguyên mẫu.']],'Câu hỏi: Did + S + use to + V?','used to / '+v)});
+
+T('b1-modded','B1','Động từ khuyết thiếu suy đoán (hiện tại)',[`<b>must</b> (chắc chắn đúng) · <b>might/may/could</b> (có thể) · <b>can't</b> (chắc chắn không)`,[`Dựa vào bằng chứng để suy luận về hiện tại.`,`Phủ định của must (suy luận) là can't, KHÔNG phải mustn't.`],[`She has three cars. She must be rich. — Cô ấy có ba ô tô. Chắc hẳn cô ấy giàu.`,`He can't be at home. I just saw him at the office. — Anh ấy không thể ở nhà được. Tôi vừa thấy anh ấy ở văn phòng.`,`Lan might be in the library. — Lan có lẽ đang ở thư viện.`],[`mustn't = cấm, không dùng để suy luận.`]],
+B(`
+1:She has three cars and a big house. She ___ be rich.|must|can't~Có bằng chứng giàu → không thể nói “không thể giàu”.|should~should = nên; không dùng để suy luận chắc chắn ở đây.|Suy luận gần như chắc chắn (có bằng chứng) → must.
+1:He ___ be at home. I just saw him in the office.|can't|must~Bằng chứng cho thấy điều ngược lại.|mustn't~mustn’t = cấm, không dùng để suy luận.|Chắc chắn KHÔNG thể → can’t.
+2:I'm not sure where Lan is. She ___ be in the library.|might/may/could|must~Không chắc → không dùng must.|can't~Không có bằng chứng phủ định.|Có thể (không chắc) → might/may/could.
+2:You've been travelling all day. You ___ be exhausted.|must|can~“can” không dùng để suy luận khẳng định về một trường hợp cụ thể.|mustn't~mustn’t = cấm.|Suy luận chắc chắn → must.
+3:That ___ be Minh's car. His car is red, and this one is blue.|can't|mustn't~mustn’t = cấm đoán, không phải suy luận.|must~Ngược với bằng chứng.|Chắc chắn không phải → can’t.
+3:Take an umbrella. It ___ rain later.|might/may/could|must~Không có bằng chứng chắc chắn.|can't~Không có cơ sở để loại trừ.|Khả năng → might/may/could.
+4:She ___ be working – her light is still on at midnight.|must|can't~Bằng chứng ủng hộ chứ không phủ định.|should to~Sai cấu trúc.|must be V-ing = chắc hẳn đang làm.
+4:They ___ be at home. Nobody is answering the phone.|can't/might not/may not|mustn't~mustn’t = cấm, không dùng để suy luận.|must~Ngược với bằng chứng.|Suy luận phủ định → can’t (chắc chắn) / might not (có lẽ không).
+3:Don't eat that mushroom! It ___ be poisonous.|could/might/may|must not~“must not” = cấm; suy đoán phủ định dùng can’t.|can~can không dùng cho khả năng của một trường hợp cụ thể.|Khả năng nguy hiểm → could/might/may.
+`));
+
+const PPC=[['wait','waiting','for the bus','for 30 minutes'],['learn','learning','English','since 2019'],['work','working','here','for five years'],['study','studying','for the exam','all morning'],['run','running','in the park','for an hour'],['play','playing','video games','since lunchtime']];
+T('b1-ppc','B1','Hiện tại hoàn thành tiếp diễn',[`S + <b>have/has been</b> + <b>V-ing</b>`,[`Hành động bắt đầu trong quá khứ, kéo dài liên tục đến hiện tại (nhấn mạnh quá trình).`,`Thường đi với for, since, all day, how long.`],[`I have been waiting for the bus for 30 minutes. — Tôi đã đợi xe buýt 30 phút rồi.`,`She has been learning English since 2019. — Cô ấy học tiếng Anh từ năm 2019.`],[`Động từ trạng thái (know, like) dùng HTHT thường: I have known him for years.`]],
+(r,d)=>{const s=su(r),[b,ing,o,t]=P(r,PPC),h=HV(s.k),oh=h==='has'?'have':'has';
+return I(s.w+' ',h+' been '+ing,' '+o+' '+t+'.',[[h+' '+ing,'Thiếu “been”: have/has + been + V-ing.'],[BE[s.k]+' '+ing,`Có “${t}” → bắt đầu trong quá khứ và kéo dài đến nay → HTHT tiếp diễn.`],[oh+' been '+ing,`Chủ ngữ “${s.w}” cần “${h}”.`],[h+' been '+b,'Sau been dùng V-ing.']],`Kéo dài đến hiện tại (${t}) → ${h} been + V-ing.`,b)});
+
+T('b1-tooenough','B1','too & enough',[`<b>too</b> + adj/adv (+ to V) · adj/adv + <b>enough</b> (+ to V) · <b>enough</b> + danh từ`,[`too = quá (mang nghĩa tiêu cực, không thể làm gì).`,`enough = đủ; đứng SAU tính từ/trạng từ nhưng TRƯỚC danh từ.`,`Có thể thêm for + người: too heavy for me to carry.`],[`This coffee is too hot to drink. — Cà phê nóng quá, không uống được.`,`He isn't old enough to drive. — Cậu ấy chưa đủ tuổi lái xe.`,`We don't have enough money. — Chúng tôi không đủ tiền.`],[`✗ enough old → ✓ old enough.`]],
+B(`
+1:He's only 15. He isn't ___ to drive a car.|old enough|enough old~“enough” đứng SAU tính từ.|too old~Nghĩa ngược: “quá già”.|tính từ + enough + to V.
+1:This coffee is ___ to drink. Wait a minute.|too hot|hot enough~Nghĩa ngược: “đủ nóng để uống”.|enough hot~Sai vị trí.|too + tính từ + to V = quá … không thể.
+2:We don't have ___ to buy a new car.|enough money|money enough~Với danh từ, “enough” đứng TRƯỚC.|too money~“too” không đứng trước danh từ.|enough + danh từ.
+2:The box is ___ for me to carry.|too heavy|heavy enough~Nghĩa: đủ nặng → không hợp ngữ cảnh.|very heavy~“very” không đi với cấu trúc “for me to carry”.|too + adj + for sb + to V.
+2:She didn't run ___ to catch the bus.|fast enough|enough fast~enough đứng sau trạng từ.|too fast~Chạy quá nhanh không làm lỡ xe.|trạng từ + enough.
+3:There aren't ___ for everyone.|enough chairs|chairs enough~enough đứng trước danh từ.|too chairs~“too” không đứng trước danh từ.|enough + danh từ số nhiều.
+3:The film was ___ boring that I fell asleep.|so|too~too + adj + to V; với “that” dùng so … that.|such~such + (a/an) + adj + N.|so + adj + that …
+3:It was ___ a hot day that we stayed indoors.|such|so~so + adj (không có danh từ); có “a hot day” → such.|too~Sai cấu trúc.|such + a/an + adj + N + that …
+4:The instructions were ___ complicated for anyone to follow.|too|enough~enough đứng sau tính từ và mang nghĩa “đủ”.|so~so … that, không đi với for … to V.|too + adj + for sb + to V.
+4:He spoke ___ for everyone to hear.|clearly enough|enough clearly~enough đứng sau trạng từ.|too clearly~Nghĩa: quá rõ đến nỗi không nghe được – vô lý.|adv + enough + for sb + to V.
+`));
+
+// ---------- B2 ----------
+T('b2-pastperf','B2','Quá khứ hoàn thành',[`S + <b>had</b> + <b>V3</b>`,[`Hành động hoàn tất TRƯỚC một hành động/mốc khác trong quá khứ.`,`Thường với by the time, before, after, already, when.`],[`By the time Lan came home, I had cleaned the kitchen. — Lúc Lan về thì tôi đã lau bếp xong.`,`When we arrived, the film had already started. — Khi chúng tôi đến, phim đã bắt đầu rồi.`],[`had dùng cho mọi chủ ngữ.`,`Không dùng HTHT khi kể chuyện quá khứ.`]],
+(r,d)=>{const s=su(r),v=P(r,V.filter(x=>['clean','cook','wash','fix','write','make','buy','do','send','eat'].includes(x[0]))),o=P(r,v[5]);let n=P(r,NM.filter(x=>x!==s.w));const t=P(r,[`By the time ${n} came home, `,`By the time ${n} arrived, `,`By the time ${n} woke up, `]);const al=d>2&&r()<.5?'already ':'';
+const ds=[[al+v[2],'Hành động này xảy ra TRƯỚC một hành động khác trong quá khứ → quá khứ hoàn thành.'],[HV(s.k)+' '+al+v[3],'HTHT không dùng khi kể chuyện với mốc quá khứ.']];if(v[2]!==v[3])ds.push(['had '+al+v[2],'Sau had dùng V3.']);else ds.push(['had '+al+v[0],'Sau had dùng V3.']);
+return I(t+low(s.w)+' ','had '+al+v[3],' '+o+'.',ds,`Hoàn tất trước mốc “${t.replace(/, $/,'')}” → had + V3 (${v[3]}).`,(al?'already / ':'')+v[0])});
+
+T('b2-cond3','B2','Câu điều kiện loại 3',[`If + S + <b>had + V3</b>, S + <b>would have + V3</b>`,[`Giả định trái với sự thật trong quá khứ; thường diễn tả sự hối tiếc.`,`could/might have + V3 cũng dùng được ở mệnh đề chính.`],[`If she had studied, she would have passed. — Nếu cô ấy học thì đã đỗ rồi.`,`If we had taken a taxi, we would have arrived on time. — Nếu chúng tôi đi taxi thì đã đến đúng giờ.`],[`✗ If I would have known → ✓ If I had known.`]],
+(r,d)=>{const e=P(r,CD);if(r()<.5)return I(`If ${e[0]} `,'had '+e[4],`${rs(e)}, ${e[6]} would have ${e[8]} ${e[9]}.`,[[e[3],'Loại 3 nói về quá khứ không có thật → had + V3.'],['would have '+e[4],'Không dùng would trong mệnh đề if.'],['has '+e[4],'Cần had (quá khứ hoàn thành).']],'Loại 3: mệnh đề if dùng had + V3.',e[2]);
+const ds=[['would '+e[7],'would + V là loại 2 (hiện tại).'],['will have '+e[8],'Giả định → would, không dùng will.']];if(e[8]!==e[7])ds.push(['would have '+e[7],'Sau have dùng V3.']);return I(`If ${e[0]} had ${e[4]}${rs(e)}, ${e[6]} `,'would have '+e[8],' '+e[9]+'.',ds,'Loại 3: mệnh đề chính dùng would have + V3.',e[7])});
+
+T('b2-mixed','B2','Câu điều kiện hỗn hợp',[`If + <b>had V3</b> (quá khứ), S + <b>would V</b> (hiện tại) · If + <b>V2</b> (hiện tại), S + <b>would have V3</b> (quá khứ)`,[`Điều kiện quá khứ → kết quả hiện tại (thường có now).`,`Điều kiện/đặc điểm hiện tại → kết quả trong quá khứ.`],[`If I had taken the job, I would be rich now. — Nếu hồi đó tôi nhận việc thì giờ đã giàu.`,`If I spoke French, I would have understood the film. — Nếu tôi biết tiếng Pháp thì đã hiểu bộ phim.`],[`Xác định thời gian của TỪNG mệnh đề để chọn thì.`]],
+B(`
+2F:If I had taken the job, I ___ (be) rich now.|would be|would have been~Có “now” → kết quả ở hiện tại → would + V.|will be~Giả định không có thật → không dùng will.|Điều kiện quá khứ → kết quả hiện tại (now): would + V.
+2F:If she ___ (not miss) the flight, she would be here now.|hadn't missed|didn't miss~Việc lỡ chuyến bay đã xảy ra trong quá khứ → had + V3.|wouldn't miss~Không dùng would trong mệnh đề if.|Nguyên nhân trong quá khứ → if + had (not) + V3.
+3F:If he were more careful, he ___ (not have) the accident yesterday.|wouldn't have had|wouldn't have~Có “yesterday” → kết quả quá khứ → would have + V3.|didn't have~Mệnh đề chính của câu điều kiện cần would.|Đặc điểm hiện tại (were) → kết quả quá khứ: would have + V3.
+3F:If I ___ (speak) French, I would have understood the film last night.|spoke|had spoken~Khả năng nói tiếng Pháp là sự thật chung (hiện tại) → quá khứ đơn.|speak~Giả định trái hiện tại → lùi về quá khứ.|Điều kiện trái hiện tại (spoke) → kết quả quá khứ.
+2F:If we had left earlier, we ___ (not be) stuck in traffic now.|wouldn't be|won't be~Giả định → không dùng will.|wouldn't have been~Có “now” → would + V.|Loại hỗn hợp: if + had V3, would + V (now).
+4F:If you ___ (not lend) me the money last year, I wouldn't have my own business today.|hadn't lent|didn't lend~Việc cho mượn xảy ra năm ngoái → had + V3.|wouldn't lend~Không dùng would trong mệnh đề if.|Điều kiện quá khứ → kết quả hiện tại.
+4F:If she weren't so shy, she ___ (speak) at the meeting yesterday.|would have spoken|would speak~“yesterday” → kết quả quá khứ → would have V3.|had spoken~Mệnh đề chính cần would.|Tính cách hiện tại → kết quả quá khứ.
+4F:If I ___ (know) him better, I would have invited him to the wedding last month.|knew|know~Giả định trái hiện tại → quá khứ đơn.|would know~Không dùng would trong mệnh đề if.|Điều kiện hiện tại (vẫn không thân) → kết quả quá khứ.
+`));
+
+T('b2-rep','B2','Câu tường thuật (câu kể)',[`S + said (that) + S + <b>động từ lùi một thì</b>`,[`am/is → was · are → were · V/Vs → V2 · will → would · can → could · V2 → had V3 · have V3 → had V3.`,`Đổi đại từ và trạng từ: here → there, now → then, today → that day, tomorrow → the next day, yesterday → the day before.`,`tell + người + (that): <i>She told me (that)…</i>`],[`“I am tired,” she said. → She said that she was tired.`,`“I will call you,” he said. → He said he would call me.`],[`Không lùi thì nếu điều được nói vẫn đúng ở hiện tại (không bắt buộc).`]],
+B(`
+2F:“I am tired,” she said. → She said that she ___ (be) tired.|was|is~Tường thuật với “said” → lùi thì: am → was.|has been~Không đúng quy tắc lùi thì của hiện tại đơn.|Hiện tại đơn → quá khứ đơn.
+2F:“I will call you,” he said. → He said that he ___ (call) me.|would call|will call~Lùi thì: will → would.|called~will → would, không phải quá khứ đơn.|will → would.
+2F:“We are watching TV,” they said. → They said they ___ (watch) TV.|were watching|are watching~Cần lùi thì: are → were.|watched~Hiện tại tiếp diễn → quá khứ tiếp diễn.|HTTD → QKTD.
+2F:“I can swim,” the boy said. → The boy said he ___ swim.|could|can~can → could.|was able~Thiếu “to”.|can → could.
+3F:“I saw the film yesterday,” Lan said. → Lan said she ___ (see) the film the day before.|had seen|saw~Lùi thì: quá khứ đơn → quá khứ hoàn thành.|has seen~HTHT không dùng khi lùi thì.|QKĐ → QKHT; yesterday → the day before.
+3F:“I have finished my homework,” Minh said. → Minh said he ___ (finish) his homework.|had finished|has finished~Lùi thì: has finished → had finished.|finished~HTHT → QKHT.|HTHT → QKHT.
+3:“I live here,” she said. → She said she lived ___.|there|here~Đổi trạng từ nơi chốn: here → there.|this place~Thường đổi “here” → “there”.|here → there; now → then.
+3:“I'm leaving tomorrow,” he said. → He said he was leaving ___.|the next day/the following day|tomorrow~Khi tường thuật, “tomorrow” → “the next day”.|yesterday~Sai nghĩa hoàn toàn.|tomorrow → the next day / the following day.
+4F:“Don't touch the screen,” the teacher told us. → The teacher told us ___ (not touch) the screen.|not to touch|don't touch~Mệnh lệnh tường thuật: tell sb (not) to V.|to not touch~Trật tự chuẩn: not to V.|Mệnh lệnh phủ định → told sb not to V.
+4:“Let's go to the beach,” she said. → She ___ going to the beach.|suggested|said~“said going” sai; lời rủ rê → suggest + V-ing.|told~told cần tân ngữ chỉ người.|Let's … → suggested + V-ing.
+4:“I'm sorry I'm late,” he said. → He apologised ___ late.|for being|to be~apologise for + V-ing.|for be~Sau giới từ dùng V-ing.|apologise (to sb) for + V-ing.
+3F:“I may come later,” Mai said. → Mai said she ___ come later.|might|may~Lùi thì: may → might.|can~Sai nghĩa.|may → might.
+4:“You should see a doctor,” he said to me. → He ___ me to see a doctor.|advised|said~said không đi với tân ngữ + to V.|suggested~suggest không đi với sb + to V.|advise sb to V.
+`));
+
+const RQ=[['Where do you live?','He asked me where ','I lived','did I live','do I live'],['What time does the film start?','She asked me what time ','the film started','did the film start','does the film start'],['Why are you late?','The teacher asked me why ','I was late','was I late','am I late'],['How old is your brother?','She asked me how old ','my brother was','was my brother','is my brother'],['What are you doing?','He asked me what ','I was doing','was I doing','am I doing']];
+const RY=[['Do you like coffee?',' I liked coffee'],['Are you tired?',' I was tired'],['Have you finished?',' I had finished'],['Can you swim?',' I could swim']];
+T('b2-repq','B2','Câu hỏi tường thuật',[`asked (me) + <b>Wh-</b> + S + V (lùi thì) · asked (me) + <b>if/whether</b> + S + V`,[`Dùng trật tự câu KHẲNG ĐỊNH (S + V), không đảo trợ động từ, không có dấu hỏi.`,`Câu hỏi Yes/No dùng if/whether.`,`Vẫn lùi thì như câu kể.`],[`“Where do you live?” → He asked me where I lived.`,`“Do you like coffee?” → She asked me if I liked coffee.`],[`✗ He asked me where did I live.`]],
+(r,d)=>{if(r()<.6){const [q,b,a,w1,w2]=P(r,RQ);return I(`“${q}” → ${b}`,a,'.',[[w1,'Câu hỏi tường thuật dùng trật tự câu KHẲNG ĐỊNH (S + V), không đảo trợ động từ.'],[w2,'Vừa giữ trật tự câu hỏi vừa không lùi thì.']],'Tường thuật câu hỏi Wh-: asked + từ để hỏi + S + V (lùi thì).','')}
+const [q,f]=P(r,RY);return I(`“${q}” → She asked me `,'if/whether',f+'.',[['that','“that” dùng cho câu kể; câu hỏi Yes/No dùng if/whether.'],['do','Không dùng trợ động từ do trong câu hỏi tường thuật.'],['what','Câu hỏi gốc là Yes/No, không có từ để hỏi.']],'Câu hỏi Yes/No → asked + if/whether + S + V.','')});
+
+T('b2-passadv','B2','Bị động nâng cao',[`modal + <b>be V3</b> · am/is/are/was/were + <b>being V3</b> · have/has/had + <b>been V3</b> · will <b>be V3</b>`,[`Bị động có thể dùng với mọi thì: lấy “be” chia theo thì rồi thêm V3.`,`Tiếp diễn: being + V3; hoàn thành: been + V3.`],[`The report must be finished by Friday. — Báo cáo phải được hoàn thành trước thứ Sáu.`,`A new hospital is being built. — Một bệnh viện mới đang được xây.`,`The emails have already been sent. — Email đã được gửi đi rồi.`],[`Giữ nguyên giới từ của cụm động từ: deal with → be dealt with.`]],
+B(`
+2F:The report ___ (must / finish) by Friday.|must be finished|must finished~Thiếu “be”: modal + be + V3.|must be finish~Sau be cần V3.|Bị động với modal: modal + be + V3.
+2F:A new hospital ___ (build) in our town at the moment.|is being built|is built~“at the moment” → đang diễn ra → bị động tiếp diễn.|is building~Bệnh viện không tự xây → cần bị động.|Bị động HTTD: am/is/are + being + V3.
+2F:The emails ___ (already / send) to all customers.|have already been sent|have already sent~Email không tự gửi → bị động: have been + V3.|are already send~Sai cấu trúc.|Bị động HTHT: have/has + been + V3.
+2F:The results ___ (announce) next week.|will be announced|will announce~Kết quả được công bố → bị động.|are announce~Sai cấu trúc.|Bị động tương lai: will be + V3.
+3F:The suspect ___ (question) by the police when I arrived.|was being questioned|was questioning~Nghi phạm bị thẩm vấn → bị động.|was questioned~“when I arrived” → đang diễn ra lúc đó → QKTD bị động.|Bị động QKTD: was/were + being + V3.
+3F:By the time we arrived, all the food ___ (eat).|had been eaten|was eaten~Đã xảy ra trước một mốc quá khứ → QKHT bị động.|had eaten~Thức ăn không tự ăn → bị động.|Bị động QKHT: had been + V3.
+3F:This problem should ___ (deal) with immediately.|be dealt|deal~Vấn đề “được giải quyết” → bị động.|been dealt~Sau modal (không có have) dùng “be”.|modal + be + V3; giữ nguyên giới từ “with”.
+4F:The new rules are expected ___ (introduce) next year.|to be introduced|to introduce~Quy định được ban hành → bị động.|being introduced~Sau expected dùng to V.|be expected + to be V3.
+4F:I hate ___ (tell) what to do.|being told|telling~Tôi BỊ bảo → bị động.|to tell~Nghĩa chủ động – sai.|V-ing bị động: being + V3.
+4F:She is said ___ (offer) the job last week, but she refused.|to have been offered|to be offered~Việc xảy ra trong quá khứ → to have been V3.|to have offered~Cô ấy được mời → bị động.|to have been V3 = bị động quá khứ sau động từ tường thuật.
+3F:The house needs ___ (paint).|painting/to be painted|to paint~Ngôi nhà được sơn → nghĩa bị động.|paint~Sai dạng.|need + V-ing / to be V3 (nghĩa bị động).
+`));
+
+T('b2-relnd','B2','Mệnh đề quan hệ không xác định',[`N, <b>who/which/whose/where</b> …, + phần còn lại của câu`,[`Bổ sung thông tin phụ cho danh từ đã xác định; có dấu phẩy.`,`KHÔNG dùng “that”, KHÔNG lược bỏ đại từ quan hệ.`,`which có thể thay cho cả mệnh đề phía trước.`,`Lượng từ + of + whom/which: <i>both of whom, some of which</i>.`],[`My brother, who lives in Canada, is an engineer. — Anh trai tôi, người sống ở Canada, là kỹ sư.`,`He failed the exam, which surprised everyone. — Anh ấy trượt, điều này làm mọi người ngạc nhiên.`],[`Tên riêng, “my mother”… luôn dùng mệnh đề không xác định.`]],
+B(`
+2:My brother, ___ lives in Canada, is an engineer.|who|that~Mệnh đề không xác định (có dấu phẩy) không dùng “that”.|which~Người → who.|Có dấu phẩy + người → who.
+2:Hanoi, ___ is the capital of Vietnam, has about 8 million people.|which|that~Không dùng “that” sau dấu phẩy.|where~Mệnh đề thiếu chủ ngữ → cần which, không phải where.|Vật/nơi chốn làm chủ ngữ → which.
+2:The Mekong, ___ flows through six countries, is very long.|which|who~Sông là vật.|that~Không dùng “that” sau dấu phẩy.|Vật → which.
+3:Hue, ___ I spent my childhood, is a beautiful city.|where|which~“which” cần giới từ (in which).|that~Không dùng “that” sau dấu phẩy.|Nơi chốn + mệnh đề đầy đủ → where.
+3:He failed the exam, ___ surprised everyone.|which|that~Không dùng that để chỉ cả mệnh đề trước.|what~“what” không thay cho cả câu phía trước.|“which” thay cho cả mệnh đề phía trước.
+3:Ms Lan, ___ son is in my class, is a nurse.|whose|who's~who’s = who is.|that~Không dùng “that” trong mệnh đề không xác định.|Sở hữu → whose.
+3:I have two sisters, both of ___ are doctors.|whom|who~Sau giới từ (of) dùng whom.|them~“both of them” cần câu mới, không nối được mệnh đề.|Lượng từ + of + whom (người) / which (vật).
+4:The company, ___ headquarters are in Tokyo, employs 5,000 people.|whose|which~Chỉ sở hữu (trụ sở CỦA công ty) → whose.|that~Không dùng that sau dấu phẩy.|whose dùng được cho cả vật.
+4:I spoke to the manager, ___ was very helpful.|who|whom~Đại từ làm chủ ngữ → who.|which~Người → who.|Chủ ngữ của mệnh đề → who.
+4:He gave me three books, none of ___ I have read.|which|them~“none of them” cần câu mới.|that~Không dùng that sau giới từ.|Lượng từ + of + which (vật).
+4:The meeting, ___ was scheduled for Monday, has been postponed.|which|who~Cuộc họp là vật.|what~Không dùng what làm đại từ quan hệ.|Vật → which.
+`));
+
+T('b2-wish','B2','wish / if only',[`wish + <b>V2</b> (trái hiện tại) · wish + <b>had V3</b> (hối tiếc quá khứ) · wish + S + <b>would</b> V (mong người khác thay đổi)`,[`Dùng were cho mọi chủ ngữ với be (văn nói: was).`,`if only mang nghĩa mạnh hơn wish.`],[`I wish I knew the answer. — Ước gì tôi biết câu trả lời.`,`If only I had studied harder. — Giá mà tôi đã học chăm hơn.`,`I wish he would stop. — Ước gì anh ta thôi đi.`],[`Không dùng would khi chủ ngữ của wish và mệnh đề giống nhau: ✗ I wish I would.`]],
+B(`
+2F:I don't know the answer. I wish I ___ (know) it.|knew|know~Ước trái hiện tại → lùi về quá khứ đơn.|had known~Đây là hiện tại, không phải quá khứ.|wish + V2 = ước trái hiện tại.
+2F:I'm so short. I wish I ___ (be) taller.|were/was|am~Ước trái hiện tại → were/was.|would be~wish + would dùng cho mong người khác thay đổi hành vi.|wish + were (trang trọng)/was.
+2F:It's raining. I wish it ___ (not rain).|wasn't raining/weren't raining|doesn't rain~Không dùng hiện tại sau wish.|hadn't rained~Đang mưa (hiện tại) → QK tiếp diễn.|wish + QK tiếp diễn cho việc đang xảy ra.
+3F:I didn't study. If only I ___ (study) harder last year.|had studied|studied~“last year” → hối tiếc quá khứ → had + V3.|would study~Không dùng would cho quá khứ.|wish/if only + QKHT = hối tiếc quá khứ.
+3F:My neighbour plays loud music every night. I wish he ___ (stop).|would stop|stops~Không dùng hiện tại sau wish.|had stopped~Không nói về quá khứ.|wish + S + would + V: mong người khác thay đổi.
+3F:I wish I ___ (not say) that to her yesterday.|hadn't said|didn't say~“yesterday” → hối tiếc quá khứ → QKHT.|wouldn't say~Không dùng would cho việc đã xảy ra.|Hối tiếc quá khứ → hadn’t + V3.
+4F:I wish you ___ (not keep) interrupting me.|wouldn't keep|don't keep~Không dùng hiện tại sau wish.|hadn't kept~Hành vi đang lặp lại → would.|Phàn nàn hành vi của người khác → wish + would.
+4F:If only I ___ (can) speak Japanese – this trip would be much easier.|could|can~Ước trái hiện tại → can lùi thành could.|would~“would” dùng cho mong người khác thay đổi.|wish/if only + could = ước có khả năng.
+4F:She wishes she ___ (go) to the party last night.|had gone|went~Có “last night” → hối tiếc quá khứ.|would go~Không dùng would cho quá khứ.|wish + had V3.
+`));
+
+T('b2-modpast','B2','Động từ khuyết thiếu ở quá khứ',[`must / might / could / can't / should / needn't + <b>have + V3</b>`,[`must have V3: chắc hẳn đã. can't/couldn't have V3: chắc chắn đã không.`,`might/may/could have V3: có lẽ đã.`,`should have V3: lẽ ra nên (nhưng đã không). needn't have V3: đã làm nhưng hoá ra không cần.`],[`The ground is wet. It must have rained. — Đất ướt. Chắc hẳn trời đã mưa.`,`You should have told me earlier. — Lẽ ra bạn nên nói với tôi sớm hơn.`],[`Phủ định suy luận: can't have, KHÔNG dùng mustn't have.`]],
+B(`
+2F:The ground is wet. It ___ (must / rain) last night.|must have rained|must rain~Suy luận về quá khứ → must have + V3.|must rained~Sau modal là nguyên mẫu; quá khứ dùng have + V3.|Suy luận chắc chắn về quá khứ → must have V3.
+2F:You ___ (should / tell) me earlier! Now it's too late.|should have told|should tell~Trách việc đã không làm trong quá khứ → should have V3.|should told~Sai cấu trúc.|Lẽ ra nên (nhưng đã không) → should have V3.
+2F:I'm not sure why he's late. He ___ (might / miss) the bus.|might have missed|might miss~Việc trễ đã xảy ra → suy đoán quá khứ.|might missed~Sau might dùng have + V3.|Có lẽ đã → might/may/could have V3.
+3F:She ___ (can't / see) me. She wasn't wearing her glasses.|can't have seen/couldn't have seen|mustn't have seen~Suy luận phủ định dùng can’t/couldn’t have, không dùng mustn’t.|can't see~Sự việc trong quá khứ → can’t have V3.|Chắc chắn không thể (quá khứ) → can’t/couldn’t have V3.
+3F:You ___ (needn't / buy) any milk. We had plenty.|needn't have bought|didn't need buy~Thiếu “to”.|needn't buy~Việc đã làm (đã mua) → needn’t have V3.|needn’t have V3 = đã làm nhưng hoá ra không cần.
+3F:They ___ (could / win) the match, but they made too many mistakes.|could have won|could win~Khả năng trong quá khứ đã không xảy ra → could have V3.|can have won~“can have” không dùng theo nghĩa này.|could have V3 = đã có thể (nhưng không).
+4F:He ___ (must / forget) about the meeting – he's never late.|must have forgotten|must forget~Suy luận về việc đã xảy ra → must have V3.|must have forgot~V3 của forget là forgotten.|must have + V3.
+4F:I ___ (may / leave) my umbrella on the bus. I can't find it anywhere.|may have left/might have left|may leave~Việc đã xảy ra → may have V3.|may have leave~Sau have dùng V3.|may/might have V3 = có lẽ đã.
+4F:You ___ (not need / come) so early. The film doesn't start until 8.|needn't have come/didn't need to come|didn't need come~Thiếu “to”.|needn't come~Việc đã xảy ra → needn’t have V3.|needn’t have V3 = đã làm nhưng hoá ra không cần.
+`));
+
+const CA=[['{p} hair','cut','cut','cutting'],['{p} car','repair','repaired','repairing'],['{p} eyes','test','tested','testing'],['{p} house','paint','painted','painting'],['{p} phone','fix','fixed','fixing'],['the roof','repair','repaired','repairing'],['a new kitchen','install','installed','installing']];
+const poss=s=>s.w==='I'?'my':s.w==='You'?'your':s.w==='We'?'our':s.k==='p'?'their':s.g==='f'?'her':'his';
+T('b2-caus','B2','Thể sai khiến: have / get something done',[`S + <b>have/get</b> + O + <b>V3</b>`,[`Nhờ/thuê người khác làm việc gì cho mình (nghĩa bị động).`,`have/get chia theo thì: had my hair cut, am having the car repaired.`,`Phân biệt: have sb do sth (nhờ ai làm), make sb do sth (bắt ai làm).`],[`I had my hair cut last week. — Tuần trước tôi đi cắt tóc.`,`We are getting the house painted. — Chúng tôi đang thuê người sơn nhà.`],[`O đứng giữa have và V3: ✗ I had cut my hair (= tự cắt).`]],
+(r,d)=>{const s=su(r),[o0,b,pp,ing]=P(r,CA),o=o0.replace('{p}',poss(s));
+if(r()<.6){const ds=[[ing,'Không dùng V-ing trong cấu trúc have + O + V3.'],['to '+b,'Không có “to” ở đây.']];if(b!==pp)ds.unshift([b,'have something + V3 mang nghĩa bị động (được người khác làm).']);else ds.push([b+'ed','“cut” là động từ bất quy tắc: cut → cut → cut.']);return I(`${s.w} had ${o} `,pp,' last week.',ds,'have + O + V3 = nhờ/thuê người khác làm.',b)}
+return I(s.w+' ','had/got',` ${o} ${pp} yesterday.`,[['made','“make sb do sth” = bắt ai làm; không đi với V3 theo nghĩa này.'],['did','“did + O + V3” không phải cấu trúc đúng.'],['was','Sai cấu trúc.']],'have/get + O + V3 = nhờ người khác làm việc gì.','')});
+
+T('b2-fut','B2','Tương lai tiếp diễn & tương lai hoàn thành',[`<b>will be + V-ing</b> (đang diễn ra tại một thời điểm tương lai) · <b>will have + V3</b> (hoàn tất trước một mốc tương lai)`,[`Tương lai tiếp diễn: this time tomorrow, at 8 o'clock tonight, at this time next week.`,`Tương lai hoàn thành: by 2030, by the end of…, by the time…`],[`This time tomorrow, I will be flying to Tokyo. — Giờ này ngày mai tôi đang bay tới Tokyo.`,`By 2030, they will have finished the bridge. — Đến năm 2030 họ sẽ xây xong cây cầu.`],[`Sau will luôn là nguyên mẫu (be/have).`]],
+(r,d)=>{const s=su(r),v=P(r,V),o=P(r,v[5]);if(r()<.5){const t=P(r,['By 2030,','By the end of next month,','By the time you arrive,']);const ds=[['will '+v[0],`Có “${t.replace(',','')}” → hoàn tất TRƯỚC một mốc tương lai → will have + V3.`],['has '+v[3],'Cần thì tương lai.']];if(v[2]!==v[3])ds.push(['will have '+v[2],'Sau have dùng V3.']);else ds.push(['will had '+v[3],'Sau will dùng nguyên mẫu “have”.']);return I(t+' '+low(s.w)+' ','will have '+v[3],' '+o+'.',ds,'Tương lai hoàn thành: will have + V3.',v[0])}
+const t=P(r,['This time tomorrow,',"At 8 o'clock tonight,",'At this time next week,']);return I(t+' '+low(s.w)+' ','will be '+v[4],' '+o+'.',[['will '+v[4],'Thiếu “be”: will be + V-ing.'],['will being '+v[4],'Sau will dùng nguyên mẫu “be”.'],[BE[s.k]+' '+v[4],'Mốc thời gian tương lai → cần will be + V-ing.']],'Đang diễn ra tại một thời điểm tương lai → will be + V-ing.',v[0])});
+
+T('b2-contrast','B2','Liên từ tương phản: although / despite / however',[`<b>although/even though</b> + mệnh đề · <b>despite/in spite of</b> + N/V-ing · <b>However,</b> + câu`,[`although/though/even though + S + V.`,`despite/in spite of + danh từ / V-ing / the fact that + mệnh đề.`,`however nối hai câu, thường đứng đầu câu thứ hai và có dấu phẩy.`],[`Although it was raining, we went for a walk. — Dù trời mưa, chúng tôi vẫn đi dạo.`,`Despite the rain, we went for a walk.`,`The hotel was expensive. However, the room was small. — Khách sạn đắt. Tuy nhiên phòng lại nhỏ.`],[`✗ despite of → ✓ despite / in spite of.`]],
+B(`
+1:___ the rain, we went for a walk.|Despite/In spite of|Although~Sau although cần một mệnh đề (S + V), “the rain” chỉ là danh từ.|However~However không nối trực tiếp danh từ với câu.|despite/in spite of + danh từ/V-ing.
+1:___ it was raining, we went for a walk.|Although/Even though/Though|Despite~Sau despite là danh từ/V-ing, không phải mệnh đề.|In spite~Thiếu “of”, và vẫn không đi với mệnh đề.|although + mệnh đề.
+2:The hotel was expensive. ___, the room was small.|However|Although~Although không đứng một mình rồi ngắt bằng dấu phẩy.|Despite~Despite cần danh từ theo sau.|However, + câu = Tuy nhiên.
+2:She passed the exam ___ not studying very much.|despite|although~Sau although cần mệnh đề có chủ ngữ.|in spite~Thiếu “of”.|despite + V-ing.
+2:I like him, ___ he can be annoying sometimes.|although/though/even though|despite~Theo sau là mệnh đề → although.|in spite of~Theo sau là mệnh đề → although.|although + mệnh đề.
+3:In spite of ___ tired, he finished the race.|being|he was~In spite of + V-ing / the fact that + mệnh đề.|be~Sau giới từ dùng V-ing.|in spite of + being.
+3:Despite ___ he was ill, he went to work.|the fact that|that~Despite không đi trực tiếp với “that”.|of~“despite of” sai.|despite the fact that + mệnh đề.
+4:___ hard she tried, she couldn't open the jar.|However/No matter how|Although~Although không đi trực tiếp với tính từ/trạng từ đứng đầu.|Despite~Despite + N/V-ing.|However + adj/adv + S + V = Dù … đến đâu.
+4:___ the fact that it was late, they kept working.|Despite/In spite of|Although~Although + mệnh đề, không đi với “the fact that”.|However~Sai cấu trúc.|despite/in spite of the fact that + mệnh đề.
+4:Tired ___ he was, he kept working.|as/though|although~Cấu trúc đảo: adj + as/though + S + V.|despite~Sai.|Adj + as/though + S + be = Dù … (trang trọng).
+3:He's very rich. ___, he isn't happy.|Nevertheless/However|Although~Although cần mệnh đề theo sau trong cùng câu.|Despite~Despite cần danh từ.|Nevertheless/However, + câu.
+`));
+
+// ---------- C1 ----------
+T('c1-inv','C1','Đảo ngữ với trạng từ phủ định',[`Never / Rarely / Seldom / Little / Not only / Hardly … when / No sooner … than / Only then / Under no circumstances + <b>trợ động từ + S + V</b>`,[`Dùng trong văn trang trọng để nhấn mạnh.`,`Nếu không có trợ động từ, mượn do/does/did.`,`Hardly/Scarcely … when và No sooner … than thường dùng QKHT.`],[`Never have I seen such a beautiful sunset. — Chưa bao giờ tôi thấy hoàng hôn đẹp như vậy.`,`Not only was he late, but he also forgot the tickets. — Anh ta không chỉ đến muộn mà còn quên vé.`,`Little did she know… — Cô ấy nào có biết…`],[`Not until … : đảo ở mệnh đề CHÍNH: Not until I got home did I realise…`]],
+B(`
+2:Never ___ such a beautiful sunset.|have I seen|I have seen~Phó từ phủ định đầu câu → đảo trợ động từ lên trước chủ ngữ.|I saw~Thiếu đảo ngữ.|Never đứng đầu → trợ động từ + S + V.
+2:Not only ___ late, but he also forgot the tickets.|was he|he was~Not only đầu câu → đảo ngữ.|he is~Sai thì và thiếu đảo ngữ.|Not only + trợ động từ + S …, but … also.
+2:Only then ___ the truth.|did I realise|I realised~Only then đầu câu → đảo, mượn trợ động từ did.|realised I~Không đảo động từ chính; phải mượn “did”.|Only then + did + S + V.
+2:Rarely ___ such talent in a young player.|do we see|we see~Rarely đầu câu → đảo.|see we~Mượn do, không đảo động từ chính.|Rarely/Seldom + do/does + S + V.
+3:Hardly ___ the house when it started to rain.|had I left|I had left~Hardly đầu câu → đảo: had + S + V3.|did I leave~Hardly … when đi với QKHT.|Hardly/Scarcely + had + S + V3 + when + QKĐ.
+3:No sooner ___ home than the phone rang.|had she got|she had got~Cần đảo ngữ sau No sooner.|did she get~No sooner … than dùng QKHT.|No sooner + had + S + V3 + than.
+3:Under no circumstances ___ open this door.|should you|you should~Cụm phủ định đầu câu → đảo ngữ.|you must~Thiếu đảo ngữ.|Under no circumstances + trợ động từ + S.
+3:Little ___ that she was being watched.|did she know|she knew~Little đầu câu (nghĩa phủ định) → đảo.|knew she~Không đảo động từ thường; dùng did.|Little did + S + V.
+3:Not until I got home ___ I had lost my wallet.|did I realise|I realised~Not until … đầu câu → đảo ở mệnh đề chính.|had I realise~Sau had cần V3, và ở đây dùng did.|Not until + mệnh đề, did + S + V.
+4:Scarcely ___ down when the phone rang.|had I sat|I had sat~Scarcely đầu câu → đảo.|did I sit~Scarcely … when dùng QKHT.|Scarcely + had + S + V3 + when.
+4:Not once ___ to thank me.|did she bother|she bothered~Not once đầu câu → đảo.|bothered she~Mượn did, không đảo động từ chính.|Not once + did + S + V.
+4:Only when I read the letter ___ what had happened.|did I understand|I understood~Only when … → đảo ở mệnh đề chính.|had I understand~Sai cấu trúc.|Only when + mệnh đề, did + S + V.
+4:At no time ___ that the plan would fail.|did we think|we thought~At no time → đảo.|thought we~Mượn did.|At no time + trợ động từ + S + V.
+4:Seldom ___ such a powerful speech.|have I heard|I have heard~Seldom → đảo.|heard I~Không đảo động từ chính.|Seldom + have + S + V3.
+`));
+
+T('c1-cleft','C1','Câu chẻ (nhấn mạnh)',[`<b>It is/was</b> + phần nhấn mạnh + <b>that/who</b> … · <b>What</b> + S + V + <b>is/was</b> …`,[`It-cleft nhấn mạnh một thành phần: chủ ngữ, tân ngữ, thời gian, nơi chốn.`,`Wh-cleft nhấn mạnh phần thông tin mới ở cuối câu.`,`All (that) + S + V + is … = Tất cả những gì … là …`],[`It was Minh who broke the window. — Chính Minh là người làm vỡ cửa kính.`,`What I need is a long holiday. — Điều tôi cần là một kỳ nghỉ dài.`,`What she did was call the police. — Việc cô ấy làm là gọi cảnh sát.`],[`Trong It-cleft, nhấn mạnh thời gian/nơi chốn vẫn dùng that.`]],
+B(`
+2:___ I need is a long holiday.|What|That~“That” không mở đầu mệnh đề danh từ kiểu này.|Which~“Which” cần danh từ đi trước.|What + S + V + is … (câu chẻ wh-).
+2:It was Minh ___ broke the window.|who/that|which~Người → who/that.|what~Không dùng what trong câu chẻ It is/was … that.|It + be + phần nhấn mạnh + who/that.
+2:It was in 2010 ___ we moved to Hanoi.|that|when~Trong câu chẻ It was … that, dùng “that” kể cả khi nhấn mạnh thời gian.|which~Không dùng which.|It was + thời gian + that …
+2:It is not money ___ makes people happy.|that|what~Câu chẻ dùng that.|who~Money là vật.|It is … that … (nhấn mạnh chủ ngữ).
+3:All I want ___ some peace and quiet.|is|are~“All I want” là chủ ngữ số ít.|be~Cần chia động từ.|All (that) + S + V + is …
+3:What she did ___ call the police.|was|is~Thì phải hợp với “did” → was.|did~Không lặp trợ động từ.|What + S + did + was (to) V.
+3:The reason ___ I left is that I was bored.|why/that|because~Sau “the reason” dùng why/that, không dùng because.|what~Không dùng what.|The reason why … is that …
+4:It wasn't until midnight ___ he finally arrived.|that|when~Cấu trúc cố định: It wasn't until … that …|which~Sai.|It was not until + thời gian + that …
+4:What surprised me most ___ his rudeness.|was|were~Mệnh đề “What …” làm chủ ngữ số ít.|did~Sai.|What + V + was …
+4:___ is responsible for this mess will have to clean it up.|Whoever|Who~Cần đại từ “bất cứ ai” làm chủ ngữ.|Whatever~Chỉ người → whoever.|Whoever = bất cứ ai.
+4:It is you ___ should apologise, not me.|who/that|which~Người → who/that.|what~Sai.|It is + đại từ + who/that.
+`));
+
+const SJV=['The doctor suggested','Her boss insists','The teacher recommended','They demanded','It is essential','It is important','It is vital'];
+const SJA=[['be','is','was','on time'],['see','sees','saw','a doctor'],['leave','leaves','left','immediately'],['take','takes','took','a break'],['apply','applies','applied','for the job'],['stay','stays','stayed','at home']];
+T('c1-subj','C1','Thể giả định (subjunctive)',[`suggest / recommend / insist / demand / propose / It is essential/vital/important + <b>that + S + V nguyên mẫu</b>`,[`Động từ ở dạng nguyên mẫu cho MỌI chủ ngữ, không chia thì.`,`Phủ định: that + S + <b>not</b> + V.`,`Tiếng Anh-Anh có thể dùng should + V.`],[`The doctor suggested that he see a specialist. — Bác sĩ đề nghị anh ấy đi khám chuyên khoa.`,`It is essential that she be on time. — Điều cốt yếu là cô ấy phải đúng giờ.`],[`Không lùi thì dù động từ chính ở quá khứ.`]],
+(r,d)=>{const x=P(r,SJV),e=P(r,SJA),n=P(r,NM);if(d>2&&r()<.4)return I(`${x} that ${n} `,'not '+e[0],' '+e[3]+'.',[["doesn't "+e[0],'Phủ định giả định: not + V, không dùng do/does.'],['not '+e[1],'Giả định: V nguyên mẫu, không thêm -s.'],['not to '+e[0],'Sau “that + S” không dùng to V.']],'Giả định phủ định: that + S + not + V nguyên mẫu.','not / '+e[0]);
+return I(`${x} that ${n} `,e[0]+'/should '+e[0],' '+e[3]+'.',[[e[1],'Thể giả định: V nguyên mẫu cho mọi chủ ngữ, không thêm -s.'],[e[2],'Không lùi thì trong thể giả định.'],['to '+e[0],'Sau “that + S” cần động từ, không dùng to V.']],`Giả định: that + S + V nguyên mẫu (${e[0]}).`,e[0])});
+
+T('c1-gimean','C1','V-ing / to V đổi nghĩa',[`remember / forget / stop / try / regret / go on + <b>V-ing</b> hoặc <b>to V</b> – nghĩa khác nhau`,[`remember/forget + V-ing: nhớ/quên việc ĐÃ làm · + to V: nhớ/quên việc PHẢI làm.`,`stop + V-ing: ngừng hẳn · stop + to V: dừng lại ĐỂ làm việc khác.`,`try + V-ing: thử (xem có hiệu quả) · try + to V: cố gắng.`,`regret + V-ing: hối hận đã làm · regret + to tell/inform: lấy làm tiếc phải báo.`,`go on + V-ing: tiếp tục · go on + to V: chuyển sang làm việc khác.`],[`I remember locking the door. — Tôi nhớ là đã khoá cửa.`,`Remember to buy some milk. — Nhớ mua sữa nhé.`,`We stopped to buy flowers. — Chúng tôi dừng lại để mua hoa.`],[]],
+B(`
+2F:I remember ___ (lock) the door. I'm sure I did it.|locking|to lock~remember + to V = nhớ phải làm (việc chưa làm).|lock~Sai dạng.|remember + V-ing = nhớ đã làm.
+2F:Remember ___ (buy) some milk on your way home.|to buy|buying~Đây là việc cần làm trong tương lai → to V.|buy~Thiếu to.|remember + to V = nhớ phải làm.
+2F:He stopped ___ (smoke) last year. He feels much healthier.|smoking|to smoke~stop + to V = dừng lại để làm việc khác.|smoke~Sai dạng.|stop + V-ing = bỏ/ngừng hẳn.
+2F:On the way home, we stopped ___ (buy) some flowers.|to buy|buying~stop + V-ing = ngừng mua – không hợp nghĩa.|buy~Thiếu to.|stop + to V = dừng lại để làm gì.
+3F:I regret ___ (tell) you that your application was unsuccessful.|to tell|telling~regret + V-ing = hối hận vì đã làm.|tell~Sai dạng.|regret + to tell/inform = lấy làm tiếc phải thông báo.
+3F:I regret ___ (not study) harder at school.|not studying|not to study~Hối hận về việc đã qua → V-ing.|to not study~Sai dạng và nghĩa.|regret + V-ing = hối tiếc vì đã (không) làm.
+3F:Try ___ (restart) the computer. Maybe it'll work.|restarting|to restart~try + to V = cố gắng (việc khó).|restart~Sai dạng.|try + V-ing = thử làm xem có hiệu quả.
+3F:I tried ___ (lift) the box, but it was too heavy.|to lift|lifting~try + V-ing = thử xem; ở đây là cố gắng nhưng không làm được.|lift~Sai dạng.|try + to V = cố gắng làm.
+3F:After finishing her degree, she went on ___ (become) a famous lawyer.|to become|becoming~go on + V-ing = tiếp tục việc đang làm.|become~Sai dạng.|go on + to V = chuyển sang làm việc tiếp theo.
+4F:I'll never forget ___ (meet) the president. It was amazing.|meeting|to meet~forget + to V = quên phải làm.|meet~Sai dạng.|never forget + V-ing = không quên việc đã trải qua.
+4F:Don't forget ___ (lock) the door when you leave.|to lock|locking~Việc cần làm → to V.|lock~Thiếu to.|forget + to V = quên phải làm.
+4F:The teacher explained the rules, and then went on ___ (give) us some examples.|to give|giving~Chuyển sang việc khác → go on to V.|give~Sai dạng.|go on + to V.
+4F:I meant ___ (call) you, but I forgot.|to call|calling~mean + to V = định làm.|call~Sai dạng.|mean to V = có ý định.
+4F:Taking this job would mean ___ (move) to another city.|moving|to move~mean + V-ing = đồng nghĩa với việc.|move~Sai dạng.|mean + V-ing = có nghĩa là, kéo theo.
+`));
+
+T('c1-part','C1','Mệnh đề phân từ',[`<b>V-ing</b> (chủ động, đồng thời) · <b>V3</b> (bị động) · <b>Having + V3</b> (chủ động, xảy ra trước)`,[`Rút gọn mệnh đề khi hai vế CÙNG chủ ngữ.`,`Rút gọn mệnh đề quan hệ: the man (who is) sitting…, the car (which was) made in Japan.`,`Phủ định: Not + V-ing.`],[`Having finished the report, she sent it to her boss. — Làm xong báo cáo, cô ấy gửi cho sếp.`,`Built in 1902, the bridge is still in use. — Được xây năm 1902, cây cầu vẫn được sử dụng.`,`Not knowing what to do, I called my mother. — Không biết làm gì, tôi gọi cho mẹ.`],[`Sai chủ ngữ (dangling participle): ✗ Walking down the street, the rain started.`]],
+B(`
+2:___ the report, she sent it to her boss.|Having finished|Finished~“Finished” mang nghĩa bị động; cô ấy tự hoàn thành → chủ động.|Have finished~Không dùng have nguyên mẫu đầu câu.|Having + V3 = sau khi đã làm (chủ động, xảy ra trước).
+2:___ in 1902, the bridge is still in use today.|Built|Building~Cây cầu ĐƯỢC xây → bị động → V3.|Having built~Chủ động; cây cầu không tự xây.|V3 = nghĩa bị động.
+2:___ down the street, I saw an old friend.|Walking|Walked~Tôi tự đi → chủ động → V-ing.|To walk~to V chỉ mục đích, không hợp.|V-ing = hai hành động đồng thời, chủ động.
+3:___ by the noise, the baby started crying.|Frightened|Frightening~Em bé BỊ làm sợ → V3.|Having frightened~Chủ động: em bé làm người khác sợ – sai nghĩa.|V3 = bị động.
+3:Not ___ what to do, I called my mother.|knowing|known~Tôi (chủ động) không biết → V-ing.|to know~Sai cấu trúc.|Not + V-ing = vì không …
+3:___ all his money, he had to walk home.|Having spent|Spending~Việc tiêu tiền xảy ra TRƯỚC → Having + V3.|Spent~Nghĩa bị động – sai.|Having V3 = hành động xảy ra trước (nguyên nhân).
+3:The man ___ next to me on the plane was very talkative.|sitting|sat~Người đang ngồi (chủ động) → V-ing (rút gọn who was sitting).|seated~Thiếu “who was”; ở đây cần V-ing chủ động.|Rút gọn mệnh đề quan hệ chủ động → V-ing.
+4:___ for the night, the restaurant looked empty.|Closed|Closing~Nhà hàng BỊ đóng cửa → V3.|Having closed~Chủ động – không hợp.|V3 = bị động/trạng thái.
+4:___ his homework, he went out to play.|Having done|Doing~Làm xong rồi mới đi chơi → Having V3.|Done~Nghĩa bị động.|Having V3 = xong việc trước.
+4:Anyone ___ to join the club should contact Mai.|wishing|wished~Rút gọn chủ động (who wishes) → V-ing.|to wish~Sai.|Rút gọn mệnh đề quan hệ chủ động → V-ing.
+4:The money ___ last year has all been spent.|raised|raising~Tiền ĐƯỢC quyên góp → V3.|rose~rise là nội động từ, không có nghĩa “quyên góp”.|Rút gọn bị động → V3.
+`));
+
+T('c1-condinv','C1','Đảo ngữ câu điều kiện',[`<b>Should</b> + S + V (loại 1) · <b>Were</b> + S + (to V) (loại 2) · <b>Had</b> + S + V3 (loại 3)`,[`Bỏ “if”, đảo trợ động từ lên đầu – văn phong trang trọng.`,`Phủ định: not đứng SAU chủ ngữ: Had it not been for…`],[`Should you need any help, please call me. — Nếu bạn cần giúp, hãy gọi tôi.`,`Were I you, I would accept the offer. — Nếu tôi là bạn, tôi sẽ nhận lời.`,`Had I known, I would have helped. — Nếu biết, tôi đã giúp rồi.`],[`✗ Hadn't it been for → ✓ Had it not been for.`]],
+B(`
+2:___ I known about the problem, I would have helped.|Had|If~“If I known” sai; cần “If I had known” hoặc đảo “Had I known”.|Did~Câu điều kiện loại 3 dùng had + V3.|Đảo ngữ loại 3: Had + S + V3.
+2:___ I you, I would accept the offer.|Were|If~Thiếu động từ: “If I were you”.|Was~Đảo ngữ loại 2 chỉ dùng “Were”.|Đảo ngữ loại 2: Were + S …
+3:___ any help, please call me.|Should you need/If you need|Should you needed~Sau Should dùng V nguyên mẫu.|Do you need~Không dùng do để đảo ngữ điều kiện.|Đảo ngữ loại 1: Should + S + V.
+3:___ for your help, I would have failed.|Had it not been|If it had been~Nghĩa ngược: phải là “nếu không có”.|Hadn't it been~Đảo ngữ phủ định: “not” đứng sau chủ ngữ.|Had it not been for = Nếu không nhờ (loại 3).
+3:___ it not for the rain, we would go out.|Were|Was~Đảo ngữ dùng Were.|Had~Kết quả hiện tại (would go) → loại 2 → Were.|Were it not for = If it were not for.
+4:___ the weather be fine, the ceremony will take place outdoors.|Should|Were~“Were … be” sai.|If~“If the weather be” sai.|Should + S + V = If (loại 1).
+4:___ we to lose this match, we would be out of the tournament.|Were|Should~“Should we to lose” sai; dùng Were … to V.|If~Thiếu “were”.|Were + S + to V (giả định tương lai).
+4:___ I not seen it with my own eyes, I wouldn't have believed it.|Had|Did~Loại 3 → Had.|If~“If I not seen” sai.|Had + S + not + V3.
+`));
+
+T('c1-passrep','C1','Bị động với động từ tường thuật',[`<b>It is said/believed/reported that</b> + mệnh đề · S + <b>is said to</b> + V / <b>to have</b> V3 / <b>to be</b> V-ing`,[`Dùng trong tin tức, văn học thuật để nói ý kiến chung.`,`to V: cùng thời điểm · to have V3: xảy ra trước · to be V-ing: đang diễn ra.`],[`It is said that the company will close. — Người ta nói công ty sẽ đóng cửa.`,`The thief is believed to have left the country. — Tên trộm được cho là đã rời khỏi đất nước.`],[`Động từ thường gặp: say, believe, think, report, know, expect, consider.`]],
+B(`
+2:It ___ that the company will close next year.|is said|says~Chủ ngữ giả “It” + bị động: It is said that…|is saying~Cần bị động.|It is said/believed/reported that + mệnh đề.
+2:The singer is said ___ very rich.|to be|being~Cấu trúc: S + be said + to V.|that he is~“is said that he is” sai khi chủ ngữ là người.|S + is said + to V (hiện tại).
+2:It ___ that the fire started in the kitchen.|is believed|believes~Cần bị động: It is believed…|believed~Thiếu “is”.|It + be + V3 + that.
+3:The thief is believed ___ the country last week.|to have left|to leave~Hành động trước thời điểm nói (last week) → to have V3.|leaving~Sai cấu trúc.|S + be believed + to have V3.
+3:He is thought ___ on a new novel at the moment.|to be working|to work~“at the moment” → to be V-ing.|working~Thiếu to be.|S + be thought + to be V-ing.
+3:There ___ to be over 200 people injured.|are reported|is reported~Chủ ngữ thật “over 200 people” số nhiều → are.|report~Cần bị động.|There + be + reported + to be …
+4:She is known ___ several languages.|to speak|speaking~be known + to V.|that she speaks~Sai cấu trúc khi chủ ngữ là người.|S + be known + to V.
+4:The painting is thought ___ stolen during the war.|to have been|to be~Bị động quá khứ → to have been V3.|being~Sai.|to have been + V3.
+4:It ___ that the economy will grow by 3%.|is expected|expects~Cần bị động.|is expecting~Sai.|It is expected that …
+`));
+
+T('c1-det','C1','Từ hạn định: each, every, either, neither, both, all, none',[`<b>both/either/neither</b> (hai) · <b>all/none</b> (từ ba) · <b>each/every</b> + danh từ số ít`,[`both + số nhiều; either/neither + số ít.`,`every nhấn mạnh toàn thể; each nhấn mạnh từng cá thể, có thể đứng cuối câu.`,`none of + nhóm từ ba trở lên.`],[`Both of my parents are doctors. — Cả bố và mẹ tôi đều là bác sĩ.`,`Neither answer is correct. — Không đáp án nào (trong hai) đúng.`,`Every student has a laptop. — Học sinh nào cũng có laptop.`],[`✗ every of → ✓ each of / every one of.`]],
+B(`
+2:___ of my parents work in a hospital.|Both|Either~Either = một trong hai, đi với động từ số ít.|All~All dùng cho từ ba trở lên.|Both (of) = cả hai.
+2:___ of the two answers is correct. They're both wrong.|Neither|Either~Either = một trong hai đúng – ngược nghĩa.|None~None dùng cho từ ba trở lên.|Neither = không cái nào (trong hai).
+2:___ student in the class has a laptop.|Every/Each|All~All + danh từ số nhiều.|Both~Both chỉ dùng cho hai.|Every/Each + danh từ số ít.
+2:The children were given two sweets ___.|each|every~every không đứng cuối câu.|all~all không mang nghĩa “mỗi người”.|each có thể đứng cuối câu = mỗi người.
+3:You can park on ___ side of the street.|either|both~both + danh từ số nhiều (both sides).|every~Đường chỉ có hai bên → either.|either + danh từ số ít = bên nào cũng được.
+3:___ of the students passed. They all failed.|None|Neither~Neither chỉ dùng cho hai.|No~“No of” sai; “No” đứng trực tiếp trước danh từ.|None of + nhóm từ ba trở lên.
+4:___ of the twins likes football. They both prefer tennis.|Neither|None~None dùng cho từ ba trở lên.|Either~Nghĩa ngược.|Neither of + hai người.
+4:I've got two bikes, but ___ of them works.|neither|none~Hai chiếc → neither.|either~Nghĩa: chiếc nào cũng được – sai.|neither = không cái nào trong hai.
+4:___ single person in the room was silent.|Every|Each~“each single” không dùng; cụm nhấn mạnh là “every single”.|All~All + số nhiều.|every single + N = từng … một.
+`));
+
+T('c1-rather','C1','would rather, it\'s time, prefer',[`would rather + V · would rather + S + <b>V2</b> · it's (high) time + S + <b>V2</b> · prefer A <b>to</b> B`,[`would rather (cùng chủ ngữ) + V nguyên mẫu; khác chủ ngữ → quá khứ đơn (giả định).`,`would rather + S + had V3: tiếc về quá khứ.`,`It's (high) time + S + V2: đã đến lúc (lẽ ra phải làm rồi).`],[`I'd rather stay at home. — Tôi thích ở nhà hơn.`,`I'd rather you didn't smoke here. — Tôi mong bạn đừng hút thuốc ở đây.`,`It's high time you found a job. — Đã đến lúc bạn phải tìm việc rồi.`],[`would rather A than B; prefer A to B.`]],
+B(`
+2F:It's late. It's time we ___ (go) home.|went|go~It’s time + S + V quá khứ (giả định).|to go~“It’s time to go” đúng, nhưng có chủ ngữ “we” thì cần quá khứ.|It's (high) time + S + V2.
+2F:I'd rather ___ (stay) at home tonight.|stay|to stay~would rather + V nguyên mẫu (không to).|staying~Sai dạng.|would rather + V.
+2:I'd rather walk ___ take the bus.|than|that~Cấu trúc: would rather A than B.|to~Không dùng to.|would rather + V + than + V.
+2:I prefer tea ___ coffee.|to|than~prefer A to B (không dùng than).|from~Sai giới từ.|prefer + N + to + N.
+3F:It's high time you ___ (find) a job.|found|find~Sau It's high time + S dùng QKĐ.|have found~Sai thì.|It's high time + S + V2.
+3F:I'd rather you ___ (not smoke) in the house.|didn't smoke|don't smoke~would rather + S + QKĐ (giả định).|not smoke~Thiếu trợ động từ cho chủ ngữ “you”.|would rather + S + V2/didn't V.
+3F:I'd rather you ___ (tell) me yesterday.|had told|told~Nói về quá khứ → QKHT.|would tell~Sai cấu trúc.|would rather + S + had V3 (quá khứ).
+4F:I'd sooner you ___ (not tell) anyone about this.|didn't tell|don't tell~would sooner + S + QKĐ.|not tell~Thiếu trợ động từ.|would sooner = would rather.
+4:She'd rather die ___ apologise to him.|than|that~would rather … than.|to~Sai.|would rather A than B.
+4F:It's about time the government ___ (do) something about pollution.|did|does~It's about time + QKĐ.|do~Sai thì.|It's (about/high) time + S + V2.
+`));
+
+// ---------- C2 ----------
+T('c2-emph','C2','Đảo ngữ nhấn mạnh nâng cao',[`<b>So</b> + adj + be + S + that · <b>Such</b> + be + N + that · <b>Only by/when…</b> + trợ ĐT + S · Here/There/Down + <b>V + N</b>`,[`So/Such đầu câu: nhấn mạnh mức độ.`,`Only + cụm trạng ngữ, On no account, Not a single…, In no way + đảo ngữ.`,`Đảo toàn phần với trạng từ chỉ hướng/nơi chốn: Down came the rain. (Không đảo với đại từ: Here it comes.)`],[`So difficult was the exam that nobody passed. — Bài thi khó đến mức không ai đỗ.`,`Not a single word did he say. — Anh ta không nói một lời nào.`,`Here comes the bus! — Xe buýt tới rồi!`],[]],
+B(`
+3:So difficult ___ that nobody passed.|was the exam|the exam was~So + adj đầu câu → đảo: So + adj + be + S + that.|the exam is~Thiếu đảo ngữ và sai thì.|So + adj + V + S + that …
+3:Such ___ that she couldn't sleep.|was her excitement|her excitement was~Such đầu câu → đảo be lên trước.|is her excitement~Sai thì (couldn't → quá khứ).|Such + be + N + that …
+3:Only by working together ___ solve this problem.|can we|we can~Only by … đầu câu → đảo.|we could~Thiếu đảo ngữ.|Only + cụm từ + trợ động từ + S + V.
+3:On no account ___ disturbed.|is the patient to be|the patient is to be~Cụm phủ định đầu câu → đảo.|is the patient being~Sai nghĩa và cấu trúc.|On no account + be + S + to be V3.
+3:Not a single word ___ during the whole meeting.|did he say|he said~Not a single … đầu câu → đảo.|said he~Không đảo động từ thường; mượn did.|Not a/one + N + did + S + V.
+3:In no way ___ responsible for the accident.|was she|she was~Đảo ngữ sau In no way.|she is~Thiếu đảo ngữ.|In no way + be/trợ động từ + S.
+3:Down ___ the rain.|came|did come~Đảo toàn phần với trạng từ chỉ hướng: Down came the rain.|was coming~Sai mục đích nhấn mạnh.|Trạng từ chỉ hướng + V + S (danh từ).
+3:Here ___!|comes the bus|the bus comes~Với Here/There + danh từ, đảo động từ lên trước.|is coming the bus~Sai cấu trúc.|Here comes + N (nhưng Here it comes với đại từ).
+4:Such ___ the force of the explosion that windows were broken miles away.|was|were~Chủ ngữ “the force” số ít.|is~Sai thì.|Such + be + N + that.
+4:Not until much later ___ the truth.|did they discover|they discovered~Not until … → đảo.|discovered they~Mượn did.|Not until + thời gian + did + S + V.
+4:So quickly ___ that nobody saw him.|did he run|he ran~So + adv đầu câu → đảo, mượn did.|ran he~Không đảo động từ chính.|So + adv + did + S + V + that.
+4:Round the corner ___ a huge truck.|came|did come~Đảo toàn phần: trạng từ nơi chốn + V + S.|was come~Sai.|Trạng ngữ nơi chốn + V + N.
+`));
+
+T('c2-formal','C2','Giả định trang trọng & thành ngữ cố định',[`Be that as it may · Come what may · If need be · So be it · Far be it from me to … · It is imperative that + S + V`,[`Các thành ngữ giữ dạng giả định cổ (be, may) – không chia thì.`,`Should + S + V thay cho If trong văn trang trọng.`,`recommend/insist/It is imperative that + S + (should) V nguyên mẫu.`],[`Be that as it may, we still need to finish on time. — Dù vậy đi nữa, chúng ta vẫn phải xong đúng hạn.`,`I'll support you, come what may. — Dù có chuyện gì, tôi vẫn ủng hộ bạn.`,`If need be, we can work at the weekend. — Nếu cần, chúng ta có thể làm cuối tuần.`],[]],
+B(`
+3:___ that as it may, we still need to finish on time.|Be|Being~Thành ngữ cố định dạng giả định: Be that as it may.|Is~Không chia thì trong thành ngữ này.|Be that as it may = Dù vậy đi nữa.
+3:I'll support you, come what ___.|may|might~Thành ngữ cố định: come what may.|will~Sai thành ngữ.|come what may = dù có chuyện gì xảy ra.
+3:The committee recommended that the plan ___ postponed.|be|is~Giả định sau recommend: be + V3 (không chia).|was~Không lùi thì trong giả định.|recommend that + S + (should) be + V3.
+3:If need ___, we can work at the weekend.|be|is~Thành ngữ cố định: if need be.|been~Sai.|if need be = nếu cần thiết.
+3:___ there be any problems, contact me at once.|Should|If~“If there be” sai; dùng “If there are” hoặc đảo “Should there be”.|Were~“Were there be” sai.|Should + S + V = If + S + V (trang trọng).
+3:It is imperative that every employee ___ the safety rules.|follow|follows~Giả định: nguyên mẫu, không thêm -s.|followed~Không lùi thì.|It is imperative that + S + V nguyên mẫu.
+3:Far ___ it from me to criticise, but your essay needs more work.|be|is~Cụm cố định: Far be it from me to …|being~Sai.|Far be it from me to V = Tôi không có ý … nhưng …
+4:Long ___ the King!|live|lives~Thành ngữ cố định dạng giả định: Long live …|living~Sai.|Long live + N.
+4:Suffice it ___ that we were not impressed.|to say|saying~Cụm cố định: Suffice it to say.|say~Sai.|Suffice it to say = chỉ cần nói rằng.
+4:The judge ordered that the prisoner ___ released.|be|was~Giả định sau order: be + V3.|is~Không chia thì.|order that + S + be V3.
+`));
+
+T('c2-nom','C2','Danh từ hoá (nominalisation)',[`Động từ/tính từ → <b>danh từ</b>: construct → construction, refuse → refusal, absent → absence`,[`Văn học thuật/trang trọng ưu tiên danh từ thay vì mệnh đề: <i>The bridge was constructed…</i> → <i>The construction of the bridge…</i>`,`Hậu tố thường gặp: -tion/-sion, -ment, -al, -ance/-ence, -ure, -ity, -ness.`],[`The construction of the bridge took three years. — Việc xây cầu mất ba năm.`,`Their refusal to compromise led to failure. — Việc họ từ chối thoả hiệp dẫn đến thất bại.`],[`Sau the/a/tính từ sở hữu/tính từ → cần danh từ.`]],
+B(`
+3:The ___ of the new bridge took three years.|construction|constructment~Không có từ này.|construct~construct là động từ.|Danh từ hoá: construct → construction.
+3:There has been a significant ___ in unemployment.|reduction|reduce~Sau tính từ cần danh từ.|reducement~Không có từ này.|reduce → reduction.
+3:Her sudden ___ surprised everyone.|departure|depart~Sau tính từ cần danh từ.|departion~Không có từ này.|depart → departure.
+3:The ___ of the proposal was unanimous.|acceptance|accept~Cần danh từ.|acceptment~Không có từ này.|accept → acceptance.
+3:The company announced the ___ of 200 staff.|dismissal|dismiss~Cần danh từ.|dismission~Không dùng trong nghĩa sa thải hiện đại.|dismiss → dismissal.
+3:Their ___ to compromise led to the failure of the talks.|refusal|refuse~Cần danh từ.|refusement~Không có từ này.|refuse → refusal.
+3:We need a clear ___ of the problem.|analysis|analyse~Cần danh từ sau tính từ.|analytic~analytic là tính từ.|analyse → analysis.
+3:The ___ of evidence led to his release.|absence|absent~absent là tính từ.|absentness~Không có từ này.|absent → absence.
+4:The ___ of the new policy caused widespread protest.|introduction|introducement~Không có từ này.|introduce~Động từ.|introduce → introduction.
+4:There is growing ___ that the climate is changing.|recognition|recognise~Cần danh từ.|recognisement~Không có từ này.|recognise → recognition.
+4:Her ___ to detail is impressive.|attention|attend~Cần danh từ.|attendance~attendance = sự có mặt.|attention to detail = sự tỉ mỉ.
+4:The ___ of the two companies was announced yesterday.|merger|merge~Cần danh từ.|mergement~Không có từ này.|merge → merger.
+`));
+
+T('c2-ellip','C2','Tỉnh lược & thay thế (so, not, one, do so)',[`I hope <b>so</b>/<b>not</b> · the red <b>one</b> · <b>so/neither</b> + trợ ĐT + S · I'd like <b>to</b> · <b>do so</b>`,[`so/not thay cho mệnh đề sau hope, think, suppose, be afraid.`,`one/ones thay cho danh từ đếm được đã nói.`,`So do I / Neither do I để đồng tình.`,`Giữ “to” khi lược động từ: I'd like to.`],[`– Is she coming? – I think so. — Tôi nghĩ là có.`,`I prefer the red one. — Tôi thích cái màu đỏ hơn.`,`She can speak Japanese, and so can her brother.`],[]],
+B(`
+2:“Will it rain tomorrow? We're having a picnic.” – “I hope ___.”|not|no~Phủ định rút gọn: I hope not.|don't~“I hope don’t” sai.|I hope not / I’m afraid not.
+2:“Is she coming?” – “I think ___.”|so|it~Không dùng “I think it”.|yes~Không dùng “I think yes”.|I think so / I hope so / I suppose so.
+2:I like this blue shirt, but I prefer the red ___.|one|it~“it” chỉ đúng vật đã nói; cần “one” thay danh từ đếm được.|ones~Số ít: shirt → one.|one/ones thay cho danh từ đếm được.
+3:He said he would finish early, and he ___.|did|was~Động từ chính là “finish” → trợ động từ did.|do~Sai thì: phải là did.|Dùng trợ động từ (did) để tránh lặp.
+3:I don't like horror films, and ___ does my sister.|neither|either~“either” dùng ở cuối: and my sister doesn’t either.|so~“so” dùng cho câu khẳng định.|Phủ định: neither/nor + trợ động từ + S.
+3:“Can you help me tomorrow?” – “I'd like ___, but I'm busy.”|to|it~Rút gọn động từ: I'd like to.|so~“I'd like so” sai.|Giữ “to” khi lược động từ.
+3:She can speak Japanese, and ___ can her brother.|so|neither~neither dùng cho phủ định.|too~“too” đứng cuối câu.|Khẳng định: so + trợ động từ + S.
+3:Please apologise. If you don't do ___, she'll be upset.|so|such~Không dùng “do such”.|same~Phải là “do the same”.|do so = thay thế cụm động từ đã nêu.
+4:“Are you coming to the party?” – “I'm afraid ___.”|not|no~Phủ định rút gọn: I'm afraid not.|don't~Sai.|I'm afraid not = Tiếc là không.
+4:She promised to help, but she never ___.|did|was~Động từ chính “help” → trợ động từ did.|do~Sai thì.|Dùng trợ động từ thay cho động từ chính.
+4:These shoes are too small. Do you have any bigger ___?|ones|one~Số nhiều “shoes” → ones.|it~Sai.|ones thay cho danh từ số nhiều.
+4:He works harder than I ___.|do|am~So sánh với động từ thường → do.|did~Sai thì.|Dùng trợ động từ tương ứng: than I do.
+`));
+
+T('c2-agree','C2','Hoà hợp chủ ngữ – động từ nâng cao',[`The number of + N(pl) + <b>V số ít</b> · A number of + N(pl) + <b>V số nhiều</b> · Neither A nor B → <b>chia theo B</b>`,[`Each/Every/Either/Neither of … → động từ số ít.`,`Danh từ không đếm được (news, information) → số ít; police, people → số nhiều.`,`Khoảng cách, tiền, thời gian như một khối → số ít.`,`Hai danh từ chỉ một khái niệm (bread and butter) → số ít.`],[`The number of students is increasing. — Số lượng sinh viên đang tăng.`,`A number of students were absent. — Nhiều sinh viên vắng mặt.`,`Neither the teacher nor the students were happy.`],[]],
+B(`
+3:The number of students ___ increasing.|is|are~“The number of” → chủ ngữ là “number” (số ít).|be~Cần chia động từ.|The number of + N số nhiều + V số ít.
+3:A number of students ___ absent today.|were|was~“A number of” = nhiều → động từ số nhiều.|is~Sai số và thì.|A number of + N số nhiều + V số nhiều.
+3:Neither the teacher nor the students ___ happy with the result.|were|was~Neither … nor: chia theo chủ ngữ gần nhất (students).|is~Sai số và thì.|Neither A nor B: chia theo B.
+3:The news ___ very surprising.|was|were~“news” không đếm được, luôn số ít.|are~Sai số.|news, information, advice → số ít.
+3:Each of the players ___ a medal.|receives|receive~Each of + N số nhiều → động từ số ít.|are receiving~Sai số.|Each of … + V số ít.
+3:Bread and butter ___ my favourite breakfast.|is|are~“bread and butter” là một món → số ít.|be~Cần chia.|Hai danh từ chỉ một khái niệm → số ít.
+3:Ten kilometres ___ a long way to walk.|is|are~Khoảng cách xem như một khối → số ít.|were~Sai số và thì.|Đơn vị đo lường như một tổng thể → số ít.
+3:The police ___ investigating the case.|are|is~“police” luôn đi với động từ số nhiều.|has~Sai.|police, people, cattle → số nhiều.
+3:Either you or I ___ responsible.|am|are~Either … or: chia theo chủ ngữ gần nhất (I → am).|is~Sai.|Either A or B: chia theo B.
+4:Mathematics ___ my favourite subject.|is|are~Tên môn học tận cùng -s vẫn là số ít.|were~Sai.|mathematics, physics, economics → số ít.
+4:Not only the students but also the teacher ___ late.|was|were~Not only A but also B → chia theo B (the teacher).|are~Sai.|Not only … but also: chia theo B.
+4:The majority of the work ___ been finished.|has|have~“work” không đếm được → số ít.|are~Sai.|The majority of + N không đếm được → số ít.
+4:There ___ a lot of people at the concert.|were|was~“a lot of people” số nhiều.|is~Sai.|There + be chia theo danh từ phía sau.
+`));
+
+T('c2-double','C2','So sánh kép & “càng … càng …”',[`<b>The + so sánh hơn</b> …, <b>the + so sánh hơn</b> … · so sánh hơn + <b>and</b> + so sánh hơn`,[`The more you practise, the better you become: càng … càng …`,`harder and harder / more and more expensive: càng ngày càng …`,`Rút gọn thành ngữ: The sooner, the better.`],[`The more you practise, the better you become. — Càng luyện nhiều, bạn càng giỏi.`,`Prices are becoming more and more expensive. — Giá cả ngày càng đắt.`],[]],
+B(`
+3:The more you practise, the ___ you become.|better|best~Cấu trúc: the + so sánh hơn, the + so sánh hơn.|more good~good → better.|The + comparative …, the + comparative …
+3:The ___ the price, the more people will buy it.|lower|lowest~Cấu trúc dùng so sánh hơn.|low~Cần dạng so sánh hơn.|The lower …, the more …
+3:The more I learn, the ___ I realise I know.|less|least~Dùng so sánh hơn.|fewer~fewer đi với danh từ đếm được.|The more …, the less …
+3:The sooner we leave, the ___.|better|best~Cấu trúc so sánh kép dùng so sánh hơn.|good~Cần so sánh hơn.|The sooner, the better.
+3:___ more expensive it is, the less I want it.|The|More~Cấu trúc bắt đầu bằng “The”.|A~Sai.|The + comparative …, the + comparative …
+3:It's getting ___ to find a cheap flat.|harder and harder|hard and hard~Cần so sánh hơn lặp lại.|more and more hard~hard là tính từ ngắn → harder and harder.|Càng ngày càng: comparative + and + comparative.
+3:Prices are becoming ___.|more and more expensive|expensiver and expensiver~Tính từ dài dùng more and more.|most and most expensive~Sai.|more and more + tính từ dài.
+4:The older he gets, the ___ he becomes.|wiser|more wise~wise là tính từ ngắn → wiser.|wisest~Cấu trúc dùng so sánh hơn.|The + comparative …, the + comparative …
+4:The ___ you complain, the less people will listen.|more|most~Dùng so sánh hơn.|much~Cần dạng so sánh hơn.|The more …, the less …
+4:Life is getting ___.|more and more complicated|complicateder and complicateder~Tính từ dài → more and more.|the more complicated~Sai cấu trúc.|more and more + tính từ dài.
+`));
+
+// ---------- Chủ điểm bổ sung (nâng cao) ----------
+const TN={ps:'hiện tại đơn',pc:'hiện tại tiếp diễn',pp:'hiện tại hoàn thành',ppc:'hiện tại hoàn thành tiếp diễn',past:'quá khứ đơn',pastc:'quá khứ tiếp diễn',pastperf:'quá khứ hoàn thành',fut:'tương lai đơn',futc:'tương lai tiếp diễn',futperf:'tương lai hoàn thành'};
+const MK=[['ps','',' every weekend','“every weekend” (thói quen)',1],['pc','',' at the moment','“at the moment” (đang diễn ra)',1],['pc','Listen! ','','“Listen!” (đang diễn ra lúc nói)',1],['past','',' last weekend','“last weekend” (mốc quá khứ)',1],['fut','I think ',' tomorrow','“I think … tomorrow” (dự đoán)',1],['pp','',' three times so far','“so far” (tính đến hiện tại)',2],['pastc','',' when the phone rang','“when the phone rang” (đang làm thì bị xen ngang)',2],['ppc','',' for two hours','“for two hours” (kéo dài đến bây giờ)',3],['pastperf','By the time {N} arrived, ','','“By the time + quá khứ” (xong trước mốc quá khứ)',3],['futc','This time tomorrow, ','','“This time tomorrow” (đang diễn ra ở tương lai)',3],['futperf','By the end of next week, ','','“By + mốc tương lai” (hoàn tất trước mốc tương lai)',3]];
+T('b2-tenses','B2','Tổng hợp 10 thì (nâng cao)',[`Đọc <b>dấu hiệu thời gian</b> → chọn thì → chia động từ theo chủ ngữ`,[`every day/usually → hiện tại đơn · now/at the moment/Listen! → hiện tại tiếp diễn.`,`so far/already/ever → hiện tại hoàn thành · for/since + đang kéo dài → hiện tại hoàn thành tiếp diễn.`,`yesterday/last…/ago → quá khứ đơn · when + QKĐ xen ngang → quá khứ tiếp diễn · by the time + QKĐ → quá khứ hoàn thành.`,`I think…/tomorrow → will · this time tomorrow → will be V-ing · by + mốc tương lai → will have V3.`],[`By the time Lan arrived, I had cooked dinner. — Lúc Lan đến thì tôi đã nấu xong bữa tối.`,`This time tomorrow, we will be flying to Hanoi. — Giờ này ngày mai chúng tôi đang bay ra Hà Nội.`,`She has been studying for two hours. — Cô ấy đã học liên tục hai tiếng rồi.`],[`Bài này trộn tất cả các thì nên là bài luyện tổng hợp khó nhất về thì.`]],
+(r,d)=>{const s=su(r),v=P(r,V.filter(x=>['clean','cook','wash','fix','write','read','study','watch','play','make'].includes(x[0]))),o=P(r,v[5]);const k=s.k;
+const F={ps:vs(v,k),pc:BE[k]+' '+v[4],pp:HV(k)+' '+v[3],ppc:HV(k)+' been '+v[4],past:v[2],pastc:WAS(k)+' '+v[4],pastperf:'had '+v[3],fut:'will '+v[0],futc:'will be '+v[4],futperf:'will have '+v[3]};
+const m=P(r,MK.filter(x=>x[4]<=Math.min(d,3)));const t=m[0];const n=P(r,NM.filter(x=>x!==s.w));const pre=m[1].replace('{N}',n);
+const others=sh(r,Object.keys(F).filter(x=>x!==t&&F[x]!==F[t])).slice(0,4);
+return I(pre+(pre?low(s.w):s.w)+' ',F[t],' '+o+m[2]+'.',others.map(x=>[F[x],`Đây là ${TN[x]} – không khớp với dấu hiệu ${m[3]}.`]),`Dấu hiệu ${m[3]} → ${TN[t]}: ${F[t]}.`,v[0])});
+
+const PCO=[['She is interested ___ learning Korean.','in','interested in'],['He is very good ___ maths.','at','good at'],['It depends ___ the weather.','on','depend on'],['My little sister is afraid ___ dogs.','of','afraid of'],['Who is responsible ___ this project?','for','responsible for'],['I apologise ___ being late.','for','apologise for'],['She succeeded ___ passing the exam.','in','succeed in'],['He insisted ___ paying the bill.','on','insist on'],['They accused him ___ stealing the money.','of','accuse sb of'],['The team consists ___ eleven players.','of','consist of'],['Smoking can result ___ serious illness.','in','result in','from'],['We congratulated her ___ her promotion.','on','congratulate sb on'],['Are you aware ___ the risks?','of','aware of'],["I'm really keen ___ photography.",'on','keen on'],["I'm fed up ___ waiting.",'with','fed up with','of'],['The rain prevented us ___ going out.','from','prevent sb from'],["I'm looking forward ___ seeing you.",'to','look forward to'],['She is married ___ a doctor.','to','married to'],['This book is very different ___ the film.','from','different from','to'],['He is proud ___ his children.','of','proud of'],['We are worried ___ the exam.','about','worried about'],['I agree ___ you completely.','with','agree with sb'],['Please concentrate ___ your work.','on','concentrate on'],['She is famous ___ her paintings.','for','famous for'],['The hotel is full ___ tourists.','of','full of'],["I'm not used ___ getting up early.",'to','be used to'],['She spends a lot of money ___ clothes.','on','spend money on'],['He was charged ___ murder.','with','charge sb with'],['The decision was based ___ facts.','on','based on'],['They objected ___ the new rules.','to','object to'],['There has been an increase ___ prices.','in','an increase in','of'],['She is capable ___ doing much better.','of','capable of'],['He took advantage ___ the situation.','of','take advantage of'],['We need to deal ___ this problem now.','with','deal with'],['I was surprised ___ the news.','at/by','surprised at/by'],['She is jealous ___ her sister.','of','jealous of'],['They are short ___ money.','of','short of'],['He was found guilty ___ fraud.','of','guilty of'],['You should take part ___ the competition.','in','take part in'],['I have no objection ___ your plan.','to','objection to']];
+const PRP=['in','on','at','of','for','to','with','about','from'];
+T('b2-prep','B2','Giới từ đi kèm (collocation)',[`Tính từ/động từ/danh từ + <b>giới từ cố định</b> + N/V-ing`,[`Giới từ đi theo từ đứng trước, không dịch từng chữ: interested <b>in</b>, good <b>at</b>, depend <b>on</b>, afraid <b>of</b>.`,`Sau giới từ, động từ luôn ở dạng V-ing: <i>insist on paying</i>, <i>look forward to seeing</i>.`,`Học theo cụm, kèm một câu ví dụ.`],[`She is interested in learning Korean. — Cô ấy thích học tiếng Hàn.`,`The rain prevented us from going out. — Cơn mưa khiến chúng tôi không ra ngoài được.`,`I'm looking forward to seeing you. — Mình rất mong được gặp bạn.`],[`“to” trong look forward to / be used to / object to là giới từ → + V-ing.`]],
+(r,d)=>{const e=P(r,PCO);const [b,f]=e[0].split('___');const ok=e[1].split('/');const ex=(e[3]||'').split(',');const ds=sh(r,PRP.filter(x=>!ok.includes(x)&&!ex.includes(x))).slice(0,3).map(x=>[x,`Cụm cố định là “${e[2]}”, không dùng “${x}”.`]);return I(b,e[1],f,ds,`Cụm cố định: ${e[2]}.`,'')});
+
+T('b2-phrasal','B2','Cụm động từ (phrasal verbs)',[`Động từ + <b>tiểu từ</b> (up, off, out, over…) → nghĩa mới`,[`Nghĩa của cụm thường khác hẳn nghĩa động từ gốc: give up = từ bỏ, turn down = từ chối.`,`Một số cụm tách được: turn the offer down / turn it down (đại từ phải đứng giữa).`,`Cụm ba thành phần không tách: put up with, run out of, look forward to.`],[`I'm trying to give up smoking. — Tôi đang cố bỏ thuốc.`,`The match was called off. — Trận đấu đã bị huỷ.`,`She was brought up by her grandparents. — Cô ấy được ông bà nuôi lớn.`],[`Học cụm động từ theo nhóm tiểu từ: off (huỷ, rời đi), up (hoàn toàn, bắt đầu), out (hết, tìm ra).`]],
+B(`
+2:I'm trying to ___ smoking. It's really hard.|give up|give out~give out = phát, chia; hoặc cạn kiệt.|give in~give in = chịu thua, nhượng bộ.|give up + V-ing = từ bỏ.
+2:We've ___ milk. Can you buy some?|run out of|run into~run into = tình cờ gặp.|run over~run over = cán qua (xe).|run out of = hết, cạn.
+2:Could you ___ my cat while I'm away?|look after|look for~look for = tìm kiếm.|look up~look up = tra cứu.|look after = chăm sóc.
+2:Please ___ your shoes before you come in.|take off|take up~take up = bắt đầu một sở thích.|take over~take over = tiếp quản.|take off = cởi ra.
+3:The match was ___ because of the rain.|called off|called up~call up = gọi điện; triệu tập.|called out~call out = gọi to.|call off = huỷ bỏ.
+3:She ___ a great offer because the salary was too low.|turned down|turned up~turn up = xuất hiện; vặn to.|turned over~turn over = lật.|turn down = từ chối.
+3:I ___ an old photo of my parents while I was cleaning.|came across|came up~come up = nảy ra, được nhắc tới.|came over~come over = ghé qua.|come across = tình cờ thấy.
+3:It took him months to ___ the flu.|get over|get on~get on = hoà hợp; lên xe.|get off~get off = xuống xe.|get over = hồi phục, vượt qua.
+3:Never ___ until tomorrow what you can do today.|put off|put on~put on = mặc vào.|put out~put out = dập tắt.|put off = trì hoãn.
+3:I can't ___ his rudeness any longer.|put up with|put up~put up = dựng lên; cho ở nhờ.|put down~put down = đặt xuống; chỉ trích.|put up with = chịu đựng.
+4:The scientists ___ a series of experiments.|carried out|carried on~carry on = tiếp tục.|carried away~be carried away = quá phấn khích.|carry out = tiến hành, thực hiện.
+4:She was ___ by her grandparents in the countryside.|brought up|brought about~bring about = gây ra.|brought in~bring in = đưa vào, ban hành.|bring up = nuôi dạy.
+4:They ___ a new company last year.|set up|set off~set off = khởi hành.|set back~set back = làm chậm trễ.|set up = thành lập.
+4:I've decided to ___ yoga to reduce stress.|take up|take off~take off = cất cánh; cởi ra.|take over~take over = tiếp quản.|take up = bắt đầu (một sở thích).
+4:Can you ___ what this word means?|figure out/work out|work up~work up = làm cho kích động.|figure in~Không mang nghĩa này.|figure out/work out = hiểu ra, tìm ra.
+4:Our holiday plans ___ when the airline went bankrupt.|fell through|fell out~fall out = cãi nhau, bất hoà.|fell for~fall for = phải lòng; mắc lừa.|fall through = đổ bể, thất bại.
+4:The government has ___ new measures to reduce pollution.|brought in|brought up~bring up = nuôi dạy; nêu ra.|brought out~bring out = phát hành (sản phẩm).|bring in = ban hành, đưa vào áp dụng.
+`));
+
+T('c1-noun','C1','Mệnh đề danh từ (that / what / whether / wh-ever)',[`<b>That</b> + mệnh đề đầy đủ · <b>What</b> + mệnh đề thiếu thành phần · <b>whether/if</b> (có hay không) · <b>whoever/whatever</b>`,[`Mệnh đề danh từ đóng vai trò chủ ngữ, tân ngữ hoặc bổ ngữ.`,`what = the thing(s) that: mệnh đề sau nó thiếu chủ ngữ hoặc tân ngữ.`,`Câu hỏi gián tiếp dùng trật tự khẳng định: <i>Can you tell me where the station is?</i>`,`The fact that + mệnh đề đầy đủ.`],[`What he said made everyone laugh. — Điều anh ấy nói khiến mọi người bật cười.`,`That she is still alive is a miracle. — Việc cô ấy còn sống là một phép màu.`,`I don't know whether he will come. — Tôi không biết anh ấy có đến không.`],[`Sau giới từ chỉ dùng whether, không dùng if: <i>It depends on whether…</i>`]],
+B(`
+3:I don't know ___ he will come or not.|whether/if|that~“or not” → whether/if.|what~what cần mệnh đề thiếu thành phần.|whether … or not.
+3:___ he said made everyone laugh.|What|That~“That he said” thiếu tân ngữ cho “said” → cần What.|Which~Sai.|What + S + V (= the thing that) làm chủ ngữ.
+3:___ she is still alive is a miracle.|That|What~Mệnh đề đã đầy đủ (she is alive) → That.|Whether~Nghĩa không phù hợp.|That + mệnh đề đầy đủ làm chủ ngữ.
+3:The problem is ___ we don't have enough money.|that|what~Mệnh đề đầy đủ → that.|which~Sai.|be + that + mệnh đề.
+4:___ wins the race will get a gold medal.|Whoever|Who~Cần nghĩa “bất cứ ai” → whoever.|Whatever~Chỉ người → whoever.|Whoever + V = bất cứ ai.
+4:You can choose ___ you like.|whatever/whichever|that~that không đứng một mình làm tân ngữ kiểu này.|what ever~Viết liền: whatever.|whatever = bất cứ thứ gì.
+4:Can you tell me ___?|where the station is|where is the station~Câu hỏi gián tiếp dùng trật tự khẳng định.|where does the station be~Sai.|Câu hỏi gián tiếp: từ để hỏi + S + V.
+4:I have no idea ___ he lives.|where|that~Cần từ để hỏi nơi chốn.|what~what không chỉ nơi chốn.|no idea + wh- + S + V.
+4:___ we need now is more time.|What|That~Thiếu tân ngữ cho “need” → What.|Which~Sai.|What + S + V + is …
+4:It is uncertain ___ the project will succeed.|whether|that~“uncertain” (chưa rõ có hay không) → whether.|what~Sai.|It is uncertain/unclear whether …
+4:The fact ___ he lied upset me.|that|which~The fact that + mệnh đề đầy đủ (mệnh đề đồng vị).|what~Sai.|the fact that + S + V.
+4:It all depends on ___ we get the funding.|whether|if~Sau giới từ chỉ dùng whether, không dùng if.|that~Sau giới từ không dùng that.|giới từ + whether.
+`));
+
+T('c1-concess','C1','Nhượng bộ nâng cao (no matter, however, much as…)',[`<b>No matter</b> how/what/where… · <b>However</b> + adj/adv + S + V · <b>Whatever</b> + S + V · Adj + <b>as/though</b> + S + V · <b>Much as</b> + S + V`,[`Diễn tả “dù … thế nào/đến đâu” với sắc thái nhấn mạnh.`,`However/No matter how + tính từ/trạng từ đứng ngay sau.`,`Adj + as + S + V và Much as… mang tính trang trọng.`],[`No matter how hard I try, I can't remember her name. — Dù cố mấy tôi cũng không nhớ ra tên cô ấy.`,`Strange as it may seem, I enjoy homework. — Nghe thì lạ, nhưng tôi thích làm bài tập.`,`Much as I admire him, I can't agree. — Dù rất ngưỡng mộ anh ấy, tôi không thể đồng ý.`],[]],
+B(`
+3:___ how hard I try, I can't remember her name.|No matter|However~“However how” sai; dùng No matter how hoặc However hard.|Whatever~Sai.|No matter how + adj/adv + S + V.
+3:___ you do, don't tell him.|Whatever/No matter what|However~However + adj/adv; ở đây cần “bất cứ điều gì”.|Whenever~Nghĩa “bất cứ khi nào” không hợp.|Whatever = bất cứ điều gì.
+4:___ I admire his work, I can't agree with him.|Much as|Much~Cấu trúc cố định: Much as + mệnh đề.|As much~“As much I admire” sai.|Much as = Dù rất …
+4:___ expensive it is, I'll buy it.|However/No matter how|No matter~Thiếu “how”.|Although~Although không đi với tính từ đứng ngay sau.|However + adj + S + V.
+4:Strange ___ it may seem, I enjoy doing homework.|as/though|although~Cấu trúc đảo: adj + as/though + S + V.|so~Sai.|Adj + as/though + S + V.
+4:___ where you go, you will find good food in Vietnam.|No matter|Whatever~“Whatever where” sai.|However~“However where” sai.|No matter where/what/who …
+4:___ his age, he is still very active.|Despite/Notwithstanding|Although~Theo sau là danh từ → despite.|However~Sai.|Despite/Notwithstanding + N.
+4:___ you may say, I won't change my mind.|Whatever|Whoever~Chỉ sự việc → whatever.|However~Sai.|Whatever + S + may V.
+`));
+
+T('c1-condalt','C1','Các cách nói điều kiện khác (unless, provided, in case…)',[`<b>unless</b> = if … not · <b>as long as / provided (that)</b> = miễn là · <b>in case</b> = phòng khi · <b>but for / without</b> + N · <b>otherwise / or</b> = nếu không thì`,[`even if: ngay cả khi (giả định) – khác even though (sự thật).`,`suppose/supposing: giả sử.`,`on condition that: với điều kiện là (trang trọng).`],[`You'll miss the bus unless you hurry. — Bạn sẽ lỡ xe nếu không nhanh lên.`,`Take an umbrella in case it rains. — Mang ô phòng khi trời mưa.`,`But for your help, I would have failed. — Nếu không có bạn giúp, tôi đã thất bại.`],[`Sau in case dùng hiện tại đơn cho tương lai, không dùng will.`]],
+B(`
+3:You can borrow my car ___ you drive carefully.|as long as/provided that/providing|unless~unless = nếu không – sai nghĩa.|in case~in case = phòng khi.|as long as/provided that = miễn là.
+3:Take an umbrella ___ it rains.|in case|unless~Nghĩa: nếu trời KHÔNG mưa – vô lý.|so that~so that chỉ mục đích.|in case = phòng khi.
+3:You'll miss the bus ___ you hurry.|unless|if~“if you hurry” → nghĩa ngược.|in case~Sai nghĩa.|unless = if … not.
+4:___ your help, I would have failed.|But for/Without|Unless~unless + mệnh đề, không + danh từ.|Except~Sai nghĩa.|But for/Without + N = nếu không có.
+4:Hurry up, ___ we'll be late.|or/otherwise|unless~Sai cấu trúc.|if~Sai nghĩa.|or/otherwise = nếu không thì.
+4:___ you won the lottery, what would you do?|Suppose/Supposing/If|Unless~Nghĩa không phù hợp.|In case~Sai nghĩa.|Suppose/Supposing = giả sử.
+4:I'll lend you the money ___ condition that you pay me back next week.|on|in~Cụm cố định: on condition that.|with~Sai.|on condition that = với điều kiện là.
+4:Even ___ it rains, the match will go ahead.|if|though~even though = mặc dù (sự thật đã biết); ở đây là giả định → even if.|unless~Sai.|even if = ngay cả khi.
+4:Write the address down in case you ___ it.|forget|will forget~Sau in case không dùng will.|forgot~Sai thì.|in case + hiện tại đơn.
+`));
+
+T('c2-colloc','C2','Kết hợp từ nâng cao (collocations)',[`Động từ + danh từ cố định: <b>pay</b> attention, <b>make</b> a decision, <b>take</b> into account, <b>reach</b> a consensus…`,[`Collocation là các từ “hay đi với nhau”; dùng sai nghe không tự nhiên dù vẫn hiểu được.`,`make: decision, mistake, progress, an effort, a promise, an impression.`,`take: action, place, effect, into account, part, responsibility.`,`do: research, damage, harm, a favour, business.`],[`Please pay attention to the instructions. — Hãy chú ý hướng dẫn.`,`We must take the cost into account. — Chúng ta phải tính đến chi phí.`,`The new law will take effect next month. — Luật mới có hiệu lực từ tháng sau.`],[]],
+B(`
+3:Please ___ attention to the instructions.|pay|make~Collocation đúng: pay attention.|take~Sai collocation.|pay attention to.
+3:We need to ___ a decision by Friday.|make/take|do~“do a decision” sai.|have~Không tự nhiên.|make/take a decision.
+3:Scientists ___ research on climate change.|do/carry out/conduct|make~“make research” sai.|take~Sai.|do/carry out/conduct research.
+3:You're ___ great progress with your English.|making|doing~“do progress” sai.|taking~Sai.|make progress.
+4:We must ___ into account the cost of transport.|take|bring~Cụm cố định: take into account.|put~Sai.|take sth into account = tính đến.
+4:Please ___ in mind that the office closes at 5.|bear/keep|hold~Cụm cố định: bear/keep in mind.|take~Sai.|bear/keep in mind = ghi nhớ.
+4:It took her years to come to ___ with her loss.|terms|term~Cụm cố định dùng số nhiều: come to terms with.|peace~Sai collocation.|come to terms with = chấp nhận.
+4:The committee failed to ___ a consensus.|reach|make~Collocation: reach a consensus.|do~Sai.|reach a consensus/an agreement.
+4:From the evidence, we can ___ a conclusion.|draw/reach|take~Sai collocation.|do~Sai.|draw/reach a conclusion.
+4:The new law will ___ effect next month.|take|make~Cụm: take effect.|have~have an effect on = có ảnh hưởng – khác nghĩa.|take effect = có hiệu lực.
+4:Her speech ___ a deep impression on the audience.|made|did~Collocation: make an impression.|took~Sai.|make an impression on.
+4:The government should ___ action immediately.|take|make~take action.|do~Sai.|take action = hành động.
+4:The storm ___ serious damage to the crops.|did/caused|made~“make damage” sai.|took~Sai.|do/cause damage.
+`));
+
+T('c2-absol','C2','Cụm tuyệt đối & cấu trúc phân từ cố định',[`N + <b>V-ing</b> / N + <b>V3</b> (cụm tuyệt đối) · weather permitting · all things considered · generally speaking`,[`Cụm tuyệt đối có chủ ngữ riêng, đứng tách khỏi mệnh đề chính bằng dấu phẩy, không cần liên từ.`,`N + V-ing: chủ động · N + V3: bị động · There being + N: vì có/không có.`,`Một số cụm cố định: weather permitting, all things considered, generally speaking, given/considering + N.`],[`Weather permitting, the match will be played on Sunday. — Nếu thời tiết cho phép, trận đấu sẽ diễn ra Chủ nhật.`,`The work done, we went home. — Xong việc, chúng tôi về nhà.`,`There being no further questions, the meeting ended. — Vì không còn câu hỏi nào, cuộc họp kết thúc.`],[]],
+B(`
+4:Weather ___, the match will be played on Sunday.|permitting|permitted~Cụm cố định: weather permitting.|permits~Hai mệnh đề không có liên từ → không chia động từ.|Cụm tuyệt đối: N + V-ing.
+4:All things ___, it was a successful year.|considered|considering~Cụm cố định: all things considered.|consider~Sai.|All things considered = xét mọi mặt.
+4:The work ___, we went home.|done|doing~Công việc ĐƯỢC hoàn thành → V3.|did~Không có liên từ → không chia động từ.|N + V3 = cụm tuyệt đối bị động.
+4:___ no further questions, the meeting ended.|There being|There were~Hai mệnh đề không có liên từ → cần cụm tuyệt đối.|Being~Thiếu chủ ngữ “There”.|There being + N = vì không có …
+4:___ the circumstances, you did very well.|Considering/Given|Considered~Cần giới từ “considering/given” = xét đến.|Consider~Sai.|Considering/Given + N = xét đến.
+4:___ from the hill, the town looks beautiful.|Seen|Seeing~Thị trấn ĐƯỢC nhìn → V3.|Having seen~Chủ động – sai.|V3 đầu câu = nghĩa bị động.
+4:The meeting ___ over, everyone left.|being|was~Không có liên từ → cụm tuyệt đối.|been~Sai.|N + being + … = cụm tuyệt đối.
+4:Generally ___, women live longer than men.|speaking|spoken~Cụm cố định: generally speaking.|speak~Sai.|Generally speaking = nói chung.
+`));
+
+const TP={};TOP.forEach(t=>TP[t.id]=t);
+
+const norm=s=>(' '+s+' ').toLowerCase().replace(/[’‘]/g,"'").replace(/won't/g,'will not').replace(/can't/g,'can not').replace(/cannot/g,'can not').replace(/n't/g,' not').replace(/'m\b/g,' am').replace(/'re\b/g,' are').replace(/'ve\b/g,' have').replace(/'ll\b/g,' will').replace(/[.,!?;:"“”]/g,' ').replace(/\s+/g,' ').trim();
+const stripH=f=>f.replace(/^\s*\([^)]*\)/,'');
+function fin(it,r){const al=it.a.split('/');const an=al.map(norm);const seen=new Set();const d=[];for(const x of it.d){const k=norm(x[0]);if(!x[0]||an.includes(k)||seen.has(k))continue;seen.add(k);d.push(x)}
+it.al=al;it.a=al[0];it.d=sh(r,d).slice(0,3);it.f=it.f||'';
+const full=it.b+it.a+stripH(it.f);const re=/(?:[.?!]["”]?|→)\s+/g;let cut=0,m;while((m=re.exec(full))&&m.index<it.b.length)cut=m.index+m[0].length;let ctx=full.slice(0,cut),tg=full.slice(cut);const dm=tg.match(/^–\s+/);if(dm){ctx+=dm[0];tg=tg.slice(dm[0].length)}
+it.ctx=ctx;it.tg=tg.trim();it.words=it.tg.split(/\s+/);return it}
+function gen(tid,seed,d){const r=rng(seed);return fin(TP[tid].g(r,d),r)}
+const canFill=it=>!!(it.h||it.F);
+const canOrd=it=>it.words.length>=3&&it.words.length<=16&&!/[“”"]/.test(it.tg);
+// ===END ENGINE===
+if(typeof document==='undefined'){globalThis.__E={TOP,TP,gen,canFill,canOrd,norm,LV};}
+else{
+// ===UI===
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='nguphap_v1',DAY=864e5;
+let S=null;try{if(window.__NATIVE_STATE)S=JSON.parse(window.__NATIVE_STATE)}catch(e){}
+if(!S)try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!S||typeof S!=='object')S={};
+S.t=S.t||{};S.mis=S.mis||[];S.log=S.log||{};S.xp=S.xp||0;S.pl=S.pl||0;
+function save(){const j=JSON.stringify(S);try{localStorage.setItem(KEY,j)}catch(e){}try{if(window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers.store)window.webkit.messageHandlers.store.postMessage(j)}catch(e){}}
+const TS=id=>S.t[id]||(S.t[id]={m:0,n:0,c:0,ef:2.5,iv:0,rp:0,due:0,sn:0,sc:0});
+const pad=n=>String(n).padStart(2,'0');
+const dk=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const rnd=()=>(Math.random()*4294967296)>>>0;
+const tierOf=m=>m<30?1:m<60?2:m<85?3:4;
+const DIFN=['','Dễ','Vừa','Khó','Chuyên sâu'];
+const TYN={mc:'Trắc nghiệm',fill:'Điền từ',err:'Sửa lỗi',ord:'Sắp xếp câu'};
+const INST={mc:'Chọn đáp án đúng để hoàn thành câu.',fill:'Gõ từ/cụm từ đúng vào chỗ trống. Gợi ý nằm trong ngoặc.',err:'Câu dưới đây có MỘT lỗi. Chạm vào từ sai.',ord:'Chạm vào các từ theo đúng thứ tự để tạo thành câu.'};
+
+function lvAvg(i){const ts=TOP.filter(t=>t.lv===LV[i]);return ts.reduce((s,t)=>s+(S.t[t.id]?S.t[t.id].m:0),0)/ts.length}
+function curLv(){let k=0;for(let i=0;i<6;i++){if(lvAvg(i)>=60)k=i+1;else break}return Math.max(Math.min(k,5),S.pl||0)}
+const isDue=id=>{const t=S.t[id];return t&&t.n>0&&t.due&&t.due<=Date.now()};
+const dueMis=()=>S.mis.filter(x=>x.due<=Date.now());
+function streak(){let s=0,d=new Date();if(!S.log[dk(d)])d=new Date(Date.now()-DAY);while(S.log[dk(d)]&&S.log[dk(d)].n>0){s++;d=new Date(d.getTime()-DAY)}return s}
+function srs(t){if(t.sn<3)return;const a=t.sc/t.sn,q=a>=.9?5:a>=.75?4:a>=.6?3:a>=.4?2:1;if(q<3){t.rp=0;t.iv=1}else{t.rp++;t.iv=t.rp===1?1:t.rp===2?3:Math.round(t.iv*t.ef)}t.ef=Math.max(1.3,t.ef+0.1-(5-q)*(0.08+(5-q)*0.02));t.due=Date.now()+t.iv*DAY;t.sn=0;t.sc=0}
+function record(tid,ok,ty,d){const t=TS(tid),w={mc:1,ord:1.15,fill:1.35,err:1.4}[ty];t.n++;if(ok)t.c++;
+if(ok)t.m=Math.min(100,t.m+Math.round(w*(4+3*d)*(1.15-t.m/100)));else t.m=Math.max(0,t.m-Math.round(6+t.m/12));
+t.sn++;if(ok)t.sc++;if(t.sn>=6)srs(t);const k=dk(new Date());const l=S.log[k]||(S.log[k]={n:0,c:0});l.n++;if(ok)l.c++;S.xp+=ok?4+2*d:1}
+function addMis(q){const f=S.mis.find(x=>x.id===q.tid&&x.s===q.seed);if(f){f.bx=0;f.due=Date.now()+6e5;return}S.mis.push({id:q.tid,s:q.seed,d:q.d,ty:q.ty,bx:0,due:Date.now()+6e5});if(S.mis.length>400)S.mis.shift()}
+
+let view='path',lvSel=null,openT=null,Q=null,SS=null,confirmReset=false,placeRes=null;
+function pickType(it,tier,r){const el={mc:1,fill:canFill(it),err:it.d.length>0,ord:canOrd(it)};const W={1:{mc:55,ord:25,fill:12,err:8},2:{mc:30,fill:30,ord:15,err:25},3:{mc:15,fill:35,err:35,ord:15},4:{mc:5,fill:40,err:45,ord:10}}[tier];let tot=0;for(const k in W)if(el[k])tot+=W[k];let x=r()*tot;for(const k in W)if(el[k]){x-=W[k];if(x<=0)return k}return 'mc'}
+function wpick(list,wf){let tot=0;const ws=list.map(x=>{const w=Math.max(1,wf(x));tot+=w;return w});let x=Math.random()*tot;for(let i=0;i<list.length;i++){x-=ws[i];if(x<=0)return list[i]}return list[list.length-1]}
+function chooseTopic(){const L=curLv();if(SS.mode==='topic')return SS.tid;
+let cand=SS.lv?TOP.filter(t=>t.lv===SS.lv):SS.mode==='hard'?TOP.filter(t=>LV.indexOf(t.lv)<=Math.min(5,L+1)&&LV.indexOf(t.lv)>=Math.max(0,L-1)):TOP.filter(t=>LV.indexOf(t.lv)<=L);
+const prev=Q?Q.tid:null;if(cand.length>1)cand=cand.filter(t=>t.id!==prev);
+return wpick(cand,t=>{const m=S.t[t.id]?S.t[t.id].m:0,li=LV.indexOf(t.lv);return(105-m)*(SS.mode==='level'?1:li===L?1.7:li===L-1?.8:.35)+(isDue(t.id)?60:0)}).id}
+function newQ(tid,seed,d,ty,extra){const it=gen(tid,seed,d);if(!ty)ty=pickType(it,d,rng(seed^0x5bd1e995));if(ty==='fill'&&!canFill(it))ty='mc';if(ty==='ord'&&!canOrd(it))ty='mc';if(ty==='err'&&!it.d.length)ty='mc';
+const r2=rng(seed+7);const q={tid,seed,d,ty,it,done:false,opts:sh(r2,[it.a,...it.d.map(x=>x[0])]),ed:0,step:1,built:[],pool:[]};
+if(ty==='ord'){let p=sh(r2,it.words.map((w,i)=>i));if(p.every((v,i)=>v===i))p=p.reverse();q.pool=p}
+if(ty==='err'){q.ed=Math.floor(r2()*it.d.length);const dd=it.d[q.ed][0];const s=it.b+'⟦'+(it.b?dd:cap(dd))+'⟧'+stripH(it.f);let inC=false;q.toks=s.split(/\s+/).filter(Boolean).map(w=>{const st=w.includes('⟦');if(st)inC=true;const c=inC;if(w.includes('⟧'))inC=false;return{w:w.replace(/[⟦⟧]/g,''),c}}).filter(x=>x.w);q.fixOpts=sh(r2,[it.a,...it.d.filter((x,i)=>i!==q.ed).map(x=>x[0])])}
+return Object.assign(q,extra||{})}
+function nextQ(){Q=null;if(SS.mode==='review'){const x=SS.queue.shift();if(!x){SS.fin=true;return}
+if(x.k==='m')Q=newQ(x.m.id,x.m.s,x.m.d,x.m.ty,{mref:x.m});else Q=newQ(x.tid,rnd(),tierOf(TS(x.tid).m),null,{rtopic:true});return}
+if(SS.mode==='place'){const x=SS.queue[SS.i];if(!x){SS.fin=true;return}Q=newQ(x,rnd(),2,'mc');return}
+const tid=chooseTopic();const t=TS(tid);let d=tierOf(t.m)+(SS.mom>=3?1:SS.mom<=-2?-1:0);d=SS.mode==='hard'?4:Math.max(1,Math.min(4,d));Q=newQ(tid,rnd(),d,null)}
+function start(mode,o){SS=Object.assign({mode,n:0,c:0,mom:0,touched:{}},o||{});
+if(mode==='review'){const ms=dueMis().sort((a,b)=>a.due-b.due).slice(0,20).map(m=>({k:'m',m}));const ts=TOP.filter(t=>isDue(t.id)).slice(0,6);const tq=[];ts.forEach(t=>{for(let i=0;i<3;i++)tq.push({k:'t',tid:t.id})});SS.queue=[...ms,...tq];SS.title='Ôn tập SRS'}
+if(mode==='place'){SS.queue=[];LV.forEach(l=>{const ts=TOP.filter(t=>t.lv===l);sh(rng(rnd()),ts).slice(0,3).forEach(t=>SS.queue.push(t.id))});SS.i=0;SS.per={};SS.title='Kiểm tra đầu vào'}
+if(mode==='adapt')SS.title='Luyện thích ứng';if(mode==='hard')SS.title='Thử thách'+(SS.lv?' '+SS.lv:'')+' · Chuyên sâu';if(mode==='level')SS.title='Luyện trình độ '+SS.lv;if(mode==='topic')SS.title=TP[SS.tid].t;
+view='quiz';nextQ();render();scrollTo(0,0)}
+function endSess(){if(!SS)return;if(SS.mode!=='place')Object.keys(SS.touched).forEach(id=>{const t=TS(id);if(t.sn>=3)srs(t)});SS=null;Q=null;save()}
+function grade(ok,user,hit){const q=Q;if(q.done)return;q.done=true;q.ok=ok;q.user=user;q.hit=hit;
+if(SS.mode==='place'){const lv=TP[q.tid].lv;SS.per[lv]=(SS.per[lv]||0)+(ok?1:0);SS.n++;SS.c+=ok?1:0;SS.i++;render();return}
+SS.n++;if(ok)SS.c++;SS.mom=ok?Math.max(0,SS.mom)+1:Math.min(0,SS.mom)-1;SS.touched[q.tid]=1;
+record(q.tid,ok,q.ty,q.d);
+if(q.mref){const m=q.mref;if(ok){m.bx++;if(m.bx>=4)S.mis=S.mis.filter(x=>x!==m);else m.due=Date.now()+[1,3,7,15][m.bx-1]*DAY}else{m.bx=0;m.due=Date.now()+6e5}}
+else if(!ok)addMis(q);
+if(q.rtopic&&!SS.queue.some(x=>x.k==='t'&&x.tid===q.tid)){const t=TS(q.tid);t.sn=Math.max(t.sn,3);srs(t)}
+save();render()}
+
+function xHTML(T){const [fm,us,ex,nt]=T.x;return `<div class="ex"><div class="fm">${fm}</div><h4>Cách dùng</h4><ul>${us.map(u=>`<li>${u}</li>`).join('')}</ul><h4>Ví dụ</h4><ul class="eg">${ex.map(e=>{const p=e.split(' — ');return `<li><span class="en">${p[0]}</span>${p[1]?`<span class="vi">${p[1]}</span>`:''}</li>`}).join('')}</ul>${nt&&nt.length?`<h4>Lưu ý</h4><ul>${nt.map(n=>`<li>${n}</li>`).join('')}</ul>`:''}</div>`}
+const mBar=m=>`<span class="bar"><i style="width:${Math.round(m)}%"></i></span>`;
+function stTag(id){const t=S.t[id];if(isDue(id))return '<span class="tag due">Đến hạn ôn</span>';if(!t||!t.n)return '<span class="tag">Mới</span>';if(t.m>=80)return '<span class="tag ok">Thành thạo</span>';return `<span class="tag">${Math.round(t.m)}%</span>`}
+
+function rPath(){const L=curLv();if(lvSel===null)lvSel=L;const l=LV[lvSel];const ts=TOP.filter(t=>t.lv===l);
+return `<h2>Lộ trình ${l} · ${LVN[l]}</h2><p class="sub">${ts.length} chủ điểm · mức thành thạo trung bình ${Math.round(lvAvg(lvSel))}%</p>
+<div class="chips">${LV.map((x,i)=>`<button class="chip${i===lvSel?' on':''}" data-act="lv" data-i="${i}">${x}</button>`).join('')}</div>
+<div class="tlist">${ts.map(t=>{const s=S.t[t.id];return `<button class="trow" data-act="topic" data-id="${t.id}"><b>${esc(t.t)}</b>${stTag(t.id)}${mBar(s?s.m:0)}<small>${s&&s.n?`${s.n} câu · đúng ${Math.round(100*s.c/s.n)}%`:'Chưa luyện'}</small></button>`}).join('')}</div>
+<button class="big" data-act="lvgo" data-l="${l}">Luyện ngẫu nhiên trình độ ${l}</button>`}
+function rTopic(){const T=TP[openT],s=S.t[openT];return `<div class="qtop"><button class="ghost" data-act="back">← Lộ trình</button><span class="ttl"></span></div>
+<div class="meta"><span class="lvb">${T.lv}</span>${s&&s.n?`Thành thạo ${Math.round(s.m)}% · ${s.n} câu đã làm`:'Chưa luyện'}</div><h2>${esc(T.t)}</h2>
+<div class="paper">${xHTML(T)}</div><button class="big" data-act="tgo" data-id="${T.id}">Luyện tập chủ điểm này</button><p class="note center">Câu hỏi được tạo mới liên tục; độ khó tự điều chỉnh qua 4 mức: Dễ → Vừa → Khó → Chuyên sâu.</p>`}
+function rPractice(){const L=curLv();return `<h2>Luyện tập</h2><p class="sub">Không giới hạn số câu. Làm sai sẽ tự đưa vào lịch ôn.</p><div class="hero">
+<button class="mode main" data-act="adapt"><span class="ic">AI</span><b>Luyện thích ứng</b><span>Tự chọn chủ điểm yếu và độ khó theo trình độ ${LV[L]}</span></button>
+<button class="mode" data-act="hard"><span class="ic">4</span><b>Thử thách chuyên sâu</b><span>Luôn ở độ khó cao nhất, ưu tiên dạng sửa lỗi và điền từ không có lựa chọn</span></button>
+<button class="mode" data-act="place"><span class="ic">A?</span><b>Kiểm tra đầu vào</b><span>18 câu (3 câu mỗi trình độ) để xác định điểm bắt đầu</span></button></div>
+<h3>Luyện theo trình độ</h3><div class="lvgrid">${LV.map((l,i)=>`<button class="lvbtn" data-act="lvgo" data-l="${l}">${l}<small>${Math.round(lvAvg(i))}% · ${LVN[l]}</small></button>`).join('')}</div>
+<h3>Thử thách theo trình độ</h3><p class="note">Toàn bộ câu ở độ khó 4/4 (Chuyên sâu).</p><div class="lvgrid">${LV.map(l=>`<button class="lvbtn" data-act="hardlv" data-l="${l}">${l}<small>Chuyên sâu</small></button>`).join('')}</div>`}
+function rReview(){const dm=dueMis().length,dt=TOP.filter(t=>isDue(t.id));const up=[];for(let i=1;i<=7;i++){const a=Date.now()+(i-1)*DAY,b=Date.now()+i*DAY;up.push(S.mis.filter(x=>x.due>a&&x.due<=b).length+TOP.filter(t=>{const s=S.t[t.id];return s&&s.n&&s.due>a&&s.due<=b}).length)}
+return `<h2>Ôn tập thông minh</h2><p class="sub">Lặp lại ngắt quãng (SRS): câu sai quay lại sau 10 phút, rồi 1 – 3 – 7 – 15 ngày; chủ điểm được xếp lịch theo thuật toán SM-2.</p>
+<div class="stats"><div class="stat"><b>${dm}</b><span>câu sai đến hạn</span></div><div class="stat"><b>${dt.length}</b><span>chủ điểm đến hạn</span></div></div>
+<button class="big" data-act="review" ${dm+dt.length?'':'disabled'}>${dm+dt.length?'Bắt đầu ôn tập':'Chưa có thẻ đến hạn'}</button>
+${dt.length?`<h3>Chủ điểm cần ôn</h3><div class="tlist">${dt.map(t=>`<button class="trow" data-act="topic" data-id="${t.id}"><b>${esc(t.t)}</b><span class="tag due">${t.lv}</span>${mBar(S.t[t.id].m)}</button>`).join('')}</div>`:''}
+<h3>Lịch 7 ngày tới</h3><div class="tlist">${up.map((n,i)=>`<div class="lvrow"><b>${i===0?'Hôm nay':'+'+i+' ngày'}</b><span class="bar"><i style="width:${Math.min(100,n*5)}%"></i></span><span>${n}</span></div>`).join('')}</div>
+<p class="note">Tổng ${S.mis.length} câu trong hộp ôn tập.</p>`}
+function rProgress(){const L=curLv();let n=0,c=0;Object.values(S.t).forEach(t=>{n+=t.n;c+=t.c});const days=[];for(let i=13;i>=0;i--){const d=new Date(Date.now()-i*DAY);days.push([d,S.log[dk(d)]||{n:0,c:0}])}const mx=Math.max(10,...days.map(x=>x[1].n));
+const weak=TOP.filter(t=>S.t[t.id]&&S.t[t.id].n>=3).sort((a,b)=>S.t[a.id].m-S.t[b.id].m).slice(0,5);const done=TOP.filter(t=>S.t[t.id]&&S.t[t.id].m>=80).length;
+return `<h2>Tiến độ học tập</h2><p class="sub">Trình độ hiện tại: <b>${LV[L]} – ${LVN[LV[L]]}</b>${L>0?` · đã vững ${LV[L-1]}`:''}</p>
+<div class="stats"><div class="stat"><b>${streak()}</b><span>ngày liên tiếp</span></div><div class="stat"><b>${n}</b><span>câu đã làm</span></div><div class="stat"><b>${n?Math.round(100*c/n):0}%</b><span>tỉ lệ đúng</span></div><div class="stat"><b>${done}/${TOP.length}</b><span>chủ điểm thành thạo</span></div></div>
+<h3>14 ngày gần nhất</h3><div class="chart">${days.map(([d,l])=>`<div title="${l.n} câu"><i style="height:${100*l.n/mx}%"><u style="height:${l.n?100*l.c/l.n:0}%"></u></i><small>${d.getDate()}</small></div>`).join('')}</div>
+<div class="legend"><span><i style="background:var(--blue)"></i>Đúng</span><span><i style="background:var(--blue2)"></i>Sai</span></div>
+<h3>Thành thạo theo trình độ</h3>${LV.map((l,i)=>`<div class="lvrow"><b>${l}</b><span class="bar"><i style="width:${lvAvg(i)}%"></i></span><span>${Math.round(lvAvg(i))}%</span></div>`).join('')}
+${weak.length?`<h3>Cần cải thiện</h3><div class="tlist">${weak.map(t=>`<button class="trow" data-act="topic" data-id="${t.id}"><b>${esc(t.t)}</b><span class="tag">${t.lv} · ${Math.round(S.t[t.id].m)}%</span>${mBar(S.t[t.id].m)}</button>`).join('')}</div>`:''}
+<h3>Sao lưu dữ liệu</h3><p class="note">Tiến độ được lưu ngay trên thiết bị này và hoạt động offline. Sao chép đoạn mã dưới đây để chuyển sang thiết bị khác.</p>
+<textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea><button class="big alt" data-act="copy">Sao chép mã sao lưu</button>
+<p class="note">Khôi phục: dán mã sao lưu vào ô dưới rồi bấm Khôi phục.</p><textarea id="imp" placeholder="Dán mã sao lưu…"></textarea><button class="big alt" data-act="import">Khôi phục</button><p class="note" id="msg"></p>
+<button class="big red" data-act="reset">${confirmReset?'Bấm lần nữa để xoá toàn bộ tiến độ':'Xoá toàn bộ tiến độ'}</button>`}
+
+function sentHTML(q,blank){const it=q.it;return `<p class="sent">${esc(it.b)}${blank}${it.h?` <span class="hint">(${esc(it.h)})</span>`:''}${esc(it.f)}</p>`}
+function fbHTML(q){const it=q.it;return `<div class="fb ${q.ok?'ok':'bad'}" role="status"><p class="verdict">${q.ok?'Chính xác!':'Chưa đúng.'}</p>${!q.ok&&q.user?`<p>Bạn trả lời: <s>${esc(q.user)}</s></p>`:''}${q.ty==='err'&&!q.ok?`<p>Lỗi nằm ở: <b>${esc(it.d[q.ed][0])}</b></p>`:''}<p>${esc(it.b)}<mark>${esc(it.a)}</mark>${esc(stripH(it.f))}</p>${it.al.length>1?`<p class="note">Cũng chấp nhận: ${it.al.slice(1).map(esc).join(', ')}</p>`:''}<ul class="why"><li class="y"><b>${esc(it.a)}</b> — ${esc(it.ok)}</li>${it.d.map((x,i)=>`<li class="n${q.hit===i?' hit':''}"><b>${esc(x[0])}</b> — ${esc(x[1])}</li>`).join('')}</ul></div>`}
+function rQuiz(){if(SS.fin){if(SS.mode==='place')return rPlaceRes();return `<div class="paper center"><h2>Hoàn thành ôn tập!</h2><p class="score">${SS.c}/${SS.n}</p><p>Bạn đã ôn hết các thẻ đến hạn hôm nay.</p></div><button class="big" data-act="adapt">Luyện thích ứng tiếp</button><button class="big alt" data-act="exit">Về trang chính</button>`}
+const q=Q,it=q.it,T=TP[q.tid];let body='';
+if(q.ty==='mc'){body=sentHTML(q,`<span class="blank${q.done?(q.ok?' r':' w'):''}">${q.done?esc(q.user||it.a):'&nbsp;'}</span>`)+`<div class="opts">${q.opts.map((o,i)=>{let c='';if(q.done){if(it.al.includes(o))c=' r';else if(o===q.user)c=' w'}return `<button class="opt${c}" data-act="mc" data-i="${i}" ${q.done?'disabled':''}>${esc(o)}</button>`}).join('')}</div>`}
+else if(q.ty==='fill'){body=`<p class="sent">${esc(it.b)}${q.done?`<span class="blank ${q.ok?'r':'w'}">${esc(q.user||'')}</span>`:`<input class="fillin" id="fi" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Điền từ">`}${it.h?` <span class="hint">(${esc(it.h)})</span>`:''}${esc(it.f)}</p>${q.done?'':'<button class="big" data-act="fillok">Kiểm tra</button>'}`}
+else if(q.ty==='err'){body=`<div class="toks">${q.toks.map((t,i)=>{let c='';if(q.done||q.step===2){if(t.c)c=q.done&&!q.ok&&q.step===1?' r':' sel'}if(q.done&&q.tap===i&&!t.c)c=' w';return `<button class="tok${c}" data-act="tok" data-i="${i}" ${q.done||q.step===2?'disabled':''}>${esc(t.w)}</button>`}).join('')}</div>`;
+if(q.step===2&&!q.done){body+=`<p class="inst">Đúng rồi, lỗi ở đây! Giờ chọn cách sửa:</p>`+(q.d>=3&&canFill(it)?`<input class="fillin" id="fi" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Sửa thành"><button class="big" data-act="fixin">Kiểm tra</button>`:`<div class="opts">${q.fixOpts.map((o,i)=>`<button class="opt" data-act="fix" data-i="${i}">${esc(o)}</button>`).join('')}</div>`)}}
+else if(q.ty==='ord'){body=`${it.ctx?`<p class="ctx">${esc(it.ctx)}</p>`:''}<div class="built">${q.built.map((wi,i)=>`<button class="tok${q.done?(q.ok?' r':' w'):''}" data-act="unb" data-i="${i}" ${q.done?'disabled':''}>${esc(it.words[wi])}</button>`).join('')}</div><div class="toks">${q.pool.map(wi=>`<button class="tok${q.built.includes(wi)?' used':''}" data-act="add" data-i="${wi}" ${q.done||q.built.includes(wi)?'disabled':''}>${esc(it.words[wi])}</button>`).join('')}</div>${q.done?'':`<div class="row2"><button class="big alt" data-act="clr">Xoá</button><button class="big" data-act="ordok" ${q.built.length===it.words.length?'':'disabled'}>Kiểm tra</button></div>`}`}
+const pl=SS.mode==='place';
+return `<div class="qtop"><button class="ghost" data-act="exit">← Thoát</button><span class="ttl">${esc(SS.title)}</span><span class="pill" style="background:var(--blue2);color:var(--blue)">${pl?(SS.i+(q.done?0:1))+'/18':SS.c+'/'+SS.n}</span></div>
+<div class="paper"><div class="meta"><span class="lvb">${T.lv}</span><span>${pl?'Câu hỏi xếp lớp':esc(T.t)}</span><span>· ${TYN[q.ty]}</span><span class="dots" title="Độ khó ${q.d}/4">${'●'.repeat(q.d)}${'○'.repeat(4-q.d)}</span><span>${DIFN[q.d]}</span>${q.mref?'<span class="tag due">Ôn lại câu sai</span>':''}</div>
+<p class="inst">${INST[q.ty]}</p>${body}${q.done?fbHTML(q):''}</div>
+${q.done?`<button class="big" data-act="next" id="nx">${pl&&SS.i>=SS.queue.length?'Xem kết quả':'Câu tiếp theo →'}</button>`:''}
+${pl?'':`<details class="theory"><summary>Xem lại lý thuyết: ${esc(T.t)}</summary>${xHTML(T)}</details>`}`}
+function rPlaceRes(){let k=0;for(let i=0;i<6;i++){if((SS.per[LV[i]]||0)>=2)k=i+1;else break}const lv=Math.min(k,5);if(!SS.applied){SS.applied=1;S.pl=lv;TOP.forEach(t=>{if(LV.indexOf(t.lv)<lv){const s=TS(t.id);s.m=Math.max(s.m,50)}});save();lvSel=lv}
+return `<div class="paper center"><p class="note">Kết quả kiểm tra đầu vào</p><p class="score">${SS.c}/18</p><h2>Bắt đầu từ ${LV[lv]}</h2><p>${LVN[LV[lv]]}. Các trình độ thấp hơn được đánh dấu đã học một phần; bạn vẫn có thể ôn lại bất cứ lúc nào.</p>
+${LV.map(l=>`<div class="lvrow"><b>${l}</b><span class="bar"><i style="width:${100*(SS.per[l]||0)/3}%"></i></span><span>${SS.per[l]||0}/3</span></div>`).join('')}</div>
+<button class="big" data-act="adapt">Bắt đầu luyện thích ứng</button><button class="big alt" data-act="exit">Xem lộ trình</button>`}
+
+function render(){const app=$('#app');let h='';if(view==='path')h=rPath();else if(view==='topic')h=rTopic();else if(view==='practice')h=rPractice();else if(view==='review')h=rReview();else if(view==='progress')h=rProgress();else if(view==='quiz')h=rQuiz();app.innerHTML=h;
+const nv=view==='topic'?'path':view==='quiz'?'practice':view;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.go===nv));
+const due=dueMis().length+TOP.filter(t=>isDue(t.id)).length;const bd=$('#bdg');bd.hidden=!due;bd.textContent=due>99?'99+':due;
+$('#hLv').textContent=LV[curLv()];$('#hSt').textContent=streak()+' ngày';
+const fi=$('#fi');if(fi){fi.focus({preventScroll:true});fi.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();(Q.ty==='fill'?checkFill:checkFixIn)()}})}
+if(Q&&Q.done){const nx=$('#nx');if(nx)nx.scrollIntoView({block:'nearest',behavior:'smooth'})}}
+function checkFill(){const v=($('#fi')||{}).value||'';if(!v.trim())return;const it=Q.it,n=norm(v);grade(it.al.some(a=>norm(a)===n),v.trim(),it.d.findIndex(x=>norm(x[0])===n))}
+function checkFixIn(){const v=($('#fi')||{}).value||'';if(!v.trim())return;const it=Q.it,n=norm(v);grade(it.al.some(a=>norm(a)===n),v.trim(),it.d.findIndex(x=>norm(x[0])===n))}
+function go(v){if(SS)endSess();view=v;confirmReset=false;render();scrollTo(0,0)}
+document.getElementById('nav').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){if(b.dataset.go==='path')lvSel=null;go(b.dataset.go)}});
+document.getElementById('app').addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b||b.disabled)return;const a=b.dataset.act,i=+b.dataset.i;
+if(a==='lv'){lvSel=i;render()}
+else if(a==='topic'){if(SS)endSess();openT=b.dataset.id;view='topic';render();scrollTo(0,0)}
+else if(a==='back')go('path');
+else if(a==='tgo')start('topic',{tid:b.dataset.id});
+else if(a==='lvgo')start('level',{lv:b.dataset.l});
+else if(a==='adapt'){if(SS)endSess();start('adapt')}
+else if(a==='place')start('place');
+else if(a==='hard'){if(SS)endSess();start('hard')}
+else if(a==='hardlv')start('hard',{lv:b.dataset.l});
+else if(a==='review')start('review');
+else if(a==='exit'){const pl=SS&&SS.mode==='place';go(pl&&SS.fin?'path':'practice')}
+else if(a==='next'){nextQ();render();scrollTo(0,0)}
+else if(a==='mc'){const o=Q.opts[i];grade(Q.it.al.includes(o),o,Q.it.d.findIndex(x=>x[0]===o))}
+else if(a==='fillok')checkFill();
+else if(a==='fixin')checkFixIn();
+else if(a==='tok'){Q.tap=i;if(Q.toks[i].c){Q.step=2;render()}else grade(false,Q.toks[i].w,Q.ed)}
+else if(a==='fix'){const o=Q.fixOpts[i];grade(Q.it.al.includes(o),o,Q.it.d.findIndex(x=>x[0]===o))}
+else if(a==='add'){Q.built.push(i);render()}
+else if(a==='unb'){Q.built.splice(i,1);render()}
+else if(a==='clr'){Q.built=[];render()}
+else if(a==='ordok'){const s=Q.built.map(w=>Q.it.words[w]).join(' ');grade(norm(s)===norm(Q.it.tg),s,-1)}
+else if(a==='copy'){const t=$('#bk');t.select();try{navigator.clipboard.writeText(t.value).then(()=>{$('#msg').textContent='Đã sao chép.'},()=>{$('#msg').textContent='Hãy chọn và sao chép thủ công đoạn mã ở trên.'})}catch(x){$('#msg').textContent='Hãy chọn và sao chép thủ công đoạn mã ở trên.'}}
+else if(a==='import'){try{const o=JSON.parse($('#imp').value);if(!o||typeof o!=='object'||!o.t)throw 0;S=o;S.mis=S.mis||[];S.log=S.log||{};S.xp=S.xp||0;S.pl=S.pl||0;save();render();$('#msg').textContent='Đã khôi phục tiến độ.'}catch(x){$('#msg').textContent='Mã sao lưu không hợp lệ.'}}
+else if(a==='reset'){if(!confirmReset){confirmReset=true;render()}else{S={t:{},mis:[],log:{},xp:0,pl:0};save();confirmReset=false;lvSel=null;render()}}
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)save()});
+render();
+}
+}
+</script>
+</body>
+</html>

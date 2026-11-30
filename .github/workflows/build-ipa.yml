@@ -1,0 +1,54 @@
+name: Build IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, nguphap-ios]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Cài XcodeGen
+        run: brew install xcodegen
+
+      - name: Tạo dự án Xcode
+        run: xcodegen generate
+
+      - name: Build (không ký)
+        run: |
+          xcodebuild \
+            -project NguPhap.xcodeproj \
+            -target NguPhap \
+            -configuration Release \
+            -sdk iphoneos \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: Đóng gói .ipa
+        run: |
+          mkdir -p Payload
+          cp -R build/Release-iphoneos/NguPhap.app Payload/
+          zip -qry NguPhap.ipa Payload
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NguPhap-ipa
+          path: NguPhap.ipa
+
+      # Đăng lên Releases để có link tải trực tiếp (dán vào ESign)
+      - name: Phát hành
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: nguphap-latest
+          name: Vở Ngữ Pháp (iOS, chưa ký)
+          body: File .ipa chưa ký – ký và cài bằng ESign/Sideloadly.
+          files: NguPhap.ipa
+          make_latest: true
